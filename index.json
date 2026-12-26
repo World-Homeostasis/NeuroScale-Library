@@ -5,7 +5,7 @@
   "maintainer": "World-Homeostasis",
   "description": "公开量表订阅目录",
   "homepage": "https://world-homeostasis.github.io/NeuroScale-Library/",
-  "updated_at": "2026-12-26T09:14:07.376Z",
+  "updated_at": "2026-12-26T09:16:50.922Z",
   "scales": [
     {
       "scale_id": "lantern",
@@ -37,6 +37,37 @@
       "size": 1181,
       "sha256": "a7d59a36489026fae6d7acb8349638c747874e368b6d9aa2c20bcca0bf401be7",
       "scoring_changed": false
+    },
+    {
+      "scale_id": "lantern",
+      "version": 2,
+      "schema_version": 1,
+      "language": "zh-CN",
+      "license": "仅供订阅与功能演示，保留其他权利",
+      "author": "NeuroScale",
+      "disease_category": "演示",
+      "references": [],
+      "name": "灯笼配色练习",
+      "source": "NeuroScale 原创虚构示例",
+      "duration": "1 分钟",
+      "abbreviation": "LMP",
+      "item_count": 2,
+      "maintainer": "World-Homeostasis",
+      "min_app": "0.6.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-26T09:16:50.922Z",
+      "english_name": "Lantern Matching Practice",
+      "description": "想象一幅灯会画面，试用条件跳题。仅供演示，不用于诊疗。",
+      "tags": [
+        "原创",
+        "跳题"
+      ],
+      "published_at": "2026-12-26T09:16:50.922Z",
+      "changelog": "选择有改为 2 分。仅用于验证版本隔离。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/lantern/2.json",
+      "size": 1181,
+      "sha256": "e1a100c3b5bbc1674e7fd63ec395516344ea47d189919c0f8621a9fa17991dda",
+      "scoring_changed": true
     }
   ]
 }

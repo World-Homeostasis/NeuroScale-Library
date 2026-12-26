@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "scale_id": "lantern",
+  "version": 2,
+  "metadata": {
+    "name": "灯笼配色练习",
+    "source": "NeuroScale 原创虚构示例",
+    "direction": "仅演示分值累加",
+    "warning": "演示用，禁止临床使用",
+    "duration": "1 分钟",
+    "abbreviation": "LMP"
+  },
+  "language": "zh-CN",
+  "license": "仅供订阅与功能演示，保留其他权利",
+  "author": "NeuroScale",
+  "references": [],
+  "disease_category": "演示",
+  "dimensions": [
+    "配色"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "没有",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "有",
+      "score": 2
+    }
+  ],
+  "items": [
+    {
+      "id": "q0",
+      "variable": "lamp0",
+      "title": "画面里有红灯笼吗？",
+      "dimension": "配色",
+      "required": true
+    },
+    {
+      "id": "q1",
+      "variable": "lamp1",
+      "title": "红灯笼上有金色图案吗？",
+      "dimension": "配色",
+      "required": true,
+      "when": {
+        "id": "q0",
+        "in": [
+          "yes"
+        ]
+      }
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible"
+}
