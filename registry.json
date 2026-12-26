@@ -1,0 +1,21 @@
+{
+  "registry_version": 1,
+  "source_id": "neuroscale_official",
+  "name": "NeuroScale Library",
+  "maintainer": "World-Homeostasis",
+  "description": "公开量表订阅目录",
+  "homepage": "https://world-homeostasis.github.io/NeuroScale-Library/",
+  "updated_at": "2026-12-26T09:14:07.376Z",
+  "entries": {
+    "lantern@1": {
+      "english_name": "Lantern Matching Practice",
+      "description": "想象一幅灯会画面，试用条件跳题。仅供演示，不用于诊疗。",
+      "tags": [
+        "原创",
+        "跳题"
+      ],
+      "published_at": "2026-12-26T09:14:07.376Z",
+      "changelog": "初版，选择有得 1 分。"
+    }
+  }
+}

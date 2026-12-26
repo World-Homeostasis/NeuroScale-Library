@@ -1,0 +1,38 @@
+name: Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          if git rev-parse HEAD^ >/dev/null 2>&1; then
+            git diff --exit-code --no-renames --diff-filter=MD HEAD^ HEAD -- scales/
+          fi
+          pip install jsonschema
+          python scripts/test_build.py
+          python scripts/build.py
+          git diff --exit-code index.json
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+      - run: |
+          for i in {1..6}; do
+            python scripts/build.py --verify && exit 0
+            sleep 10
+          done
+          exit 1
