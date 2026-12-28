@@ -41,7 +41,7 @@ def validate(d):
 def build():
     r=load('registry.json');meta=r.pop('entries'); rows=[];prev={};keys=set()
     files=list((R/'scales').rglob('*.json'))
-    for p in sorted(files,key=lambda f:int(f.stem)):
+    for p in sorted(files,key=lambda f:(f.parent.name,int(f.stem))):
         raw=p.read_bytes();check(len(raw)<=524288,'文件过大')
         d=load(p);validate(d)
         i=d['scale_id'];v=d['version'];k=f'{i}@{v}';path=f'scales/{i}/{v}.json'
