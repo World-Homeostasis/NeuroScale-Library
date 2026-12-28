@@ -231,9 +231,15 @@
               "multi",
               "number",
               "timer",
+              "count",
               "text",
               "date"
             ]
+          },
+          "maximum": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
           },
           "unit": {
             "type": "string",
@@ -287,6 +293,7 @@
     },
     "scoring_rules": {
       "enum": [
+        "grade",
         "sum",
         "mean",
         "max",

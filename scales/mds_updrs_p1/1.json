@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "scale_id": "mds_updrs_p1",
+  "version": 1,
+  "metadata": {
+    "name": "MDS-UPDRS（2008 版）第Ⅰ部分 · 非运动症状对日常生活的影响",
+    "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅰ部分（1.1–1.13）",
+    "direction": "分数越高表示非运动症状影响越重",
+    "warning": "第Ⅰ部分含评分者评估的 1.1–1.6 与患者自评的 1.7–1.13；共 13 项。本表为自编中文录分提示，非官方译本，仅限虚构数据练习。",
+    "abbreviation": "MDS-UPDRS Ⅰ",
+    "duration": "约 5–10 分钟"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+    "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+    "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+    "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf"
+  ],
+  "disease_category": "帕金森病",
+  "dimensions": [
+    "非运动症状"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "q1_1",
+      "variable": "q1_1",
+      "title": "1.1 认知功能损害",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无认知功能损害",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：患者或照料者察觉认知功能下降，但不影响日常活动或社交",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：临床已明显，但对日常活动或社交仅轻微影响",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：影响日常活动或社交，但患者仍能进行这些活动",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：认知损害使患者无法进行正常日常活动或社交",
+          "score": 4
+        }
+      ],
+      "help": "评估记忆、注意、思维速度、判断与定向；参考近一周的一般状态。"
+    },
+    {
+      "id": "q1_2",
+      "variable": "q1_2",
+      "title": "1.2 幻觉与精神症状",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无幻觉或精神病性症状",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：有错觉或非成形幻觉，患者保留自知力",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：出现不依赖环境刺激的成形幻觉，保留自知力",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：有成形幻觉且丧失自知力",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：存在妄想或偏执观念",
+          "score": 4
+        }
+      ],
+      "help": "询问视、听、触、嗅、味等异常体验，包括非成形异常感觉，并评估自知力和妄想。"
+    },
+    {
+      "id": "q1_3",
+      "variable": "q1_3",
+      "title": "1.3 抑郁情绪",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无抑郁情绪",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：每次情绪低落不超过 1 天，不影响日常活动或社交",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：情绪低落持续数天，但不影响日常活动或社交",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：抑郁情绪影响日常活动或社交，但仍能进行",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：抑郁情绪使患者无法进行日常活动或社交",
+          "score": 4
+        }
+      ],
+      "help": "询问情绪低落、悲伤、无望或空虚感的持续时间及对生活的影响。"
+    },
+    {
+      "id": "q1_4",
+      "variable": "q1_4",
+      "title": "1.4 焦虑情绪",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无焦虑情绪",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：紧张、担忧或紧绷感每次不超过 1 天，不影响日常或社交",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：每次持续超过 1 天，但不影响日常或社交",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：焦虑影响日常活动或社交，但仍能进行相关活动",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：焦虑使患者无法进行日常活动或社交",
+          "score": 4
+        }
+      ],
+      "help": "包括紧张、担忧、焦虑及惊恐发作，评估持续时间和影响。"
+    },
+    {
+      "id": "q1_5",
+      "variable": "q1_5",
+      "title": "1.5 淡漠",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无淡漠",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：患者或照料者察觉淡漠，但不影响日常活动或社交",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：淡漠影响个别活动或社交",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：淡漠影响大部分日常活动或社交",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：被动退缩，完全丧失主动性",
+          "score": 4
+        }
+      ],
+      "help": "评估自发性活动、主动性、动机与兴趣下降；尽量与抑郁区分。"
+    },
+    {
+      "id": "q1_6",
+      "variable": "q1_6",
+      "title": "1.6 多巴胺失调综合征特征",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无此类问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：存在但通常不造成困扰",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：通常对个人或家庭生活造成一些困扰",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：通常对个人或家庭生活造成许多困扰",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：无法进行日常活动或社交，或无法维持以往个人与家庭生活",
+          "score": 4
+        }
+      ],
+      "help": "询问赌博、过度性行为、重复刻板行为或自行加用多巴胺能药物等冲动控制异常及其后果。"
+    },
+    {
+      "id": "q1_7",
+      "variable": "q1_7",
+      "title": "1.7 睡眠问题",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无睡眠问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：有睡眠问题，但通常能获得整夜休息",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：有睡眠问题，有时不能保持整夜睡眠",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：难以保持整夜睡眠，但通常能睡超过一半时间",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：大部分夜晚不能入睡",
+          "score": 4
+        }
+      ],
+      "help": "询问入睡困难、夜间易醒、早醒及醒后是否获得休息（患者自评）。"
+    },
+    {
+      "id": "q1_8",
+      "variable": "q1_8",
+      "title": "1.8 白天嗜睡",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无白天嗜睡",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：想睡但能保持清醒",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：独处放松时有时会睡着，如阅读或看电视时",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：有时在不该睡的时候睡着，如吃饭或交谈时",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：经常在不该睡的时候睡着，如吃饭或交谈时",
+          "score": 4
+        }
+      ],
+      "help": "评估过去一周白天保持清醒的困难程度（患者自评）。"
+    },
+    {
+      "id": "q1_9",
+      "variable": "q1_9",
+      "title": "1.9 疼痛和其他感觉",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无不适感觉",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：有不适，但做事和与人相处无困难",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：做事或社交有一定困扰",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：造成很大困扰，但仍能做事或社交",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：无法做事或与人相处",
+          "score": 4
+        }
+      ],
+      "help": "询问疼痛、刺痛、抽痛或其他异常感觉对活动的影响（患者自评）。"
+    },
+    {
+      "id": "q1_10",
+      "variable": "q1_10",
+      "title": "1.10 排尿问题",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无排尿问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：尿频或尿急，但不影响日常活动",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：对日常活动有些影响，但无尿失禁",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：对日常活动影响很大，包括尿失禁",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：无法控制排尿，需使用尿垫或导尿管",
+          "score": 4
+        }
+      ],
+      "help": "询问尿急、尿频、夜尿及尿失禁（患者自评）。"
+    },
+    {
+      "id": "q1_11",
+      "variable": "q1_11",
+      "title": "1.11 便秘问题",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无便秘",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：排便需额外用力，但未干扰生活或造成不适",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：造成一些困扰或不适",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：造成很大困扰或明显不适，但仍能做事",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：通常需要他人帮助才能排便",
+          "score": 4
+        }
+      ],
+      "help": "评估排便困难及对生活的影响（患者自评）。"
+    },
+    {
+      "id": "q1_12",
+      "variable": "q1_12",
+      "title": "1.12 站立时头晕",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无头晕或眼前发黑",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：出现但做事不受影响",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：站立时需扶物，但无需坐下或躺下",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：需坐下或躺下以防晕倒或跌倒",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：发生晕厥或跌倒",
+          "score": 4
+        }
+      ],
+      "help": "询问由坐位或卧位站起时的头昏、眩晕或眼前发黑（患者自评）。"
+    },
+    {
+      "id": "q1_13",
+      "variable": "q1_13",
+      "title": "1.13 疲乏",
+      "dimension": "非运动症状",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无疲乏感",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：有疲乏，但不影响做事或与人相处",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：做事或社交有一定困难",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：做事或社交有很大困难，但尚能完成",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：无法做事或与人相处",
+          "score": 4
+        }
+      ],
+      "help": "询问非困倦或悲伤所致的疲乏及其对生活的影响（患者自评）。"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible"
+}

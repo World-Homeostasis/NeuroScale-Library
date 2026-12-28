@@ -27,12 +27,17 @@ def validate(d):
         if 'when' in q:
             w=q['when'];check(set(w['in'])<=seen.get(w['id'],set()),'无效跳题条件')
         check(kind=='single' or not q.get('reverse'),'反向题错误')
+        if kind=='count':
+            check(q.get('unit') and isinstance(q.get('maximum'),int) and 1<=q['maximum']<=10000,'计数单位或上限错误')
         if kind in ('number','timer'):
             check(q.get('unit') and (kind!='timer' or q['unit']=='秒'),'单位错误')
             lows=[x['min'] for x in q['bands']]
             check(sorted(set(lows))==lows,'区间错误')
         ids=opts(q.get('options',d['response_options']))
         seen[k]=ids if kind=='single' else set()
+    if d['scoring_rules']=='grade':
+        q=d['items'][0]
+        check(len(d['items'])==1 and q.get('type','single')=='single' and not q.get('reverse') and all(o['score']==0 for o in q.get('options',d['response_options'])),'分级量表格式错误')
 def build():
     r=load('registry.json');meta=r.pop('entries'); rows=[];prev={};keys=set()
     files=list((R/'scales').rglob('*.json'))

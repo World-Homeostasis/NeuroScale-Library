@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "scale_id": "updrs_p2",
+  "version": 1,
+  "metadata": {
+    "name": "UPDRS（1987 原版）第Ⅱ部分 · 日常生活活动",
+    "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅱ部分（5–17 项）",
+    "direction": "分数越高表示日常活动受限越重",
+    "warning": "第Ⅱ部分共 13 项，0–4 分；按开期与关期分别评估。本表为自编中文录分提示，非官方译本，仅限虚构数据练习。",
+    "abbreviation": "UPDRS Ⅱ",
+    "duration": "约 5 分钟"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+    "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp"
+  ],
+  "disease_category": "帕金森病",
+  "dimensions": [
+    "日常生活活动"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "u2_5",
+      "variable": "u2_5",
+      "title": "5. 言语",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度受影响，无理解困难",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度受影响，有时需他人要求重复",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受影响，经常需他人要求重复",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "大部分时间无法理解",
+          "score": 4
+        }
+      ],
+      "help": "评估说话清晰度、音量及被理解程度。"
+    },
+    {
+      "id": "u2_6",
+      "variable": "u2_6",
+      "title": "6. 唾液",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "口腔唾液轻度但明确增多，可有夜间流涎",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "唾液中度增多，可有少量流涎",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "唾液明显增多并有一定流涎",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "明显流涎，需持续使用纸巾或手帕",
+          "score": 4
+        }
+      ],
+      "help": "询问唾液增多及流涎频率。"
+    },
+    {
+      "id": "u2_7",
+      "variable": "u2_7",
+      "title": "7. 吞咽",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "偶有呛咳",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "有时呛咳",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "需进食软食",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "需鼻胃管或胃造瘘喂养",
+          "score": 4
+        }
+      ],
+      "help": "询问进食呛咳、食物质地及管饲情况。"
+    },
+    {
+      "id": "u2_8",
+      "variable": "u2_8",
+      "title": "8. 书写",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "稍慢或字变小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度缓慢或变小，但所有字迹可辨认",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受影响，部分字迹不能辨认",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "大多数字迹不能辨认",
+          "score": 4
+        }
+      ],
+      "help": "评估字迹大小、速度和可辨认度。"
+    },
+    {
+      "id": "u2_9",
+      "variable": "u2_9",
+      "title": "9. 切食与使用餐具",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "稍慢或笨拙，但无需帮助",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "能切大部分食物，但笨拙缓慢，有时需帮助",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "食物需由他人切好，但仍可缓慢自行进食",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "需他人喂食",
+          "score": 4
+        }
+      ],
+      "help": "评估切食及使用餐具的独立性。"
+    },
+    {
+      "id": "u2_10",
+      "variable": "u2_10",
+      "title": "10. 穿衣",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "稍慢，但无需帮助",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "偶尔需帮助，如扣纽扣、穿袖子",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "需较多帮助，但部分可独立完成",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "完全需他人帮助",
+          "score": 4
+        }
+      ],
+      "help": "评估穿衣及修饰的独立性。"
+    },
+    {
+      "id": "u2_11",
+      "variable": "u2_11",
+      "title": "11. 卫生",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "稍慢，但无需帮助",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "需帮助淋浴或盆浴，或个人卫生动作很慢",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "洗漱、刷牙、梳头或如厕需协助",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "需导尿管或其他机械辅助",
+          "score": 4
+        }
+      ],
+      "help": "评估洗漱、如厕等个人卫生自理能力。"
+    },
+    {
+      "id": "u2_12",
+      "variable": "u2_12",
+      "title": "12. 床上翻身及整理被褥",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "稍慢或笨拙，但无需帮助",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "可自行翻身或整理被褥，但非常困难",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "能开始动作，但不能独自翻身或整理被褥",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "完全无助",
+          "score": 4
+        }
+      ],
+      "help": "评估床上翻身和整理被褥的能力。"
+    },
+    {
+      "id": "u2_13",
+      "variable": "u2_13",
+      "title": "13. 跌倒（与冻结无关）",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "很少跌倒",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "偶尔跌倒，每日少于 1 次",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "平均每日跌倒 1 次",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "每日跌倒超过 1 次",
+          "score": 4
+        }
+      ],
+      "help": "询问过去一周跌倒频率，排除冻结所致。"
+    },
+    {
+      "id": "u2_14",
+      "variable": "u2_14",
+      "title": "14. 行走中冻结",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "很少冻结，可有起步犹豫",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "偶尔冻结",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "经常冻结，偶因冻结跌倒",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "经常因冻结跌倒",
+          "score": 4
+        }
+      ],
+      "help": "询问行走时突然不能迈步、脚像粘在地上的情况。"
+    },
+    {
+      "id": "u2_15",
+      "variable": "u2_15",
+      "title": "15. 行走",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度困难，可有摆臂减少或拖腿",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度困难，但需很少或无帮助",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "行走严重障碍，需协助",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "即使协助也无法行走",
+          "score": 4
+        }
+      ],
+      "help": "评估步行速度、步态及辅助需求。"
+    },
+    {
+      "id": "u2_16",
+      "variable": "u2_16",
+      "title": "16. 震颤（患者主诉任何部位震颤）",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微且不常出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度，困扰患者",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度，影响许多活动",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "明显，影响大部分活动",
+          "score": 4
+        }
+      ],
+      "help": "按患者主诉评估震颤对活动的影响。"
+    },
+    {
+      "id": "u2_17",
+      "variable": "u2_17",
+      "title": "17. 与帕金森综合征相关的感觉症状",
+      "dimension": "日常生活活动",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "偶尔麻木、刺痛或轻度酸痛",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "经常麻木、刺痛或酸痛，但不痛苦",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "频繁疼痛",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "剧烈疼痛",
+          "score": 4
+        }
+      ],
+      "help": "询问麻木、刺痛、酸痛或疼痛的频度和程度。"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible"
+}
