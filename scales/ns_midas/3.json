@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "scale_id": "ns_midas",
+  "version": 3,
+  "metadata": {
+    "name": "偏头痛失能天数合计（MIDAS 完整版）",
+    "source": "Stewart 等 · MIDAS Questionnaire，2001，PMID 11294956（7 项，含附加题）",
+    "direction": "累计失能天数；前 5 项计分，第 6、7 项仅记录",
+    "warning": "按原表记录过去 3 个月的 5 项失能天数并计算总分；第 6 项头痛天数与第 7 项平均疼痛强度仅作记录，不计入总分。每组内不得重复计日。",
+    "abbreviation": "MIDAS",
+    "duration": "约 3 分钟"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "Stewart 等 · MIDAS Questionnaire，2001，PMID 11294956",
+    "https://pubmed.ncbi.nlm.nih.gov/11294956/"
+  ],
+  "disease_category": "头痛",
+  "dimensions": [
+    "失能天数合计"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "d1",
+      "variable": "d1",
+      "title": "1. 工作或上学 · 缺席天数",
+      "dimension": "失能天数合计",
+      "required": true,
+      "type": "count",
+      "unit": "天",
+      "maximum": 92,
+      "help": "过去 3 个月因头痛未能工作或上学的天数。"
+    },
+    {
+      "id": "d2",
+      "variable": "d2",
+      "title": "2. 工作或上学 · 效率下降至少一半的天数（不含缺席）",
+      "dimension": "失能天数合计",
+      "required": true,
+      "type": "count",
+      "unit": "天",
+      "maximum": 92,
+      "help": "过去 3 个月工作或上学时效率下降至少一半的天数，不含完全缺席。"
+    },
+    {
+      "id": "d3",
+      "variable": "d3",
+      "title": "3. 家务 · 未能承担的天数",
+      "dimension": "失能天数合计",
+      "required": true,
+      "type": "count",
+      "unit": "天",
+      "maximum": 92,
+      "help": "过去 3 个月因头痛完全无法承担家务的天数。"
+    },
+    {
+      "id": "d4",
+      "variable": "d4",
+      "title": "4. 家务 · 效率下降至少一半的天数（不含完全未做）",
+      "dimension": "失能天数合计",
+      "required": true,
+      "type": "count",
+      "unit": "天",
+      "maximum": 92,
+      "help": "过去 3 个月做家务时效率下降至少一半的天数，不含完全未做。"
+    },
+    {
+      "id": "d5",
+      "variable": "d5",
+      "title": "5. 家庭、社交或休闲 · 未能参加的天数",
+      "dimension": "失能天数合计",
+      "required": true,
+      "type": "count",
+      "unit": "天",
+      "maximum": 92,
+      "help": "过去 3 个月因头痛未能参加家庭、社交或休闲活动的天数。"
+    },
+    {
+      "id": "d6",
+      "variable": "d6",
+      "title": "6. 过去 3 个月头痛天数（仅记录，不计入总分）",
+      "dimension": "失能天数合计",
+      "required": true,
+      "type": "number",
+      "unit": "天",
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        }
+      ],
+      "help": "填写 0–92 天；此项仅供临床参考，不计入 MIDAS 失能总分。",
+      "maximum": 92
+    },
+    {
+      "id": "d7",
+      "variable": "d7",
+      "title": "7. 头痛平均疼痛程度（0–10 分，仅记录，不计入总分）",
+      "dimension": "失能天数合计",
+      "required": true,
+      "type": "number",
+      "unit": "分",
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        }
+      ],
+      "help": "0 分为无痛，10 分为能想象的最剧烈疼痛；仅记录，不计入总分。",
+      "maximum": 10
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible"
+}

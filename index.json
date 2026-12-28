@@ -5,7 +5,7 @@
   "maintainer": "World-Homeostasis",
   "description": "公开量表订阅目录",
   "homepage": "https://world-homeostasis.github.io/NeuroScale-Library/",
-  "updated_at": "2026-12-28T08:22:29.408Z",
+  "updated_at": "2026-12-28T10:08:15.194Z",
   "scales": [
     {
       "scale_id": "lantern",
@@ -294,6 +294,42 @@
       "size": 3873,
       "sha256": "08432cd908b2e81f81a66b2220db43a3f426df2e74e5bc8333979db3cba958c6",
       "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_midas",
+      "version": 3,
+      "schema_version": 1,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "头痛",
+      "references": [
+        "Stewart 等 · MIDAS Questionnaire，2001，PMID 11294956",
+        "https://pubmed.ncbi.nlm.nih.gov/11294956/"
+      ],
+      "name": "偏头痛失能天数合计（MIDAS 完整版）",
+      "source": "Stewart 等 · MIDAS Questionnaire，2001，PMID 11294956（7 项，含附加题）",
+      "abbreviation": "MIDAS",
+      "duration": "约 3 分钟",
+      "item_count": 7,
+      "maintainer": "World-Homeostasis",
+      "min_app": "0.8.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-28T10:08:15.194Z",
+      "english_name": "Migraine Disability Assessment (MIDAS), complete 7 items",
+      "description": "MIDAS 完整 7 项：前 5 项失能天数计分，第 6 项头痛天数与第 7 项平均疼痛强度仅记录、不计入总分。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "头痛",
+        "偏头痛",
+        "MIDAS",
+        "完整版"
+      ],
+      "changelog": "为第 6 项头痛天数与第 7 项平均疼痛强度补充 maximum 上限（92 天、10 分）；其余内容与 v2 相同。",
+      "published_at": "2026-12-28T10:08:15.194Z",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_midas/3.json",
+      "size": 3915,
+      "sha256": "ca3559e5c7fc5ca71bc674e5c5de9ef5e371967e0b27b16a1fd5cb4216697596",
+      "scoring_changed": true
     },
     {
       "scale_id": "updrs_p1",

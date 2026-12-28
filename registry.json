@@ -5,7 +5,7 @@
   "maintainer": "World-Homeostasis",
   "description": "公开量表订阅目录",
   "homepage": "https://world-homeostasis.github.io/NeuroScale-Library/",
-  "updated_at": "2026-12-28T08:22:29.408Z",
+  "updated_at": "2026-12-28T10:08:15.194Z",
   "entries": {
     "lantern@1": {
       "english_name": "Lantern Matching Practice",
@@ -172,6 +172,20 @@
       "changelog": "补全版：在Ⅰ–Ⅳ主级基础上补充 IA–IVC 亚级选项。",
       "published_at": "2026-12-28T08:22:29.408Z",
       "updated_at": "2026-12-28T08:22:29.408Z"
+    },
+    "ns_midas@3": {
+      "english_name": "Migraine Disability Assessment (MIDAS), complete 7 items",
+      "description": "MIDAS 完整 7 项：前 5 项失能天数计分，第 6 项头痛天数与第 7 项平均疼痛强度仅记录、不计入总分。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "头痛",
+        "偏头痛",
+        "MIDAS",
+        "完整版"
+      ],
+      "min_app": "0.8.0",
+      "changelog": "为第 6 项头痛天数与第 7 项平均疼痛强度补充 maximum 上限（92 天、10 分）；其余内容与 v2 相同。",
+      "published_at": "2026-12-28T10:08:15.194Z",
+      "updated_at": "2026-12-28T10:08:15.194Z"
     }
   }
 }
