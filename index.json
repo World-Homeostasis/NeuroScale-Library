@@ -291,8 +291,8 @@
       "changelog": "补全版：增加第 6 项头痛天数与第 7 项平均疼痛强度（仅记录、不计分），原 5 项计分不变。",
       "published_at": "2026-12-28T08:22:29.408Z",
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_midas/2.json",
-      "size": 3915,
-      "sha256": "eef1a179911df33c8dbb14efb883f505dcf47e2b3fad5f65a771430383bb5f35",
+      "size": 3873,
+      "sha256": "08432cd908b2e81f81a66b2220db43a3f426df2e74e5bc8333979db3cba958c6",
       "scoring_changed": false
     },
     {
