@@ -1,3 +1,14 @@
 __pycache__/
 _site/
 *.pyc
+
+# Machine-specific handoff files and signing material
+/.local/
+password.txt
+*.p12
+*.jks
+*.keystore
+*.nsb
+*.nsd
+*.apk
+*.aab

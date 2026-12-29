@@ -9,7 +9,7 @@ python -c "from scripts.build import validate,load; validate(load('examples/pape
 python scripts/build.py
 ~~~
 
-3. 在客户端从本地导入，核对题干、分支、上下限、结果及导出。也可在安装了 Flutter 且已执行 flutter pub get 的相邻 NeuroScale 仓库中用下列命令批量跑人工样例。它直接调用 Dart 计分核心。
+3. 在客户端从本地导入，核对题干、分支、上下限、结果及导出。也可在安装了 Flutter 且已执行 flutter pub get 的相邻 NeuroScale-Mobile 目录（GitHub 仓库 NeuroScale）中用下列命令批量跑人工样例。它直接调用 Dart 计分核心。
 
 ~~~sh
 dart tools/check_vectors.dart ../NeuroScale-Library/examples/paper.json ../NeuroScale-Library/examples/paper.vectors.json
