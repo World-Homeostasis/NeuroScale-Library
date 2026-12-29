@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "scale_id": "paper_craft",
+  "version": 1,
+  "metadata": {
+    "name": "纸艺练习",
+    "source": "原创合成样例",
+    "direction": "演示计分"
+  },
+  "language": "zh-CN",
+  "license": "仅供订阅与功能演示，保留其他权利",
+  "author": "NeuroScale",
+  "references": [],
+  "disease_category": "演示",
+  "dimensions": [
+    "制作"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "没有",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "有",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "pattern",
+      "variable": "pattern",
+      "title": "选择图案",
+      "dimension": "制作",
+      "required": true,
+      "option_groups": [
+        {
+          "id": "plain",
+          "label": "素色",
+          "options": [
+            "no"
+          ]
+        },
+        {
+          "id": "print",
+          "label": "印花",
+          "options": [
+            "yes"
+          ]
+        }
+      ],
+      "on_group_change": "clear"
+    },
+    {
+      "id": "red",
+      "variable": "red",
+      "title": "红纸",
+      "dimension": "制作",
+      "required": true,
+      "type": "count",
+      "unit": "张",
+      "maximum": 10
+    },
+    {
+      "id": "blue",
+      "variable": "blue",
+      "title": "蓝纸",
+      "dimension": "制作",
+      "required": true,
+      "type": "count",
+      "unit": "张",
+      "maximum": 10
+    },
+    {
+      "id": "size",
+      "variable": "size",
+      "title": "边长",
+      "dimension": "制作",
+      "required": true,
+      "type": "number",
+      "unit": "厘米",
+      "minimum": 1,
+      "maximum": 20,
+      "precision": 1,
+      "scored": false,
+      "allowed_omissions": [
+        {
+          "reason": "na",
+          "label": "未测量",
+          "effect": "missing"
+        }
+      ]
+    }
+  ],
+  "scoring_rules": "mean",
+  "missing_value_policy": "allow_incomplete",
+  "aliases": [
+    "折纸"
+  ],
+  "constraints": [
+    {
+      "type": "sum_max",
+      "items": [
+        "red",
+        "blue"
+      ],
+      "maximum": 10,
+      "message": "纸张合计超过 10 张"
+    }
+  ]
+}

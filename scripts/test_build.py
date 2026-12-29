@@ -31,3 +31,21 @@ try: validate(x)
 except ValueError: pass
 else: raise AssertionError('grade with nonzero score')
 print('12 invalid cases rejected; count and grade accepted')
+
+paper=load('examples/paper.json')
+validate(paper)
+for n,change in [(0,{'on_group_change':'keep'}),(0,{'option_groups':[]}),
+                 (1,{'precision':1}),(2,{'maximum':0}),(3,{'integer_only':True}),
+                 (3,{'minimum':21}),(3,{'allowed_omissions':[]}),(3,{'script':'exec'})]:
+    x=deepcopy(paper)
+    x['items'][n].update(change)
+    try: validate(x)
+    except (ValueError,jsonschema.ValidationError): continue
+    raise AssertionError(change)
+for change in [{'type':'other'},{'items':['red','red']},{'items':['pattern','red']}]:
+    x=deepcopy(paper)
+    x['constraints'][0].update(change)
+    try: validate(x)
+    except (ValueError,jsonschema.ValidationError): continue
+    raise AssertionError(change)
+print('v2 accepted; 11 invalid cases rejected')

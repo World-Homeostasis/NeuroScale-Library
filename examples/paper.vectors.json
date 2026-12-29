@@ -1,0 +1,140 @@
+[
+  {
+    "answers": {
+      "pattern": "no",
+      "red": 0,
+      "blue": 0,
+      "size": 1
+    },
+    "omissions": {},
+    "expected": {
+      "canSubmit": true,
+      "total": 0,
+      "dimensions": {
+        "制作": 0
+      },
+      "complete": true
+    }
+  },
+  {
+    "answers": {
+      "pattern": "yes",
+      "red": 6,
+      "blue": 4,
+      "size": 20
+    },
+    "omissions": {},
+    "expected": {
+      "canSubmit": true,
+      "total": 3.67,
+      "dimensions": {
+        "制作": 11
+      },
+      "complete": true
+    }
+  },
+  {
+    "answers": {
+      "pattern": "no",
+      "red": 2,
+      "blue": 4,
+      "size": 1.5
+    },
+    "omissions": {},
+    "expected": {
+      "canSubmit": true,
+      "total": 2,
+      "dimensions": {
+        "制作": 6
+      },
+      "complete": true
+    }
+  },
+  {
+    "answers": {
+      "pattern": "yes",
+      "red": 6,
+      "blue": 5,
+      "size": 5
+    },
+    "omissions": {},
+    "expected": {
+      "canSubmit": false,
+      "total": null,
+      "dimensions": {
+        "制作": null
+      },
+      "complete": false
+    }
+  },
+  {
+    "answers": {
+      "pattern": "yes",
+      "red": 1,
+      "blue": 2,
+      "size": 20.1
+    },
+    "omissions": {},
+    "expected": {
+      "canSubmit": false,
+      "total": null,
+      "dimensions": {
+        "制作": null
+      },
+      "complete": false
+    }
+  },
+  {
+    "answers": {
+      "pattern": "yes",
+      "red": 1,
+      "blue": 2,
+      "size": 1.55
+    },
+    "omissions": {},
+    "expected": {
+      "canSubmit": false,
+      "total": null,
+      "dimensions": {
+        "制作": null
+      },
+      "complete": false
+    }
+  },
+  {
+    "answers": {
+      "pattern": "no",
+      "red": 0,
+      "blue": 0
+    },
+    "omissions": {
+      "size": "na"
+    },
+    "expected": {
+      "canSubmit": true,
+      "total": null,
+      "dimensions": {
+        "制作": null
+      },
+      "complete": false
+    }
+  },
+  {
+    "answers": {
+      "pattern": "no",
+      "red": 0,
+      "blue": 0
+    },
+    "omissions": {
+      "size": "其他"
+    },
+    "expected": {
+      "canSubmit": false,
+      "total": null,
+      "dimensions": {
+        "制作": null
+      },
+      "complete": false
+    }
+  }
+]

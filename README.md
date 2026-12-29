@@ -1,3 +1,5 @@
-订阅链接
+# NeuroScale Library
 
-<https://world-homeostasis.github.io/NeuroScale-Library/index.json>
+NeuroScale 的公开量表目录。在应用的量表中心手动刷新，预览后选择安装。已安装量表可离线使用。
+
+[订阅地址](https://world-homeostasis.github.io/NeuroScale-Library/index.json) · [作者指南](docs/AUTHOR_GUIDE.md) · [格式说明](docs/FORMAT_SPEC.md) · [计分规则](docs/SCORING_RULES.md) · [版本约定](docs/VERSIONING.md)
