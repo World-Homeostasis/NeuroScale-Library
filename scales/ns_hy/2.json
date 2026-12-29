@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_hy",
+  "version": 2,
+  "metadata": {
+    "name": "改良 Hoehn–Yahr 分期",
+    "abbreviation": "H&Y",
+    "source": "Modified Hoehn and Yahr Scale · FDA 公开资料，第 30 页",
+    "direction": "按所选等级记录，不求和",
+    "warning": "请在备注记录本次药物状态。此处为分期，独立于 UPDRS。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "Modified Hoehn and Yahr Scale · FDA 公开资料，第 30 页",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/nda/98/020667a_medr_P1.pdf#page=30"
+  ],
+  "disease_category": "运动障碍",
+  "dimensions": [
+    "改良 Hoehn–Yahr 分期"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "grade",
+      "variable": "grade",
+      "title": "帕金森病 · 选择本次评估的分期",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "0 期 · 未观察到相关体征"
+        },
+        {
+          "id": "v1",
+          "score": 0,
+          "label": "1 期 · 症状仅见于单侧"
+        },
+        {
+          "id": "v2",
+          "score": 0,
+          "label": "1.5 期 · 单侧受累，同时有躯干中轴表现"
+        },
+        {
+          "id": "v3",
+          "score": 0,
+          "label": "2 期 · 双侧受累，平衡仍正常"
+        },
+        {
+          "id": "v4",
+          "score": 0,
+          "label": "2.5 期 · 双侧轻度受累，后拉试验能自行恢复平衡"
+        },
+        {
+          "id": "v5",
+          "score": 0,
+          "label": "3 期 · 双侧轻至中度受累，有姿势不稳，日常仍可独立"
+        },
+        {
+          "id": "v6",
+          "score": 0,
+          "label": "4 期 · 功能明显受限，仍可不借助他人站立或行走"
+        },
+        {
+          "id": "v7",
+          "score": 0,
+          "label": "5 期 · 无人协助时需使用轮椅或卧床"
+        }
+      ],
+      "required": true,
+      "dimension": "改良 Hoehn–Yahr 分期"
+    }
+  ],
+  "scoring_rules": "grade",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "帕金森病",
+    "Parkinson",
+    "HY",
+    "Hoehn",
+    "Yahr"
+  ]
+}

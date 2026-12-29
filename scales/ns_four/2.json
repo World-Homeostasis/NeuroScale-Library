@@ -1,0 +1,178 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_four",
+  "version": 2,
+  "metadata": {
+    "name": "全面无反应性量表",
+    "abbreviation": "FOUR",
+    "source": "FOUR score · Neurological examination of a comatose patient",
+    "direction": "分数越高表示反应越好",
+    "warning": "无法判断的项目请标记缺失，不自动换算为零。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "FOUR score · Neurological examination of a comatose patient",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605838/"
+  ],
+  "disease_category": "意识与重症",
+  "dimensions": [
+    "E",
+    "M",
+    "B",
+    "R"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "eye",
+      "variable": "eye",
+      "title": "E · 眼部反应",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "刺激后仍闭眼"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "疼痛刺激后睁眼"
+        },
+        {
+          "id": "v2",
+          "score": 2,
+          "label": "大声呼唤后睁眼"
+        },
+        {
+          "id": "v3",
+          "score": 3,
+          "label": "睁眼但不能追视"
+        },
+        {
+          "id": "v4",
+          "score": 4,
+          "label": "睁眼或协助睁眼后可追视，或能按指令眨眼"
+        }
+      ],
+      "required": true,
+      "dimension": "E"
+    },
+    {
+      "id": "motor",
+      "variable": "motor",
+      "title": "M · 运动反应",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "刺激无运动反应或全身肌阵挛持续状态"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "伸展反应"
+        },
+        {
+          "id": "v2",
+          "score": 2,
+          "label": "屈曲反应"
+        },
+        {
+          "id": "v3",
+          "score": 3,
+          "label": "能定位刺激"
+        },
+        {
+          "id": "v4",
+          "score": 4,
+          "label": "能依指令示意，如握拳、竖拇指或比出两指"
+        }
+      ],
+      "required": true,
+      "dimension": "M"
+    },
+    {
+      "id": "brainstem",
+      "variable": "brainstem",
+      "title": "B · 脑干反射",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "瞳孔对光、角膜及咳嗽反射均消失"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "瞳孔对光与角膜反射均消失，仍有咳嗽反射"
+        },
+        {
+          "id": "v2",
+          "score": 2,
+          "label": "瞳孔对光或角膜反射其中一类消失"
+        },
+        {
+          "id": "v3",
+          "score": 3,
+          "label": "一侧瞳孔散大固定"
+        },
+        {
+          "id": "v4",
+          "score": 4,
+          "label": "瞳孔对光及角膜反射均存在"
+        }
+      ],
+      "required": true,
+      "dimension": "B"
+    },
+    {
+      "id": "resp",
+      "variable": "resp",
+      "title": "R · 呼吸模式",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "呼吸暂停或完全跟随呼吸机设定频率"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "插管，实际呼吸频率超过呼吸机设定值"
+        },
+        {
+          "id": "v2",
+          "score": 2,
+          "label": "未插管，节律不规则"
+        },
+        {
+          "id": "v3",
+          "score": 3,
+          "label": "未插管，呈潮式呼吸"
+        },
+        {
+          "id": "v4",
+          "score": 4,
+          "label": "未插管，节律规则"
+        }
+      ],
+      "required": true,
+      "dimension": "R"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "allow_incomplete"
+}

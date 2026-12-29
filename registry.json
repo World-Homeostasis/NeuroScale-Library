@@ -5,7 +5,7 @@
   "maintainer": "World-Homeostasis",
   "description": "公开量表订阅目录",
   "homepage": "https://world-homeostasis.github.io/NeuroScale-Library/",
-  "updated_at": "2026-12-29T12:55:11.276Z",
+  "updated_at": "2026-12-29T13:31:03.213Z",
   "entries": {
     "lantern@1": {
       "english_name": "Lantern Matching Practice",
@@ -321,6 +321,264 @@
       "published_at": "2026-12-29T12:55:11.276Z",
       "updated_at": "2026-12-29T12:55:11.276Z",
       "scoring_changed": true
+    },
+    "ns_mgadl@3": {
+      "description": "MG-ADL · 重症肌无力日常活动（8 项）。自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。 仅供虚构数据测试。",
+      "tags": [
+        "重症肌无力",
+        "MG-ADL"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_qmg@3": {
+      "description": "QMG · 重症肌无力定量评分（13 项）。自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。 仅供虚构数据测试。",
+      "tags": [
+        "重症肌无力",
+        "QMG"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_als@3": {
+      "description": "ALSFRS-R · 肌萎缩侧索硬化功能（12 项）。自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。 仅供虚构数据测试。",
+      "tags": [
+        "运动神经元病",
+        "ALSFRS-R"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_nihss@3": {
+      "description": "NIHSS · 卒中神经功能评分（15 项）。自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。 仅供虚构数据测试。",
+      "tags": [
+        "脑卒中",
+        "NIHSS"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_ais_aps@2": {
+      "description": "AIS-APS · 缺血性卒中相关肺炎（11 项）。自制分项记录模板。未核验院内授权，不含授权版问卷原文。 仅供虚构数据测试。",
+      "tags": [
+        "卒中相关性肺炎",
+        "AIS-APS"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_ich_aps_a@2": {
+      "description": "ICH-APS-A · 脑出血肺炎 · 不含体积（10 项）。自制分项记录模板。未核验院内授权，不含授权版问卷原文。 仅供虚构数据测试。",
+      "tags": [
+        "卒中相关性肺炎",
+        "ICH-APS-A"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_ich_aps_b@2": {
+      "description": "ICH-APS-B · 脑出血肺炎 · 含体积（10 项）。自制分项记录模板。未核验院内授权，不含授权版问卷原文。 仅供虚构数据测试。",
+      "tags": [
+        "卒中相关性肺炎",
+        "ICH-APS-B"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_hy@2": {
+      "description": "H&Y · 改良 Hoehn–Yahr 分期（1 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "运动障碍",
+        "H&Y",
+        "帕金森病",
+        "Parkinson",
+        "HY",
+        "Hoehn",
+        "Yahr"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_mas@2": {
+      "description": "MAS · 改良 Ashworth 肌张力分级（1 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "肌张力与康复",
+        "MAS",
+        "痉挛",
+        "Ashworth"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_mrs@2": {
+      "description": "mRS · 改良 Rankin 量表（1 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "脑卒中",
+        "mRS"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_gcs@2": {
+      "description": "GCS · 格拉斯哥昏迷评分（3 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "意识与重症",
+        "GCS",
+        "意识",
+        "Glasgow",
+        "昏迷"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_four@2": {
+      "description": "FOUR · 全面无反应性量表（4 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "意识与重症",
+        "FOUR"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_abcd2@2": {
+      "description": "ABCD² · 短暂性脑缺血发作风险评分（5 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "脑卒中",
+        "ABCD²",
+        "TIA"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_ich@2": {
+      "description": "ICH Score · 自发性脑出血评分（5 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "脑卒中",
+        "ICH Score",
+        "ICH",
+        "脑出血"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_aspects@2": {
+      "description": "ASPECTS · 大脑中动脉区早期 CT 评分（10 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "脑卒中",
+        "ASPECTS"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_vasc@2": {
+      "description": "CHA₂DS₂-VASc · 房颤血栓栓塞风险（7 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "房颤风险",
+        "CHA₂DS₂-VASc",
+        "心房颤动"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_hasbled@2": {
+      "description": "HAS-BLED · 房颤出血风险（9 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "房颤风险",
+        "HAS-BLED"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_hh@2": {
+      "description": "Hunt–Hess · 蛛网膜下腔出血临床分级（1 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "蛛网膜下腔出血",
+        "Hunt–Hess"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_wfns@2": {
+      "description": "WFNS · 世界神经外科联盟分级（1 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "蛛网膜下腔出血",
+        "WFNS"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_fisher@2": {
+      "description": "Fisher · 原版 Fisher 出血分组（1 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "蛛网膜下腔出血",
+        "Fisher"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_mfisher@2": {
+      "description": "mFisher · 改良 Fisher 出血分级（1 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "蛛网膜下腔出血",
+        "mFisher"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_hb@2": {
+      "description": "House–Brackmann · 面神经功能分级（1 项）。自编中文计分说明，仅限虚构数据测试，非官方译本 仅供虚构数据测试。",
+      "tags": [
+        "周围神经",
+        "House–Brackmann",
+        "面瘫",
+        "HB"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
+      "published_at": "2026-12-29T13:31:03.213Z",
+      "updated_at": "2026-12-29T13:31:03.213Z"
     }
   }
 }

@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_mrs",
+  "version": 2,
+  "metadata": {
+    "name": "改良 Rankin 量表",
+    "abbreviation": "mRS",
+    "source": "Modified Rankin Scale · NCBI Bookshelf, Table 1",
+    "direction": "按所选等级记录，不求和",
+    "warning": "个人练习，非正式译本。仅限虚构数据。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "Modified Rankin Scale · NCBI Bookshelf, Table 1",
+    "https://www.ncbi.nlm.nih.gov/books/NBK580624/table/Ch6-t0001/"
+  ],
+  "disease_category": "脑卒中",
+  "dimensions": [
+    "改良 Rankin 量表"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "grade",
+      "variable": "grade",
+      "title": "选择相应的功能状态",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "0 级 · 无症状"
+        },
+        {
+          "id": "v1",
+          "score": 0,
+          "label": "1 级 · 有症状，但原有职责和活动均可照常完成"
+        },
+        {
+          "id": "v2",
+          "score": 0,
+          "label": "2 级 · 部分原有活动受限，个人事务可独立处理"
+        },
+        {
+          "id": "v3",
+          "score": 0,
+          "label": "3 级 · 需要部分帮助，行走无需他人协助"
+        },
+        {
+          "id": "v4",
+          "score": 0,
+          "label": "4 级 · 行走和个人基本生活均需协助"
+        },
+        {
+          "id": "v5",
+          "score": 0,
+          "label": "5 级 · 卧床、失禁，需要持续照护"
+        },
+        {
+          "id": "v6",
+          "score": 0,
+          "label": "6 级 · 死亡"
+        }
+      ],
+      "required": true,
+      "dimension": "改良 Rankin 量表"
+    }
+  ],
+  "scoring_rules": "grade",
+  "missing_value_policy": "require_visible"
+}

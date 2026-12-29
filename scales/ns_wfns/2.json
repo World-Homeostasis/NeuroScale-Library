@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_wfns",
+  "version": 2,
+  "metadata": {
+    "name": "世界神经外科联盟分级",
+    "abbreviation": "WFNS",
+    "source": "蛛网膜下腔出血临床及影像分级 · 综述",
+    "direction": "按所选等级记录，不求和",
+    "warning": "原版 WFNS。主要缺损指失语、偏瘫或轻偏瘫；不符合任一组合时不强行赋级。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "蛛网膜下腔出血临床及影像分级 · 综述",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904840/"
+  ],
+  "disease_category": "蛛网膜下腔出血",
+  "dimensions": [
+    "世界神经外科联盟分级"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "grade",
+      "variable": "grade",
+      "title": "结合可评估的 GCS 和主要局灶神经功能缺损",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "Ⅰ 级 · GCS 15，无主要局灶缺损"
+        },
+        {
+          "id": "v1",
+          "score": 0,
+          "label": "Ⅱ 级 · GCS 13–14，无主要局灶缺损"
+        },
+        {
+          "id": "v2",
+          "score": 0,
+          "label": "Ⅲ 级 · GCS 13–14，有主要局灶缺损"
+        },
+        {
+          "id": "v3",
+          "score": 0,
+          "label": "Ⅳ 级 · GCS 7–12，局灶缺损不限"
+        },
+        {
+          "id": "v4",
+          "score": 0,
+          "label": "Ⅴ 级 · GCS 3–6，局灶缺损不限"
+        }
+      ],
+      "required": true,
+      "dimension": "世界神经外科联盟分级"
+    }
+  ],
+  "scoring_rules": "grade",
+  "missing_value_policy": "require_visible"
+}

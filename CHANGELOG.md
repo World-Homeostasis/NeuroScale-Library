@@ -1,5 +1,11 @@
 # 目录更新
 
+## 2026-12-29
+
+从 [NeuroScale 公开测试定义](https://github.com/World-Homeostasis/NeuroScale/tree/19e62a862d384293c2aa5c732618e4165d660b16/assets) 迁入 22 份自编录分与分级模板。原有 Engel 和 MIDAS 继续使用目录中已有的完整版本。仅供虚构数据测试，许可及来源见各文件。
+
+## 初始版本
+
 首次发布原创灯笼示例 v1。
 v2 改变选项分值，保留 v1。
 
