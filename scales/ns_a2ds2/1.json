@@ -1,0 +1,150 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_a2ds2",
+  "version": 1,
+  "metadata": {
+    "name": "缺血性卒中后肺炎风险评分",
+    "abbreviation": "A²DS²",
+    "source": "Hoffmann 等，Stroke 2012，A²DS²，PMID 22798325",
+    "direction": "分数越高提示风险越高",
+    "warning": "适用于急性缺血性卒中。吞咽状态未评估时请勿按正常录入。积分不能诊断肺炎。"
+  },
+  "language": "zh-CN",
+  "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+  "author": "NeuroScale",
+  "references": [
+    "Hoffmann 等，Stroke 2012，A²DS²，PMID 22798325",
+    "https://pubmed.ncbi.nlm.nih.gov/22798325/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "o0",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "o1",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄（周岁）",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 150,
+      "unit": "岁",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        },
+        {
+          "min": 75,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "af",
+      "variable": "af",
+      "title": "房颤",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "dysphagia",
+      "variable": "dysphagia",
+      "title": "吞咽障碍",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "有",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "male",
+      "variable": "male",
+      "title": "男性",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "nihss",
+      "variable": "nihss",
+      "title": "入院 NIHSS 总分",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 42,
+      "unit": "分",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        },
+        {
+          "min": 5,
+          "score": 3
+        },
+        {
+          "min": 16,
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "A2DS2",
+    "卒中相关性肺炎",
+    "SAP",
+    "缺血性卒中"
+  ]
+}

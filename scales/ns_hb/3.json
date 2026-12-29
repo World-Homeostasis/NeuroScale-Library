@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_hb",
+  "version": 3,
+  "metadata": {
+    "name": "House–Brackmann 面神经功能分级",
+    "abbreviation": "House–Brackmann",
+    "source": "House-Brackmann Facial Nerve Grading System · NCBI Bookshelf",
+    "direction": "按所选等级记录，不求和",
+    "warning": "个人练习，非正式译本。仅限虚构数据。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "House-Brackmann Facial Nerve Grading System · NCBI Bookshelf",
+    "https://www.ncbi.nlm.nih.gov/books/NBK549815/table/article-21555.table2/"
+  ],
+  "disease_category": "周围神经病",
+  "dimensions": [
+    "面神经功能分级"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "grade",
+      "variable": "grade",
+      "title": "面部运动 · 请备注评估侧别",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "Ⅰ 级 · 各区域活动正常"
+        },
+        {
+          "id": "v1",
+          "score": 0,
+          "label": "Ⅱ 级 · 细看可见轻微无力，轻闭眼即可闭合，口角轻度不对称"
+        },
+        {
+          "id": "v2",
+          "score": 0,
+          "label": "Ⅲ 级 · 活动时明显不对称，额部有部分运动，用力可以闭眼"
+        },
+        {
+          "id": "v3",
+          "score": 0,
+          "label": "Ⅳ 级 · 不对称明显，额部无运动，闭眼不全，口部活动不对称"
+        },
+        {
+          "id": "v4",
+          "score": 0,
+          "label": "Ⅴ 级 · 静态不对称，仅余微弱运动，闭眼不全"
+        },
+        {
+          "id": "v5",
+          "score": 0,
+          "label": "Ⅵ 级 · 完全没有面部运动"
+        }
+      ],
+      "required": true,
+      "dimension": "面神经功能分级"
+    }
+  ],
+  "scoring_rules": "grade",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "面瘫",
+    "HB",
+    "面神经麻痹"
+  ]
+}

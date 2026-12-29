@@ -3,9 +3,9 @@
   "source_id": "neuroscale_official",
   "name": "NeuroScale Library",
   "maintainer": "World-Homeostasis",
-  "description": "公开量表订阅目录",
+  "description": "神经内科量表与评分目录。使用范围见各版本许可和来源。",
   "homepage": "https://world-homeostasis.github.io/NeuroScale-Library/",
-  "updated_at": "2026-12-29T13:31:03.213Z",
+  "updated_at": "2026-12-29T14:14:44.187Z",
   "entries": {
     "lantern@1": {
       "english_name": "Lantern Matching Practice",
@@ -15,7 +15,9 @@
         "跳题"
       ],
       "published_at": "2026-12-26T09:14:07.376Z",
-      "changelog": "初版，选择有得 1 分。"
+      "changelog": "初版，选择有得 1 分。",
+      "withdrawn": true,
+      "updated_at": "2026-12-29T14:14:44.187Z"
     },
     "lantern@2": {
       "english_name": "Lantern Matching Practice",
@@ -25,7 +27,9 @@
         "跳题"
       ],
       "published_at": "2026-12-26T09:16:50.922Z",
-      "changelog": "选择有改为 2 分。仅用于验证版本隔离。"
+      "changelog": "选择有改为 2 分。仅用于验证版本隔离。",
+      "withdrawn": true,
+      "updated_at": "2026-12-29T14:14:44.187Z"
     },
     "mds_updrs_p1@1": {
       "english_name": "MDS-UPDRS Part I: Non-motor Experiences of Daily Living",
@@ -172,7 +176,8 @@
       "min_app": "0.8.0",
       "changelog": "补全版：在Ⅰ–Ⅳ主级基础上补充 IA–IVC 亚级选项。",
       "published_at": "2026-12-28T08:22:29.408Z",
-      "updated_at": "2026-12-28T08:22:29.408Z"
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "withdrawn": true
     },
     "ns_midas@3": {
       "english_name": "Migraine Disability Assessment (MIDAS), complete 7 items",
@@ -579,6 +584,468 @@
       "changelog": "从 NeuroScale 公开测试定义迁入，保留原版本、规则和使用说明。",
       "published_at": "2026-12-29T13:31:03.213Z",
       "updated_at": "2026-12-29T13:31:03.213Z"
+    },
+    "ns_abcd2@3": {
+      "tags": [
+        "TIA",
+        "ABCD2",
+        "缺血性卒中"
+      ],
+      "description": "0–7 分。单侧无力与语言障碍不叠加。不能单凭总分决定就诊时机。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_aspects@3": {
+      "tags": [
+        "缺血性卒中",
+        "影像"
+      ],
+      "description": "0–10 分。按同侧十个区域记录，分数越低，早期缺血改变范围越大。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_nihss@4": {
+      "tags": [
+        "脑卒中",
+        "神经功能缺损"
+      ],
+      "description": "0–42 分。左右肢体分开记录，无法评估项不得按正常补零。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "明确意识提问中非失语例外的适用情形，分值未变。"
+    },
+    "ns_mrs@3": {
+      "tags": [
+        "脑卒中",
+        "功能结局",
+        "残疾"
+      ],
+      "description": "0–6 级。记录评估时点的功能状态，6 级表示死亡。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_ich@3": {
+      "tags": [
+        "脑出血",
+        "ICH"
+      ],
+      "description": "0–6 分。按入院 GCS、年龄、血肿体积、脑室受累及幕下起源计分。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_fisher@3": {
+      "tags": [
+        "蛛网膜下腔出血",
+        "SAH",
+        "影像"
+      ],
+      "description": "CT 分为 1–4 组。组号不表示风险依次递增。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_mfisher@3": {
+      "tags": [
+        "蛛网膜下腔出血",
+        "SAH",
+        "影像"
+      ],
+      "description": "0–4 级。结合蛛网膜下腔积血厚度和脑室积血，与原版分开记录。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_hh@3": {
+      "tags": [
+        "蛛网膜下腔出血",
+        "SAH",
+        "临床分级"
+      ],
+      "description": "Ⅰ–Ⅴ 级。记录基础临床表现，未自动按合并症调整。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_wfns@3": {
+      "tags": [
+        "蛛网膜下腔出血",
+        "SAH",
+        "临床分级"
+      ],
+      "description": "Ⅰ–Ⅴ 级。结合 GCS 与主要局灶缺损，使用原版分级。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_vasc@3": {
+      "tags": [
+        "房颤",
+        "CHA2DS2-VASc",
+        "卒中预防"
+      ],
+      "description": "0–9 分。保留性别项，年龄只计一档。与 CHA₂DS₂-VA 区分。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_hasbled@3": {
+      "tags": [
+        "房颤",
+        "抗凝",
+        "卒中预防"
+      ],
+      "description": "0–9 分。肝与肾、药物与饮酒各自计分，不能单独据此决定抗凝。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_ais_aps@3": {
+      "tags": [
+        "卒中相关性肺炎",
+        "SAP",
+        "缺血性卒中"
+      ],
+      "description": "0–35 分。按入院资料记录，含 OCSP 分型和血糖，仅供虚拟验证。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_ich_aps_a@3": {
+      "tags": [
+        "卒中相关性肺炎",
+        "SAP",
+        "脑出血"
+      ],
+      "description": "0–23 分。包含 GCS 和脑室受累，不需要血肿体积，仅供虚拟验证。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_ich_aps_b@3": {
+      "tags": [
+        "卒中相关性肺炎",
+        "SAP",
+        "脑出血"
+      ],
+      "description": "0–26 分。幕上、幕下体积按位置二选一，仅供虚拟验证。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_gcs@3": {
+      "tags": [
+        "昏迷",
+        "意识障碍",
+        "Glasgow"
+      ],
+      "description": "3–15 分。分开记录睁眼、言语和运动反应，无法评估时不凑总分。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_four@3": {
+      "tags": [
+        "昏迷",
+        "意识障碍"
+      ],
+      "description": "0–16 分。记录眼部、运动、脑干反射及呼吸模式。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_engel@3": {
+      "tags": [
+        "癫痫外科",
+        "术后随访"
+      ],
+      "description": "Ⅰ–Ⅳ 级，共 13 个亚级。ⅢB 要求累计无发作时间超过随访期一半且至少 2 年。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "修正ⅢB的两年条件，明确ⅡA的致残性限定和ⅣA与ⅢA的区别。旧记录仍按原快照显示。",
+      "english_name": "Engel Outcome Classification (with subclasses)"
+    },
+    "ns_hy@3": {
+      "tags": [
+        "帕金森病",
+        "Parkinson",
+        "HY"
+      ],
+      "description": "0–5 期，含 1.5 和 2.5 期。另记用药状态。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_als@4": {
+      "tags": [
+        "ALS",
+        "运动神经元病",
+        "渐冻症"
+      ],
+      "description": "0–48 分。第 5 项依营养来源选一个分支，分数越高表示功能保留越好。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_mgadl@4": {
+      "tags": [
+        "重症肌无力",
+        "MG"
+      ],
+      "description": "0–24 分。记录八项日常表现，分数越高表示受限越重。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_qmg@4": {
+      "tags": [
+        "重症肌无力",
+        "MG"
+      ],
+      "description": "0–39 分。记录十三项规范检查结果，握力须区分左右及性别。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_hb@3": {
+      "tags": [
+        "面瘫",
+        "HB",
+        "面神经麻痹"
+      ],
+      "description": "Ⅰ–Ⅵ 级。记录受评侧别，区分静态对称性与主动运动。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_mas@3": {
+      "tags": [
+        "痉挛",
+        "Ashworth",
+        "肌张力"
+      ],
+      "description": "0、1、1+、2、3、4 共六级。每次评估一侧一个肌群。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。"
+    },
+    "ns_midas@5": {
+      "tags": [
+        "偏头痛",
+        "失能"
+      ],
+      "description": "回顾过去 3 个月。前五项累计失能天数，头痛天数与疼痛强度另记。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "english_name": "Migraine Disability Assessment (MIDAS), complete 7 items"
+    },
+    "updrs_p1@3": {
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "非运动症状"
+      ],
+      "description": "本分部独立计分，范围 0–16 分。请核对版本与分部，勿与另一版混算。",
+      "min_app": "1.0.2",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "UPDRS Part I: Mentation, Behavior and Mood"
+    },
+    "updrs_p2@3": {
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "日常生活"
+      ],
+      "description": "本分部独立计分，范围 0–52 分。请核对版本与分部，勿与另一版混算。",
+      "min_app": "1.0.2",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "UPDRS Part II: Activities of Daily Living"
+    },
+    "updrs_p3@3": {
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "运动检查"
+      ],
+      "description": "本分部独立计分，范围 0–108 分。请核对版本与分部，勿与另一版混算。",
+      "min_app": "1.0.2",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "UPDRS Part III: Motor Examination"
+    },
+    "updrs_p4@3": {
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "并发症"
+      ],
+      "description": "本分部独立计分，范围 0–23 分。请核对版本与分部，勿与另一版混算。",
+      "min_app": "1.0.2",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "UPDRS Part IV: Complications of Therapy"
+    },
+    "mds_updrs_p1@3": {
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "非运动症状"
+      ],
+      "description": "本分部独立计分，范围 0–52 分。请核对版本与分部，勿与另一版混算。",
+      "min_app": "1.0.2",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "MDS-UPDRS Part I: Non-motor Experiences of Daily Living"
+    },
+    "mds_updrs_p2@3": {
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "日常生活"
+      ],
+      "description": "本分部独立计分，范围 0–52 分。请核对版本与分部，勿与另一版混算。",
+      "min_app": "1.0.2",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "MDS-UPDRS Part II: Motor Experiences of Daily Living"
+    },
+    "mds_updrs_p3@3": {
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "运动检查"
+      ],
+      "description": "本分部独立计分，范围 0–132 分。请核对版本与分部，勿与另一版混算。",
+      "min_app": "1.0.2",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "MDS-UPDRS Part III: Motor Examination"
+    },
+    "mds_updrs_p4@3": {
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "并发症"
+      ],
+      "description": "本分部独立计分，范围 0–24 分。请核对版本与分部，勿与另一版混算。",
+      "min_app": "1.0.2",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "MDS-UPDRS Part IV: Motor Complications"
+    },
+    "ns_a2ds2@1": {
+      "tags": [
+        "A2DS2",
+        "卒中相关性肺炎",
+        "SAP",
+        "缺血性卒中"
+      ],
+      "description": "0–10 分。记录急性缺血性卒中后住院期间肺炎风险因素。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–10 分。记录急性缺血性卒中后住院期间肺炎风险因素。"
+    },
+    "ns_thrive@1": {
+      "tags": [
+        "缺血性卒中",
+        "血管内治疗",
+        "预后"
+      ],
+      "description": "0–9 分。综合年龄、卒中严重程度及三项病史。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–9 分。综合年龄、卒中严重程度及三项病史。"
+    },
+    "ns_hiat@1": {
+      "tags": [
+        "缺血性卒中",
+        "血管内治疗",
+        "预后"
+      ],
+      "description": "0–3 分。按年龄、基线 NIHSS 和入院血糖计分。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–3 分。按年龄、基线 NIHSS 和入院血糖计分。"
+    },
+    "ns_gcsp@1": {
+      "tags": [
+        "颅脑损伤",
+        "昏迷",
+        "瞳孔",
+        "GCS-P"
+      ],
+      "description": "1–15 分。由完整 GCS 总分减去无对光反应的瞳孔数。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。1–15 分。由完整 GCS 总分减去无对光反应的瞳孔数。"
+    },
+    "ns_stess@1": {
+      "tags": [
+        "癫痫持续状态",
+        "SE",
+        "神经重症"
+      ],
+      "description": "0–6 分。记录成人癫痫持续状态起始时的严重程度。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–6 分。记录成人癫痫持续状态起始时的严重程度。"
+    },
+    "ns_mrc_sum@1": {
+      "tags": [
+        "肌力",
+        "MRC",
+        "MRCsum",
+        "GBS",
+        "吉兰-巴雷综合征"
+      ],
+      "description": "0–60 分。六组动作各评左右侧，可供 EGRIS 与 mEGOS 录入。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–60 分。六组动作各评左右侧，可供 EGRIS 与 mEGOS 录入。"
+    },
+    "ns_egris@1": {
+      "tags": [
+        "GBS",
+        "吉兰-巴雷综合征",
+        "格林巴利综合征",
+        "机械通气"
+      ],
+      "description": "0–7 分。入院评估首周内需要机械通气的风险。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–7 分。入院评估首周内需要机械通气的风险。"
+    },
+    "ns_megos_admit@1": {
+      "tags": [
+        "GBS",
+        "吉兰-巴雷综合征",
+        "格林巴利综合征",
+        "mEGOS",
+        "步行能力"
+      ],
+      "description": "0–9 分。使用入院时的肌力评估后续不能独立行走的风险。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–9 分。使用入院时的肌力评估后续不能独立行走的风险。"
+    },
+    "ns_megos_day7@1": {
+      "tags": [
+        "GBS",
+        "吉兰-巴雷综合征",
+        "格林巴利综合征",
+        "mEGOS",
+        "步行能力"
+      ],
+      "description": "0–12 分。使用入院第 7 天的肌力评估后续不能独立行走的风险。",
+      "min_app": "1.0.0",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–12 分。使用入院第 7 天的肌力评估后续不能独立行走的风险。"
     }
   }
 }

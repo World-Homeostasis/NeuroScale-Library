@@ -1,0 +1,261 @@
+{
+  "schema_version": 2,
+  "scale_id": "mds_updrs_p4",
+  "version": 3,
+  "metadata": {
+    "name": "MDS-UPDRS（2008 版）第Ⅳ部分 · 运动并发症",
+    "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅳ部分（4.1–4.6）",
+    "direction": "分数越高表示运动并发症影响越重",
+    "warning": "第Ⅳ部分评估异动症、运动波动与痛性关期肌张力障碍，共 6 项。本表为自编中文录分提示，非官方译本，仅限虚构数据练习。",
+    "abbreviation": "MDS-UPDRS Ⅳ",
+    "duration": "约 5 分钟"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+    "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+    "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+    "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+  ],
+  "disease_category": "运动障碍",
+  "dimensions": [
+    "运动并发症"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "q4_1",
+      "variable": "q4_1",
+      "title": "4.1 出现异动症的时间",
+      "dimension": "运动并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无异动症",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "占清醒时间不足 25%",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "占清醒时间 26%–50%",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "占清醒时间 51%–75%",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "占清醒时间超过 75%",
+          "score": 4
+        }
+      ],
+      "help": "确定每日清醒时间及异动症（不含震颤和清晨/夜间痛性肌张力障碍）时间并计算比例。"
+    },
+    {
+      "id": "q4_2",
+      "variable": "q4_2",
+      "title": "4.2 异动症对生活功能的影响",
+      "dimension": "运动并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无异动症，或对日常活动及社交无影响",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：对很少活动有影响，出现异动时仍能完成所有活动及社交",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：对许多活动有影响，但出现异动时仍能完成所有活动及社交",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：影响活动，出现异动时不能完成某些活动或社交",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：严重影响，出现异动时通常无法完成大部分活动或社交",
+          "score": 4
+        }
+      ],
+      "help": "结合患者、照料者回答及诊室观察评估。"
+    },
+    {
+      "id": "q4_3",
+      "variable": "q4_3",
+      "title": "4.3 出现关期的时间",
+      "dimension": "运动并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无关期",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "占清醒时间不足 25%",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "占清醒时间 26%–50%",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "占清醒时间 51%–75%",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "占清醒时间超过 75%",
+          "score": 4
+        }
+      ],
+      "help": "利用 4.1 的每日清醒时间，确定每日关期时间并计算比例。"
+    },
+    {
+      "id": "q4_4",
+      "variable": "q4_4",
+      "title": "4.4 运动波动对生活功能的影响",
+      "dimension": "运动并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无运动波动，或对日常活动及社交无影响",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：对很少活动有影响，开期能进行的活动关期也能完成",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：对许多活动有影响，开期能进行的活动关期也能完成",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：影响活动，开期能进行的某些活动或社交关期不能完成",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：影响活动，开期能进行的大部分活动或社交关期不能完成",
+          "score": 4
+        }
+      ],
+      "help": "比较开期与关期的活动能力及对日常活动、社交的影响。"
+    },
+    {
+      "id": "q4_5",
+      "variable": "q4_5",
+      "title": "4.5 运动波动的复杂性",
+      "dimension": "运动并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无运动波动",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：关期总是或超过 75% 的时间可以预测",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：关期 51%–75% 的时间可以预测",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：关期 26%–50% 的时间可以预测",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：关期不超过 25% 的时间可以预测，几乎不能预测",
+          "score": 4
+        }
+      ],
+      "help": "判断关期是否可依据服药剂量、时间、进食等因素预测。"
+    },
+    {
+      "id": "q4_6",
+      "variable": "q4_6",
+      "title": "4.6 痛性关期肌张力障碍",
+      "dimension": "运动并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无肌张力障碍或无关期",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "占关期时间不足 25%",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "占关期时间 26%–50%",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "占关期时间 51%–75%",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "占关期时间超过 75%",
+          "score": 4
+        }
+      ],
+      "help": "利用 4.3 的每日关期时间，评估其中痛性痉挛或抽筋的时间比例。"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "Parkinson",
+    "帕金森病",
+    "运动障碍"
+  ],
+  "rating_form": {
+    "item_count": 6
+  }
+}

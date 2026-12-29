@@ -1,0 +1,149 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_gcs",
+  "version": 3,
+  "metadata": {
+    "name": "格拉斯哥昏迷评分（成人）",
+    "abbreviation": "GCS",
+    "source": "Glasgow Coma Scale · Structured approach",
+    "direction": "分数越高表示反应越好",
+    "warning": "成人版。插管等原因导致无法评估时标记缺失，不按最低分处理。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "Glasgow Coma Scale · Structured approach",
+    "https://www.glasgowcomascale.org/what-is-gcs/"
+  ],
+  "disease_category": "意识与重症",
+  "dimensions": [
+    "E",
+    "V",
+    "M"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "eye",
+      "variable": "eye",
+      "title": "E · 睁眼反应",
+      "options": [
+        {
+          "id": "v0",
+          "score": 1,
+          "label": "无睁眼"
+        },
+        {
+          "id": "v1",
+          "score": 2,
+          "label": "加压刺激后睁眼"
+        },
+        {
+          "id": "v2",
+          "score": 3,
+          "label": "听到声音后睁眼"
+        },
+        {
+          "id": "v3",
+          "score": 4,
+          "label": "自发睁眼"
+        }
+      ],
+      "required": true,
+      "dimension": "E"
+    },
+    {
+      "id": "verbal",
+      "variable": "verbal",
+      "title": "V · 言语反应",
+      "options": [
+        {
+          "id": "v0",
+          "score": 1,
+          "label": "无声音"
+        },
+        {
+          "id": "v1",
+          "score": 2,
+          "label": "只能发声，听不出词语"
+        },
+        {
+          "id": "v2",
+          "score": 3,
+          "label": "可说出单词，不能连贯交谈"
+        },
+        {
+          "id": "v3",
+          "score": 4,
+          "label": "可以交谈，但有定向障碍"
+        },
+        {
+          "id": "v4",
+          "score": 5,
+          "label": "对人物、地点和时间定向正确"
+        }
+      ],
+      "required": true,
+      "dimension": "V"
+    },
+    {
+      "id": "motor",
+      "variable": "motor",
+      "title": "M · 最佳运动反应",
+      "options": [
+        {
+          "id": "v0",
+          "score": 1,
+          "label": "无反应"
+        },
+        {
+          "id": "v1",
+          "score": 2,
+          "label": "伸展反应"
+        },
+        {
+          "id": "v2",
+          "score": 3,
+          "label": "异常屈曲"
+        },
+        {
+          "id": "v3",
+          "score": 4,
+          "label": "正常屈曲回撤"
+        },
+        {
+          "id": "v4",
+          "score": 5,
+          "label": "能定位刺激部位"
+        },
+        {
+          "id": "v5",
+          "score": 6,
+          "label": "能按指令完成动作"
+        }
+      ],
+      "required": true,
+      "dimension": "M"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "allow_incomplete",
+  "aliases": [
+    "意识",
+    "Glasgow",
+    "昏迷",
+    "意识障碍"
+  ]
+}

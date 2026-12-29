@@ -3,9 +3,9 @@
   "source_id": "neuroscale_official",
   "name": "NeuroScale Library",
   "maintainer": "World-Homeostasis",
-  "description": "公开量表订阅目录",
+  "description": "神经内科量表与评分目录。使用范围见各版本许可和来源。",
   "homepage": "https://world-homeostasis.github.io/NeuroScale-Library/",
-  "updated_at": "2026-12-29T13:31:03.213Z",
+  "updated_at": "2026-12-29T14:14:44.187Z",
   "scales": [
     {
       "scale_id": "lantern",
@@ -23,8 +23,8 @@
       "item_count": 2,
       "maintainer": "World-Homeostasis",
       "min_app": "0.6.0",
-      "withdrawn": false,
-      "updated_at": "2026-12-26T09:14:07.376Z",
+      "withdrawn": true,
+      "updated_at": "2026-12-29T14:14:44.187Z",
       "english_name": "Lantern Matching Practice",
       "description": "想象一幅灯会画面，试用条件跳题。仅供演示，不用于诊疗。",
       "tags": [
@@ -54,8 +54,8 @@
       "item_count": 2,
       "maintainer": "World-Homeostasis",
       "min_app": "0.6.0",
-      "withdrawn": false,
-      "updated_at": "2026-12-26T09:16:50.922Z",
+      "withdrawn": true,
+      "updated_at": "2026-12-29T14:14:44.187Z",
       "english_name": "Lantern Matching Practice",
       "description": "想象一幅灯会画面，试用条件跳题。仅供演示，不用于诊疗。",
       "tags": [
@@ -147,6 +147,44 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "mds_updrs_p1",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "运动障碍",
+      "references": [
+        "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+        "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+        "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+      ],
+      "name": "MDS-UPDRS（2008 版）第Ⅰ部分 · 非运动症状对日常生活的影响",
+      "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅰ部分（1.1–1.13）",
+      "abbreviation": "MDS-UPDRS Ⅰ",
+      "duration": "约 5–10 分钟",
+      "item_count": 13,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "非运动症状"
+      ],
+      "description": "本分部独立计分，范围 0–52 分。请核对版本与分部，勿与另一版混算。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "MDS-UPDRS Part I: Non-motor Experiences of Daily Living",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p1/3.json",
+      "size": 14297,
+      "sha256": "65e84bdc85f6d041a9b953cc3d12b5f03bec49cc069ef574a814c01224c33e9b",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "mds_updrs_p2",
       "version": 1,
       "schema_version": 1,
@@ -221,6 +259,44 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p2/2.json",
       "size": 13627,
       "sha256": "d5f1aa2844e3d2545ca4d3b737467eab782d4246ca439f2275b103e5290f473c",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "mds_updrs_p2",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "运动障碍",
+      "references": [
+        "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+        "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+        "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+      ],
+      "name": "MDS-UPDRS（2008 版）第Ⅱ部分 · 运动症状对日常生活的影响",
+      "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅱ部分（2.1–2.13）",
+      "abbreviation": "MDS-UPDRS Ⅱ",
+      "duration": "约 5–10 分钟",
+      "item_count": 13,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "日常生活"
+      ],
+      "description": "本分部独立计分，范围 0–52 分。请核对版本与分部，勿与另一版混算。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "MDS-UPDRS Part II: Motor Experiences of Daily Living",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p2/3.json",
+      "size": 13627,
+      "sha256": "ca4452d2aac9dd9e0823042040d91c1604cda1bb4f7c23367e29a59222e8450a",
       "scoring_changed": false
     },
     {
@@ -303,6 +379,44 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "mds_updrs_p3",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "运动障碍",
+      "references": [
+        "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+        "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+        "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+      ],
+      "name": "MDS-UPDRS（2008 版）第Ⅲ部分 · 运动检查",
+      "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅲ部分（3.1–3.18，33 个评分位置）",
+      "abbreviation": "MDS-UPDRS Ⅲ",
+      "duration": "约 15–20 分钟",
+      "item_count": 33,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "运动检查"
+      ],
+      "description": "本分部独立计分，范围 0–132 分。请核对版本与分部，勿与另一版混算。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "MDS-UPDRS Part III: Motor Examination",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p3/3.json",
+      "size": 35977,
+      "sha256": "bd8dd6b27658d05f66ebce1c4dc9fc24bcbd2d59f62a238c437dcff248fe57bb",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "mds_updrs_p4",
       "version": 1,
       "schema_version": 1,
@@ -380,6 +494,78 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "mds_updrs_p4",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "运动障碍",
+      "references": [
+        "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+        "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+        "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+      ],
+      "name": "MDS-UPDRS（2008 版）第Ⅳ部分 · 运动并发症",
+      "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅳ部分（4.1–4.6）",
+      "abbreviation": "MDS-UPDRS Ⅳ",
+      "duration": "约 5 分钟",
+      "item_count": 6,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "并发症"
+      ],
+      "description": "本分部独立计分，范围 0–24 分。请核对版本与分部，勿与另一版混算。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "MDS-UPDRS Part IV: Motor Complications",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p4/3.json",
+      "size": 7444,
+      "sha256": "4ed81f169f3d0d6c941b647fc6686ad201d2ffb36fb3de5d7dd6ba8b73270f3a",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_a2ds2",
+      "version": 1,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "Hoffmann 等，Stroke 2012，A²DS²，PMID 22798325",
+        "https://pubmed.ncbi.nlm.nih.gov/22798325/"
+      ],
+      "name": "缺血性卒中后肺炎风险评分",
+      "abbreviation": "A²DS²",
+      "source": "Hoffmann 等，Stroke 2012，A²DS²，PMID 22798325",
+      "item_count": 5,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "A2DS2",
+        "卒中相关性肺炎",
+        "SAP",
+        "缺血性卒中"
+      ],
+      "description": "0–10 分。记录急性缺血性卒中后住院期间肺炎风险因素。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–10 分。记录急性缺血性卒中后住院期间肺炎风险因素。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_a2ds2/1.json",
+      "size": 3083,
+      "sha256": "1f49b7f258a754a327e6089d9ce172a71e352da0a2c4bb5ae8de1b9dafa8efdb",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_abcd2",
       "version": 2,
       "schema_version": 2,
@@ -413,6 +599,39 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_abcd2",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "European Stroke Organisation guidelines on management of TIA, 2021",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8370080/"
+      ],
+      "name": "短暂性脑缺血发作后卒中风险评分",
+      "abbreviation": "ABCD²",
+      "source": "European Stroke Organisation guidelines on management of TIA, 2021",
+      "item_count": 5,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "TIA",
+        "ABCD2",
+        "缺血性卒中"
+      ],
+      "description": "0–7 分。单侧无力与语言障碍不叠加。不能单凭总分决定就诊时机。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_abcd2/3.json",
+      "size": 3398,
+      "sha256": "cc64bb6c69fe73e6b08da816e1730b8e1c39ee70689e102503e152e6db550440",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_ais_aps",
       "version": 2,
       "schema_version": 2,
@@ -442,6 +661,39 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_ais_aps/2.json",
       "size": 5888,
       "sha256": "21f526375840c479ba675489d3208ea855cc11d902361206212cfc7088d037e8",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_ais_aps",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自制分项记录模板。未核验院内授权，不含授权版问卷原文。",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "https://cmab.yiigle.com/uploads/guide_html/%E5%8D%92%E4%B8%AD%E7%9B%B8%E5%85%B3%E6%80%A7%E8%82%BA%E7%82%8E%E8%AF%8A%E6%B2%BB%E4%B8%AD%E5%9B%BD%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86%EF%BC%882019%E6%9B%B4%E6%96%B0%E7%89%88%EF%BC%89.html",
+        "AIS-APS · 急性缺血性卒中后肺炎风险预测（2013）\nPMID 23482598\nhttps://pubmed.ncbi.nlm.nih.gov/23482598/"
+      ],
+      "name": "急性缺血性卒中相关性肺炎风险评分",
+      "abbreviation": "AIS-APS",
+      "source": "卒中相关性肺炎诊治中国专家共识（2019更新版）表1",
+      "item_count": 11,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "卒中相关性肺炎",
+        "SAP",
+        "缺血性卒中"
+      ],
+      "description": "0–35 分。按入院资料记录，含 OCSP 分型和血糖，仅供虚拟验证。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_ais_aps/3.json",
+      "size": 6021,
+      "sha256": "cba55f4106abd76caba82aa0fedec83a42c50316ded9ec186f7bdfb148ec0e62",
       "scoring_changed": false
     },
     {
@@ -479,6 +731,41 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_als",
+      "version": 4,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "神经肌肉病",
+      "references": [
+        "ALSFRS-R · May 2015 计分表及 CAPTURE ALS SOP（2022）",
+        "https://endals.altervista.org/downloads/ALS_FunctionalRatingScale2015.pdf",
+        "https://captureals.ca/wp-content/uploads/2025/03/SOP02EN01-ALSFRS-R-22Feb2022-CAPTURE-ALS.pdf#page=5",
+        "ALSFRS-R · 纳入呼吸功能评估的修订版（1999）\nPMID 10540002\nhttps://pubmed.ncbi.nlm.nih.gov/10540002/"
+      ],
+      "name": "肌萎缩侧索硬化功能评定量表（修订版）",
+      "abbreviation": "ALSFRS-R",
+      "source": "ALSFRS-R · May 2015 计分表及 CAPTURE ALS SOP（2022）",
+      "item_count": 12,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "ALS",
+        "运动神经元病",
+        "渐冻症"
+      ],
+      "description": "0–48 分。第 5 项依营养来源选一个分支，分数越高表示功能保留越好。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_als/4.json",
+      "size": 12704,
+      "sha256": "cca601c8f07282a156f711e956797105fc0438ebf0991d6a8b9114eeb17c26db",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_aspects",
       "version": 2,
       "schema_version": 2,
@@ -511,6 +798,72 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_aspects",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "ASPECTS · 大脑中动脉供血区 CT 分区方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7974585/"
+      ],
+      "name": "大脑中动脉供血区早期缺血 CT 评分",
+      "abbreviation": "ASPECTS",
+      "source": "ASPECTS · 大脑中动脉供血区 CT 分区方法",
+      "item_count": 10,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "缺血性卒中",
+        "影像"
+      ],
+      "description": "0–10 分。按同侧十个区域记录，分数越低，早期缺血改变范围越大。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_aspects/3.json",
+      "size": 5319,
+      "sha256": "5663929e791b982b98643714c3600401d2bea3141d06a00fd96fc2d03bd3b577",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_egris",
+      "version": 1,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+      "author": "NeuroScale",
+      "disease_category": "周围神经病",
+      "references": [
+        "Doets 等，Ann Neurol 2022，EGRIS 国际验证，表 1",
+        "https://doi.org/10.1002/ana.26312"
+      ],
+      "name": "吉兰–巴雷综合征呼吸功能不全风险评分",
+      "abbreviation": "EGRIS",
+      "source": "Doets 等，Ann Neurol 2022，EGRIS 国际验证，表 1",
+      "item_count": 3,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "GBS",
+        "吉兰-巴雷综合征",
+        "格林巴利综合征",
+        "机械通气"
+      ],
+      "description": "0–7 分。入院评估首周内需要机械通气的风险。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–7 分。入院评估首周内需要机械通气的风险。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_egris/1.json",
+      "size": 2699,
+      "sha256": "35e0023febbe98a7836ff71ce4c430fb1446739052c3d4a54296f8f7ee8ba233",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_engel",
       "version": 2,
       "schema_version": 1,
@@ -530,8 +883,8 @@
       "item_count": 1,
       "maintainer": "World-Homeostasis",
       "min_app": "0.8.0",
-      "withdrawn": false,
-      "updated_at": "2026-12-28T08:22:29.408Z",
+      "withdrawn": true,
+      "updated_at": "2026-12-29T14:14:44.187Z",
       "english_name": "Engel Outcome Classification (with subclasses)",
       "description": "Engel 术后发作结局完整分级，含Ⅰ–Ⅳ级及 IA–IVC 亚级；单项分级不求和。自编中文录分提示，仅供虚构数据练习。",
       "tags": [
@@ -546,6 +899,42 @@
       "size": 3497,
       "sha256": "a6dce83b55e4b9f16cbeaba21ce6b12141baf807ace03e7b7a74fd0030e78f59",
       "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_engel",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "癫痫",
+      "references": [
+        "Engel J Jr. Outcome with respect to epileptic seizures. In: Surgical Treatment of the Epilepsies. 2nd ed. New York: Raven Press; 1993:609-621.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4812270/",
+        "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD010541.pub3/full",
+        "https://www.seizure-journal.com/article/S1059-1311(12)00179-3/fulltext"
+      ],
+      "name": "癫痫术后发作结局分级",
+      "source": "Engel 术后发作结局分类（1987/1993，含亚级）",
+      "abbreviation": "Engel",
+      "duration": "1 分钟",
+      "item_count": 1,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "癫痫外科",
+        "术后随访"
+      ],
+      "description": "Ⅰ–Ⅳ 级，共 13 个亚级。ⅢB 要求累计无发作时间超过随访期一半且至少 2 年。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "修正ⅢB的两年条件，明确ⅡA的致残性限定和ⅣA与ⅢA的区别。旧记录仍按原快照显示。",
+      "english_name": "Engel Outcome Classification (with subclasses)",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_engel/3.json",
+      "size": 3685,
+      "sha256": "75f221a72e465eac7a83b968e077f3f3c176db074bc4258590ee7b13d71b0c33",
+      "scoring_changed": true
     },
     {
       "scale_id": "ns_fisher",
@@ -580,6 +969,39 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_fisher",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "Fisher 原版 CT 分组及常见误用",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6838856/"
+      ],
+      "name": "Fisher 分组（原版）",
+      "abbreviation": "Fisher",
+      "source": "Fisher 原版 CT 分组及常见误用",
+      "item_count": 1,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "蛛网膜下腔出血",
+        "SAH",
+        "影像"
+      ],
+      "description": "CT 分为 1–4 组。组号不表示风险依次递增。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_fisher/3.json",
+      "size": 1897,
+      "sha256": "86d76f296c9cb6a537c6f605f42767205b2b943c5a3c6aeafa245b804a538067",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_four",
       "version": 2,
       "schema_version": 2,
@@ -609,6 +1031,38 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_four/2.json",
       "size": 4100,
       "sha256": "e3a6236bdbff42519a8be4a484d80bb917528f19573495f38a32b6f945b8ec22",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_four",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "意识与重症",
+      "references": [
+        "FOUR score · Neurological examination of a comatose patient",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605838/"
+      ],
+      "name": "全面无反应性量表",
+      "abbreviation": "FOUR",
+      "source": "FOUR score · Neurological examination of a comatose patient",
+      "item_count": 4,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "昏迷",
+        "意识障碍"
+      ],
+      "description": "0–16 分。记录眼部、运动、脑干反射及呼吸模式。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_four/3.json",
+      "size": 4153,
+      "sha256": "06cfc193db14629acf25af50459faa550baf79c814137b15ab4c50bf07f38fa3",
       "scoring_changed": false
     },
     {
@@ -647,6 +1101,73 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_gcs",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "意识与重症",
+      "references": [
+        "Glasgow Coma Scale · Structured approach",
+        "https://www.glasgowcomascale.org/what-is-gcs/"
+      ],
+      "name": "格拉斯哥昏迷评分（成人）",
+      "abbreviation": "GCS",
+      "source": "Glasgow Coma Scale · Structured approach",
+      "item_count": 3,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "昏迷",
+        "意识障碍",
+        "Glasgow"
+      ],
+      "description": "3–15 分。分开记录睁眼、言语和运动反应，无法评估时不凑总分。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_gcs/3.json",
+      "size": 3198,
+      "sha256": "ced927a07d4814edcb97a9432f968259116f9abd31099b033bc7107f7783c57a",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_gcsp",
+      "version": 1,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+      "author": "NeuroScale",
+      "disease_category": "意识与重症",
+      "references": [
+        "Brennan、Murray 与 Teasdale，2018，GCS-P",
+        "https://www.glasgowcomascale.org/what-is-gcs-p/"
+      ],
+      "name": "格拉斯哥昏迷评分联合瞳孔反应",
+      "abbreviation": "GCS-P",
+      "source": "Brennan、Murray 与 Teasdale，2018，GCS-P",
+      "item_count": 2,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "颅脑损伤",
+        "昏迷",
+        "瞳孔",
+        "GCS-P"
+      ],
+      "description": "1–15 分。由完整 GCS 总分减去无对光反应的瞳孔数。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。1–15 分。由完整 GCS 总分减去无对光反应的瞳孔数。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_gcsp/1.json",
+      "size": 2789,
+      "sha256": "1e8183089d91e78c4ab7783c60a81c72c79f16190644aed4000fa4255ed0b6d5",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_hasbled",
       "version": 2,
       "schema_version": 2,
@@ -676,6 +1197,39 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_hasbled/2.json",
       "size": 4699,
       "sha256": "e99defe91dba948841a64cc8c62ccf24278a2b3d50dc287cbc5846c4164a2655",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_hasbled",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "Atrial fibrillation: Primary prevention, secondary prevention, and prevention of thromboembolic complications: Part 2",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036779/"
+      ],
+      "name": "房颤出血风险评分",
+      "abbreviation": "HAS-BLED",
+      "source": "Atrial fibrillation: Primary prevention, secondary prevention, and prevention of thromboembolic complications: Part 2",
+      "item_count": 9,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "房颤",
+        "抗凝",
+        "卒中预防"
+      ],
+      "description": "0–9 分。肝与肾、药物与饮酒各自计分，不能单独据此决定抗凝。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_hasbled/3.json",
+      "size": 4772,
+      "sha256": "f1d2b1fa2931eac3df7086192e8ea7a3e67cd63deffd6cce4ff1e55099521729",
       "scoring_changed": false
     },
     {
@@ -713,6 +1267,39 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_hb",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "周围神经病",
+      "references": [
+        "House-Brackmann Facial Nerve Grading System · NCBI Bookshelf",
+        "https://www.ncbi.nlm.nih.gov/books/NBK549815/table/article-21555.table2/"
+      ],
+      "name": "House–Brackmann 面神经功能分级",
+      "abbreviation": "House–Brackmann",
+      "source": "House-Brackmann Facial Nerve Grading System · NCBI Bookshelf",
+      "item_count": 1,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "面瘫",
+        "HB",
+        "面神经麻痹"
+      ],
+      "description": "Ⅰ–Ⅵ 级。记录受评侧别，区分静态对称性与主动运动。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_hb/3.json",
+      "size": 2218,
+      "sha256": "4f98414afe41de528439914c1b658737c23b5abc07b4418df03b4afda32b8275",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_hh",
       "version": 2,
       "schema_version": 2,
@@ -742,6 +1329,72 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_hh/2.json",
       "size": 2014,
       "sha256": "025cea2b2b97f4fad1cd5e0bda66d2f5710d5c8855bd631799567b048b487a2e",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_hh",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "蛛网膜下腔出血临床及影像分级 · 综述",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904840/"
+      ],
+      "name": "Hunt–Hess 分级",
+      "abbreviation": "Hunt–Hess",
+      "source": "蛛网膜下腔出血临床及影像分级 · 综述",
+      "item_count": 1,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "蛛网膜下腔出血",
+        "SAH",
+        "临床分级"
+      ],
+      "description": "Ⅰ–Ⅴ 级。记录基础临床表现，未自动按合并症调整。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_hh/3.json",
+      "size": 2069,
+      "sha256": "1ddcc8c0fac63175223405f4dfeb7dfab50ba8f44aca0c610b4fc6550e9ac16e",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_hiat",
+      "version": 1,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "Flint 等，TREVO-2 研究，Houston Intra-Arterial Therapy 评分",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4157913/"
+      ],
+      "name": "缺血性卒中动脉内治疗结局评分（原版）",
+      "abbreviation": "HIAT",
+      "source": "Flint 等，TREVO-2 研究，Houston Intra-Arterial Therapy 评分",
+      "item_count": 3,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "缺血性卒中",
+        "血管内治疗",
+        "预后"
+      ],
+      "description": "0–3 分。按年龄、基线 NIHSS 和入院血糖计分。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–3 分。按年龄、基线 NIHSS 和入院血糖计分。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_hiat/1.json",
+      "size": 2428,
+      "sha256": "da31e29ab472818ae31d91030fa379445f918e15c185b7479ce0d9f6e1f9423f",
       "scoring_changed": false
     },
     {
@@ -782,6 +1435,39 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_hy",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "运动障碍",
+      "references": [
+        "Modified Hoehn and Yahr Scale · FDA 公开资料，第 30 页",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/nda/98/020667a_medr_P1.pdf#page=30"
+      ],
+      "name": "改良 Hoehn–Yahr 分期",
+      "abbreviation": "H&Y",
+      "source": "Modified Hoehn and Yahr Scale · FDA 公开资料，第 30 页",
+      "item_count": 1,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "帕金森病",
+        "Parkinson",
+        "HY"
+      ],
+      "description": "0–5 期，含 1.5 和 2.5 期。另记用药状态。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_hy/3.json",
+      "size": 2466,
+      "sha256": "fc86a6a13e5b0d41dea9ad793f750bb3c5389b787176bdcecf782768af56ea25",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_ich",
       "version": 2,
       "schema_version": 2,
@@ -813,6 +1499,38 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_ich/2.json",
       "size": 3025,
       "sha256": "1e0d9b375aca472a443b5285bf14fd3165e5ffdc755f04d875aa12eb1526c64b",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_ich",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "Hemphill 等，ICH Score · 脑出血评分表",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3271150/"
+      ],
+      "name": "自发性脑出血评分",
+      "abbreviation": "ICH Score",
+      "source": "Hemphill 等，ICH Score · 脑出血评分表",
+      "item_count": 5,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "脑出血",
+        "ICH"
+      ],
+      "description": "0–6 分。按入院 GCS、年龄、血肿体积、脑室受累及幕下起源计分。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_ich/3.json",
+      "size": 3028,
+      "sha256": "3ef3b1471b9241107d49708c0d20b681fa55fa64ccc4dd08e86c081532bf6044",
       "scoring_changed": false
     },
     {
@@ -848,6 +1566,39 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_ich_aps_a",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自制分项记录模板。未核验院内授权，不含授权版问卷原文。",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "https://cmab.yiigle.com/uploads/guide_html/%E5%8D%92%E4%B8%AD%E7%9B%B8%E5%85%B3%E6%80%A7%E8%82%BA%E7%82%8E%E8%AF%8A%E6%B2%BB%E4%B8%AD%E5%9B%BD%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86%EF%BC%882019%E6%9B%B4%E6%96%B0%E7%89%88%EF%BC%89.html",
+        "ICH-APS · 自发性脑出血后院内肺炎风险预测（2014）\nPMID 25028448\nhttps://pubmed.ncbi.nlm.nih.gov/25028448/"
+      ],
+      "name": "脑出血相关性肺炎风险评分 A（不含血肿体积）",
+      "abbreviation": "ICH-APS-A",
+      "source": "卒中相关性肺炎诊治中国专家共识（2019更新版）表1",
+      "item_count": 10,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "卒中相关性肺炎",
+        "SAP",
+        "脑出血"
+      ],
+      "description": "0–23 分。包含 GCS 和脑室受累，不需要血肿体积，仅供虚拟验证。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_ich_aps_a/3.json",
+      "size": 5534,
+      "sha256": "a4f615dd8a2b18617f3377105f524e2144059a9abfaffff9649bca3197f3f008",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_ich_aps_b",
       "version": 2,
       "schema_version": 2,
@@ -877,6 +1628,39 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_ich_aps_b/2.json",
       "size": 5618,
       "sha256": "375a09698cf374a794ea2929561fa6ecfecfba1729757de7a8c29096171f1bf9",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_ich_aps_b",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自制分项记录模板。未核验院内授权，不含授权版问卷原文。",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "https://cmab.yiigle.com/uploads/guide_html/%E5%8D%92%E4%B8%AD%E7%9B%B8%E5%85%B3%E6%80%A7%E8%82%BA%E7%82%8E%E8%AF%8A%E6%B2%BB%E4%B8%AD%E5%9B%BD%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86%EF%BC%882019%E6%9B%B4%E6%96%B0%E7%89%88%EF%BC%89.html",
+        "ICH-APS · 自发性脑出血后院内肺炎风险预测（2014）\nPMID 25028448\nhttps://pubmed.ncbi.nlm.nih.gov/25028448/"
+      ],
+      "name": "脑出血相关性肺炎风险评分 B（含血肿体积）",
+      "abbreviation": "ICH-APS-B",
+      "source": "卒中相关性肺炎诊治中国专家共识（2019更新版）表1",
+      "item_count": 10,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "卒中相关性肺炎",
+        "SAP",
+        "脑出血"
+      ],
+      "description": "0–26 分。幕上、幕下体积按位置二选一，仅供虚拟验证。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_ich_aps_b/3.json",
+      "size": 5755,
+      "sha256": "040fe561375c6a2bcff42497b19688a7958979ee13b992613e22bd4a3b4be36a",
       "scoring_changed": false
     },
     {
@@ -914,6 +1698,109 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_mas",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "神经康复",
+      "references": [
+        "Bohannon & Smith, 1987 · Shirley Ryan AbilityLab, Modified Ashworth Scale",
+        "https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale"
+      ],
+      "name": "改良 Ashworth 肌张力分级",
+      "abbreviation": "MAS",
+      "source": "Bohannon & Smith, 1987 · Shirley Ryan AbilityLab, Modified Ashworth Scale",
+      "item_count": 1,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "痉挛",
+        "Ashworth",
+        "肌张力"
+      ],
+      "description": "0、1、1+、2、3、4 共六级。每次评估一侧一个肌群。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_mas/3.json",
+      "size": 2251,
+      "sha256": "383182004be9b031d56d41dfb6e340912a7029e044a2848f60e6d0313ce8c0c0",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_megos_admit",
+      "version": 1,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+      "author": "NeuroScale",
+      "disease_category": "周围神经病",
+      "references": [
+        "成人吉兰–巴雷综合征神经预后指南，2023，表 6",
+        "https://neurosciences.ucsd.edu/centers-programs/neurocritical-care/_files/national-guidelines/NCS%20Neuroprognostication_Guidelines_GBS%202023.pdf#page=15"
+      ],
+      "name": "吉兰–巴雷综合征改良结局评分（入院时）",
+      "abbreviation": "mEGOS · 入院时",
+      "source": "成人吉兰–巴雷综合征神经预后指南，2023，表 6",
+      "item_count": 3,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "GBS",
+        "吉兰-巴雷综合征",
+        "格林巴利综合征",
+        "mEGOS",
+        "步行能力"
+      ],
+      "description": "0–9 分。使用入院时的肌力评估后续不能独立行走的风险。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–9 分。使用入院时的肌力评估后续不能独立行走的风险。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_megos_admit/1.json",
+      "size": 2775,
+      "sha256": "81582c4e888e63049c757c86d1b88f82937ad25e29948bbd846cadf6e7e609fb",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_megos_day7",
+      "version": 1,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+      "author": "NeuroScale",
+      "disease_category": "周围神经病",
+      "references": [
+        "成人吉兰–巴雷综合征神经预后指南，2023，表 6",
+        "https://neurosciences.ucsd.edu/centers-programs/neurocritical-care/_files/national-guidelines/NCS%20Neuroprognostication_Guidelines_GBS%202023.pdf#page=15"
+      ],
+      "name": "吉兰–巴雷综合征改良结局评分（入院第 7 天）",
+      "abbreviation": "mEGOS · 入院第 7 天",
+      "source": "成人吉兰–巴雷综合征神经预后指南，2023，表 6",
+      "item_count": 3,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "GBS",
+        "吉兰-巴雷综合征",
+        "格林巴利综合征",
+        "mEGOS",
+        "步行能力"
+      ],
+      "description": "0–12 分。使用入院第 7 天的肌力评估后续不能独立行走的风险。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–12 分。使用入院第 7 天的肌力评估后续不能独立行走的风险。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_megos_day7/1.json",
+      "size": 2798,
+      "sha256": "f5adf3e4dda15e9b8789c459242da6588e00f088ef7af2ed2c67d325865cc52a",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_mfisher",
       "version": 2,
       "schema_version": 2,
@@ -943,6 +1830,39 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_mfisher/2.json",
       "size": 1969,
       "sha256": "6af0cff7f71dd5ea93dc369f7bd0d111519929602a9accd84d30cb482458a0f1",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_mfisher",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "蛛网膜下腔出血临床及影像分级 · 综述",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904840/"
+      ],
+      "name": "改良 Fisher 分级",
+      "abbreviation": "mFisher",
+      "source": "蛛网膜下腔出血临床及影像分级 · 综述",
+      "item_count": 1,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "蛛网膜下腔出血",
+        "SAH",
+        "影像"
+      ],
+      "description": "0–4 级。结合蛛网膜下腔积血厚度和脑室积血，与原版分开记录。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_mfisher/3.json",
+      "size": 2027,
+      "sha256": "b802d6b295a54ef09dd03263a2ffd9bc6ab313d629a55ad5ec34fd66508bc20d",
       "scoring_changed": false
     },
     {
@@ -976,6 +1896,39 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_mgadl/3.json",
       "size": 6707,
       "sha256": "782d7373b153b3cf21aceb0cc60793149d7ded94d87283965c6c6ac2e1714416",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_mgadl",
+      "version": 4,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "神经肌肉病",
+      "references": [
+        "MGFA · MG-ADL Profile（8 项）",
+        "https://myasthenia.org/wp-content/uploads/Portals/0/Files/MG%20ADL%20Profile.pdf?ver=YQFk2umcz59cIOttpxZ-3w%3D%3D",
+        "MG-ADL · 日常活动量表介绍（1999）\nPMID 10227640\nhttps://pubmed.ncbi.nlm.nih.gov/10227640/"
+      ],
+      "name": "重症肌无力日常生活活动量表",
+      "abbreviation": "MG-ADL",
+      "source": "MGFA · MG-ADL Profile（8 项）",
+      "item_count": 8,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "重症肌无力",
+        "MG"
+      ],
+      "description": "0–24 分。记录八项日常表现，分数越高表示受限越重。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_mgadl/4.json",
+      "size": 6789,
+      "sha256": "6bd27ab48d5fd74946eefa36c91daaba6cda53ea74263465cc941458a1d32415",
       "scoring_changed": false
     },
     {
@@ -1087,6 +2040,75 @@
       "sha256": "1d09098ff8710124ff4d0bdbde4c33235211d2165c7c347b64dc7540957bfd3a"
     },
     {
+      "scale_id": "ns_midas",
+      "version": 5,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "头痛",
+      "references": [
+        "Stewart 等 · MIDAS Questionnaire，2001，PMID 11294956",
+        "https://pubmed.ncbi.nlm.nih.gov/11294956/"
+      ],
+      "name": "偏头痛失能评估量表",
+      "source": "Stewart 等 · MIDAS Questionnaire，2001，PMID 11294956（7 项，含附加题）",
+      "abbreviation": "MIDAS",
+      "duration": "约 3 分钟",
+      "item_count": 7,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "偏头痛",
+        "失能"
+      ],
+      "description": "回顾过去 3 个月。前五项累计失能天数，头痛天数与疼痛强度另记。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "english_name": "Migraine Disability Assessment (MIDAS), complete 7 items",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_midas/5.json",
+      "size": 4262,
+      "sha256": "7d8b88a381521a7a629f6df1010dcfcff43f04a415b29599f24d28ed14834612",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_mrc_sum",
+      "version": 1,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+      "author": "NeuroScale",
+      "disease_category": "神经肌肉病",
+      "references": [
+        "Bedside voluntary and evoked forces evaluation in intensive care unit patients，2021",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8063302/"
+      ],
+      "name": "双侧六组肌力总分",
+      "abbreviation": "MRC-SS",
+      "source": "Bedside voluntary and evoked forces evaluation in intensive care unit patients，2021",
+      "item_count": 12,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "肌力",
+        "MRC",
+        "MRCsum",
+        "GBS",
+        "吉兰-巴雷综合征"
+      ],
+      "description": "0–60 分。六组动作各评左右侧，可供 EGRIS 与 mEGOS 录入。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–60 分。六组动作各评左右侧，可供 EGRIS 与 mEGOS 录入。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_mrc_sum/1.json",
+      "size": 3669,
+      "sha256": "6846f5b9620b32194575a1dff82a5428977cfc9e2bfc7fadb61cb849377e42f9",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_mrs",
       "version": 2,
       "schema_version": 2,
@@ -1116,6 +2138,39 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_mrs/2.json",
       "size": 2083,
       "sha256": "1c778e439a59e058863ea9301579913d26d7061e3808baf11c32e8b8f61a4840",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_mrs",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "Modified Rankin Scale · NCBI Bookshelf, Table 1",
+        "https://www.ncbi.nlm.nih.gov/books/NBK580624/table/Ch6-t0001/"
+      ],
+      "name": "改良 Rankin 量表",
+      "abbreviation": "mRS",
+      "source": "Modified Rankin Scale · NCBI Bookshelf, Table 1",
+      "item_count": 1,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "脑卒中",
+        "功能结局",
+        "残疾"
+      ],
+      "description": "0–6 级。记录评估时点的功能状态，6 级表示死亡。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_mrs/3.json",
+      "size": 2156,
+      "sha256": "4259b87f598792a06de57beff4f7e228307f787764a3709110c1c9fa30152b92",
       "scoring_changed": false
     },
     {
@@ -1153,6 +2208,40 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_nihss",
+      "version": 4,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "NIH Stroke Scale · NINDS / American Stroke Association",
+        "https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale",
+        "https://www.stroke.org/-/media/Data-Import/downloadables/5/2/3/NIH-Stroke-Scale-UCM_490144.pdf",
+        "NIHSS · 急性脑梗死神经功能检查量表（1989）\nPMID 2749846\nhttps://pubmed.ncbi.nlm.nih.gov/2749846/"
+      ],
+      "name": "美国国立卫生研究院卒中量表",
+      "abbreviation": "NIHSS",
+      "source": "NIH Stroke Scale · NINDS / American Stroke Association",
+      "item_count": 15,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "脑卒中",
+        "神经功能缺损"
+      ],
+      "description": "0–42 分。左右肢体分开记录，无法评估项不得按正常补零。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "明确意识提问中非失语例外的适用情形，分值未变。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_nihss/4.json",
+      "size": 16917,
+      "sha256": "a2e3f56cad41fc20a61ccfbf8d3cbc087d36a72cddd87f8e7763a466c1e58328",
+      "scoring_changed": true
+    },
+    {
       "scale_id": "ns_qmg",
       "version": 3,
       "schema_version": 2,
@@ -1184,6 +2273,106 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_qmg/3.json",
       "size": 10329,
       "sha256": "d6fd5daf720702a5115b8723841785cd3ed292fce7482563d6a720a4b72d0a56",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_qmg",
+      "version": 4,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "神经肌肉病",
+      "references": [
+        "QMG · Malaysian Consensus Statement 2025，附录 4",
+        "https://www.neuro.org.my/assets/guideline/Myasthenia%20Gravis%20%28MG%29%20Physician%20Booklet_A5_68pp_VER3_3mm_REV2.pdf#page=56",
+        "https://myasthenia.org/wp-content/uploads/Portals/0/QMG.pdf",
+        "QMG · 与临床、电生理及实验室指标的比较研究（2012）\nPMID 22622164\nhttps://pubmed.ncbi.nlm.nih.gov/22622164/"
+      ],
+      "name": "重症肌无力量化评分",
+      "abbreviation": "QMG",
+      "source": "QMG · Malaysian Consensus Statement 2025，附录 4",
+      "item_count": 13,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "重症肌无力",
+        "MG"
+      ],
+      "description": "0–39 分。记录十三项规范检查结果，握力须区分左右及性别。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_qmg/4.json",
+      "size": 10399,
+      "sha256": "f8d235cfbe42b23bdcac367fe42d0b22a4f8dc2097f6db89326ae05c283c6895",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_stess",
+      "version": 1,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+      "author": "NeuroScale",
+      "disease_category": "癫痫",
+      "references": [
+        "成人癫痫持续状态神经预后指南，STESS 原版",
+        "https://doi.org/10.1007/s12028-025-02425-8"
+      ],
+      "name": "癫痫持续状态严重程度评分",
+      "abbreviation": "STESS",
+      "source": "成人癫痫持续状态神经预后指南，STESS 原版",
+      "item_count": 4,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "癫痫持续状态",
+        "SE",
+        "神经重症"
+      ],
+      "description": "0–6 分。记录成人癫痫持续状态起始时的严重程度。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–6 分。记录成人癫痫持续状态起始时的严重程度。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_stess/1.json",
+      "size": 2898,
+      "sha256": "b2313c954d49e610e527cf749a142ee02fefa49bcf18b41315cb9cfb45762087",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_thrive",
+      "version": 1,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "Flint 等，TREVO-2 研究，THRIVE 评分方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4157913/"
+      ],
+      "name": "急性缺血性卒中结局风险评分",
+      "abbreviation": "THRIVE",
+      "source": "Flint 等，TREVO-2 研究，THRIVE 评分方法",
+      "item_count": 5,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "缺血性卒中",
+        "血管内治疗",
+        "预后"
+      ],
+      "description": "0–9 分。综合年龄、卒中严重程度及三项病史。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "初版。0–9 分。综合年龄、卒中严重程度及三项病史。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_thrive/1.json",
+      "size": 3100,
+      "sha256": "b7788adac71415baf27d7fe07802fce4c9cf09e69148e491a7cb53a2d9accc62",
       "scoring_changed": false
     },
     {
@@ -1220,6 +2409,39 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "ns_vasc",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "Atrial fibrillation: Primary prevention, secondary prevention, and prevention of thromboembolic complications: Part 2",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036779/"
+      ],
+      "name": "房颤血栓栓塞风险评分",
+      "abbreviation": "CHA₂DS₂-VASc",
+      "source": "Atrial fibrillation: Primary prevention, secondary prevention, and prevention of thromboembolic complications: Part 2",
+      "item_count": 7,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "房颤",
+        "CHA2DS2-VASc",
+        "卒中预防"
+      ],
+      "description": "0–9 分。保留性别项，年龄只计一档。与 CHA₂DS₂-VA 区分。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_vasc/3.json",
+      "size": 4028,
+      "sha256": "db770c213984890a727c10eed5a4f4f556b93cc71160d77174d8f53b7a75b6a6",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "ns_wfns",
       "version": 2,
       "schema_version": 2,
@@ -1249,6 +2471,39 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_wfns/2.json",
       "size": 1936,
       "sha256": "012db3893b3927a50122ef6f48072c71a3ce7ffaff5546116d336b3df82a5218",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "ns_wfns",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+      "author": "NeuroScale",
+      "disease_category": "脑血管病",
+      "references": [
+        "蛛网膜下腔出血临床及影像分级 · 综述",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904840/"
+      ],
+      "name": "世界神经外科联盟蛛网膜下腔出血分级",
+      "abbreviation": "WFNS",
+      "source": "蛛网膜下腔出血临床及影像分级 · 综述",
+      "item_count": 1,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "蛛网膜下腔出血",
+        "SAH",
+        "临床分级"
+      ],
+      "description": "Ⅰ–Ⅴ 级。结合 GCS 与主要局灶缺损，使用原版分级。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "统一分类、名称与检索词，保留原计分规则和使用许可。",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_wfns/3.json",
+      "size": 2027,
+      "sha256": "9d07c75debcaa27dd7c0bd2d0674d69faae0262c42c4914a0c13fef7fbab7ece",
       "scoring_changed": false
     },
     {
@@ -1327,6 +2582,42 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "updrs_p1",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "运动障碍",
+      "references": [
+        "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+        "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+        "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+      ],
+      "name": "UPDRS（1987 原版）第Ⅰ部分 · 精神、行为与情绪",
+      "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅰ部分（1–4 项）",
+      "abbreviation": "UPDRS Ⅰ",
+      "duration": "约 3 分钟",
+      "item_count": 4,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "非运动症状"
+      ],
+      "description": "本分部独立计分，范围 0–16 分。请核对版本与分部，勿与另一版混算。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "UPDRS Part I: Mentation, Behavior and Mood",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p1/3.json",
+      "size": 5458,
+      "sha256": "87ae33cb9693a55c01d6116a20a1bb07cb5efa403ffebefb58a069947bb34b8a",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "updrs_p2",
       "version": 1,
       "schema_version": 1,
@@ -1399,6 +2690,42 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p2/2.json",
       "size": 12400,
       "sha256": "bfa7da1c2631b88c4c0f8d27999e9704e193dc1019b10732d931cee93d042889",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "updrs_p2",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "运动障碍",
+      "references": [
+        "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+        "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+        "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+      ],
+      "name": "UPDRS（1987 原版）第Ⅱ部分 · 日常生活活动",
+      "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅱ部分（5–17 项）",
+      "abbreviation": "UPDRS Ⅱ",
+      "duration": "约 5 分钟",
+      "item_count": 13,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "日常生活"
+      ],
+      "description": "本分部独立计分，范围 0–52 分。请核对版本与分部，勿与另一版混算。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "UPDRS Part II: Activities of Daily Living",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p2/3.json",
+      "size": 12400,
+      "sha256": "f502587df9fe3af4d3972019cebbc1362c30991282539c83deed689ef5be0c9d",
       "scoring_changed": false
     },
     {
@@ -1479,6 +2806,42 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "updrs_p3",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "运动障碍",
+      "references": [
+        "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+        "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+        "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+      ],
+      "name": "UPDRS（1987 原版）第Ⅲ部分 · 运动检查",
+      "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅲ部分（18–31 项，27 个评分位置）",
+      "abbreviation": "UPDRS Ⅲ",
+      "duration": "约 15–20 分钟",
+      "item_count": 27,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "运动检查"
+      ],
+      "description": "本分部独立计分，范围 0–108 分。请核对版本与分部，勿与另一版混算。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "UPDRS Part III: Motor Examination",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p3/3.json",
+      "size": 25483,
+      "sha256": "2368979fcf55056d5ab91c83633b6a4c24c3344e890780ddbbe5949c433e4efc",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "updrs_p4",
       "version": 1,
       "schema_version": 1,
@@ -1551,6 +2914,42 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p4/2.json",
       "size": 8066,
       "sha256": "8c3849943c173e6d1ee274c24d2a7b3b1c11686ab28e9fd62393912b7b2ba5cd",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "updrs_p4",
+      "version": 3,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "运动障碍",
+      "references": [
+        "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+        "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+        "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+      ],
+      "name": "UPDRS（1987 原版）第Ⅳ部分 · 治疗并发症",
+      "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅳ部分（32–42 项）",
+      "abbreviation": "UPDRS Ⅳ",
+      "duration": "约 5 分钟",
+      "item_count": 11,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T14:14:44.187Z",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "并发症"
+      ],
+      "description": "本分部独立计分，范围 0–23 分。请核对版本与分部，勿与另一版混算。",
+      "published_at": "2026-12-29T14:14:44.187Z",
+      "changelog": "归入运动障碍，保留原分部、计分及许可。",
+      "english_name": "UPDRS Part IV: Complications of Therapy",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p4/3.json",
+      "size": 8066,
+      "sha256": "c2a71e2c112ac2bfbb4af2c559590b350573a58087ba4ffb96594a3122628ae0",
       "scoring_changed": false
     }
   ]

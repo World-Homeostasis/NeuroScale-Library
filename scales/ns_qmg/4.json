@@ -1,0 +1,441 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_qmg",
+  "version": 4,
+  "metadata": {
+    "name": "重症肌无力量化评分",
+    "abbreviation": "QMG",
+    "source": "QMG · Malaysian Consensus Statement 2025，附录 4",
+    "direction": "分数越高表示受损越重",
+    "warning": "仅录入已有规范检查结果。未做或无法安全评估时标记缺失。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "QMG · Malaysian Consensus Statement 2025，附录 4",
+    "https://www.neuro.org.my/assets/guideline/Myasthenia%20Gravis%20%28MG%29%20Physician%20Booklet_A5_68pp_VER3_3mm_REV2.pdf#page=56",
+    "https://myasthenia.org/wp-content/uploads/Portals/0/QMG.pdf",
+    "QMG · 与临床、电生理及实验室指标的比较研究（2012）\nPMID 22622164\nhttps://pubmed.ncbi.nlm.nih.gov/22622164/"
+  ],
+  "disease_category": "神经肌肉病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "score": 0,
+      "label": "否"
+    },
+    {
+      "id": "yes",
+      "score": 1,
+      "label": "是"
+    }
+  ],
+  "items": [
+    {
+      "id": "diplopia",
+      "variable": "diplopia",
+      "title": "1. 复视",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "观察满 60 秒仍未出现复视",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "第 11–60 秒出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "第 1–10 秒出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "开始前即有复视",
+          "score": 3
+        }
+      ],
+      "help": "记录侧视开始到复视出现的时间，备注观察方向。"
+    },
+    {
+      "id": "ptosis",
+      "variable": "ptosis",
+      "title": "2. 眼睑下垂",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "观察满 60 秒仍未出现下垂",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "第 11–60 秒出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "第 1–10 秒出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "开始前即有下垂",
+          "score": 3
+        }
+      ],
+      "help": "记录上视开始到眼睑下垂出现的时间。"
+    },
+    {
+      "id": "facial",
+      "variable": "facial",
+      "title": "3. 面肌",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "闭合有力，抗阻如常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "能完全闭眼，抗阻减弱但仍有阻力",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "眼睑能闭合，却不能抵抗外力",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "眼睑不能完全闭合",
+          "score": 3
+        }
+      ],
+      "help": "按闭眼完整性和抗阻能力评分。"
+    },
+    {
+      "id": "swallow",
+      "variable": "swallow",
+      "title": "4. 吞咽",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "吞咽无异常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "仅轻微咳嗽或清嗓",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "明显咳嗽、呛噎或液体返入鼻腔",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "已确认不能吞咽，故未尝试",
+          "score": 3
+        }
+      ],
+      "help": "仅参考已完成的标准吞咽评估记录。不要为填表自行试水。"
+    },
+    {
+      "id": "speech",
+      "variable": "speech",
+      "title": "5. 言语",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "数至 50 仍无异常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "在 30–49 首次出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "在 10–29 首次出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "数至 9 或更早已出现",
+          "score": 3
+        }
+      ],
+      "help": "按连续数数 1–50 时首次出现构音异常的位置判断。"
+    },
+    {
+      "id": "arm_r",
+      "variable": "arm_r",
+      "title": "6. 上肢平举",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "达到 240 秒",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "90–239 秒",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "10–89 秒",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "不足 10 秒",
+          "score": 3
+        }
+      ],
+      "help": "采用坐位上肢前平举 90°的持续时间。",
+      "side": "右"
+    },
+    {
+      "id": "arm_l",
+      "variable": "arm_l",
+      "title": "7. 上肢平举",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "达到 240 秒",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "90–239 秒",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "10–89 秒",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "不足 10 秒",
+          "score": 3
+        }
+      ],
+      "help": "采用坐位上肢前平举 90°的持续时间。",
+      "side": "左"
+    },
+    {
+      "id": "fvc",
+      "variable": "fvc",
+      "title": "8. 用力肺活量",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "达到或超过 80%",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "65% 至不足 80%",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "50% 至不足 65%",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "不足 50%",
+          "score": 3
+        }
+      ],
+      "help": "采用 FVC 占预计值的百分比，不是实测升数。边界按 2025 共识附录 4。"
+    },
+    {
+      "id": "grip_r",
+      "variable": "grip_r",
+      "title": "9. 手握力",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "男 ≥45；女 ≥30",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "男 15 至不足 45；女 10 至不足 30",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "男 5 至不足 15；女 5 至不足 10",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "男、女均不足 5",
+          "score": 3
+        }
+      ],
+      "help": "单位 kg，按本侧和相应性别的参考范围选择。",
+      "side": "右"
+    },
+    {
+      "id": "grip_l",
+      "variable": "grip_l",
+      "title": "10. 手握力",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "男 ≥35；女 ≥25",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "男 15 至不足 35；女 10 至不足 25",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "男 5 至不足 15；女 5 至不足 10",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "男、女均不足 5",
+          "score": 3
+        }
+      ],
+      "help": "单位 kg，按本侧和相应性别的参考范围选择。",
+      "side": "左"
+    },
+    {
+      "id": "head",
+      "variable": "head",
+      "title": "11. 抬头",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "达到 120 秒",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "30–119 秒",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "1–29 秒",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "无法维持，记录为 0 秒",
+          "score": 3
+        }
+      ],
+      "help": "采用仰卧抬头 45°的维持时长。"
+    },
+    {
+      "id": "leg_r",
+      "variable": "leg_r",
+      "title": "12. 直腿抬高",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "达到 100 秒",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "31–99 秒",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "1–30 秒",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "无法维持，记录为 0 秒",
+          "score": 3
+        }
+      ],
+      "help": "采用仰卧直腿抬高 45°的维持时长。",
+      "side": "右"
+    },
+    {
+      "id": "leg_l",
+      "variable": "leg_l",
+      "title": "13. 直腿抬高",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "达到 100 秒",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "31–99 秒",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "1–30 秒",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "无法维持，记录为 0 秒",
+          "score": 3
+        }
+      ],
+      "help": "采用仰卧直腿抬高 45°的维持时长。",
+      "side": "左"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "allow_incomplete",
+  "aliases": [
+    "重症肌无力",
+    "MG"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_hh",
+  "version": 3,
+  "metadata": {
+    "name": "Hunt–Hess 分级",
+    "abbreviation": "Hunt–Hess",
+    "source": "蛛网膜下腔出血临床及影像分级 · 综述",
+    "direction": "按所选等级记录，不求和",
+    "warning": "只记录基础临床分级，不自动进行合并症调整。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "蛛网膜下腔出血临床及影像分级 · 综述",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904840/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "蛛网膜下腔出血临床分级"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "grade",
+      "variable": "grade",
+      "title": "临床表现 · 选择最符合的基础等级",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "Ⅰ 级 · 无症状，或轻微头痛、轻度颈抵抗"
+        },
+        {
+          "id": "v1",
+          "score": 0,
+          "label": "Ⅱ 级 · 中重度头痛、颈强直，除脑神经麻痹外无神经功能缺损"
+        },
+        {
+          "id": "v2",
+          "score": 0,
+          "label": "Ⅲ 级 · 嗜睡、意识模糊或轻度局灶缺损"
+        },
+        {
+          "id": "v3",
+          "score": 0,
+          "label": "Ⅳ 级 · 昏睡、中重度偏瘫，可出现早期去脑强直或自主神经紊乱"
+        },
+        {
+          "id": "v4",
+          "score": 0,
+          "label": "Ⅴ 级 · 深昏迷、去脑强直或濒危状态"
+        }
+      ],
+      "required": true,
+      "dimension": "蛛网膜下腔出血临床分级"
+    }
+  ],
+  "scoring_rules": "grade",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "蛛网膜下腔出血",
+    "SAH",
+    "临床分级"
+  ]
+}

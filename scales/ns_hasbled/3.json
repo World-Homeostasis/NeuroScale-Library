@@ -1,0 +1,215 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_hasbled",
+  "version": 3,
+  "metadata": {
+    "name": "房颤出血风险评分",
+    "abbreviation": "HAS-BLED",
+    "source": "Atrial fibrillation: Primary prevention, secondary prevention, and prevention of thromboembolic complications: Part 2",
+    "direction": "仅计算原始风险积分",
+    "warning": "肝、肾分别计分；药物和饮酒分别计分。不要单凭分数决定用药。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "Atrial fibrillation: Primary prevention, secondary prevention, and prevention of thromboembolic complications: Part 2",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036779/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "房颤出血风险"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "bp",
+      "variable": "bp",
+      "title": "血压未控制，收缩压 >160 mmHg",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤出血风险"
+    },
+    {
+      "id": "renal",
+      "variable": "renal",
+      "title": "肾功能异常：持续透析、肾移植或血肌酐 ≥200 μmol/L",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤出血风险"
+    },
+    {
+      "id": "liver",
+      "variable": "liver",
+      "title": "肝硬化等慢性肝病，或胆红素超过正常上限 2 倍且 AST、ALT 或 ALP 任一超过上限 3 倍",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤出血风险"
+    },
+    {
+      "id": "stroke",
+      "variable": "stroke",
+      "title": "既往卒中",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤出血风险"
+    },
+    {
+      "id": "bleed",
+      "variable": "bleed",
+      "title": "既往出血或有出血倾向",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤出血风险"
+    },
+    {
+      "id": "inr",
+      "variable": "inr",
+      "title": "使用维生素 K 拮抗剂时 INR 不稳定或治疗范围内时间 <60%",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤出血风险"
+    },
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄 >65 岁",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤出血风险"
+    },
+    {
+      "id": "drug",
+      "variable": "drug",
+      "title": "合用抗血小板药或非甾体抗炎药",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤出血风险"
+    },
+    {
+      "id": "alcohol",
+      "variable": "alcohol",
+      "title": "饮酒量每周至少 8 个标准杯",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤出血风险"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "房颤",
+    "抗凝",
+    "卒中预防"
+  ]
+}

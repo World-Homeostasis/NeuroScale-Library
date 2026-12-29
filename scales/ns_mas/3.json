@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_mas",
+  "version": 3,
+  "metadata": {
+    "name": "改良 Ashworth 肌张力分级",
+    "abbreviation": "MAS",
+    "source": "Bohannon & Smith, 1987 · Shirley Ryan AbilityLab, Modified Ashworth Scale",
+    "direction": "按所选等级记录，不求和",
+    "warning": "每次只记录一侧的一个肌群，1+ 为独立等级。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "Bohannon & Smith, 1987 · Shirley Ryan AbilityLab, Modified Ashworth Scale",
+    "https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale"
+  ],
+  "disease_category": "神经康复",
+  "dimensions": [
+    "改良 Ashworth 肌张力分级"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "grade",
+      "variable": "grade",
+      "title": "被动活动时的阻力 · 请备注侧别及肌群",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "0 级 · 未见肌张力增高"
+        },
+        {
+          "id": "v1",
+          "score": 0,
+          "label": "1 级 · 略有增高，有短暂卡顿后松开，或仅末段有轻微阻力"
+        },
+        {
+          "id": "v2",
+          "score": 0,
+          "label": "1+ 级 · 卡顿后仍有轻微阻力，受影响范围少于全程一半"
+        },
+        {
+          "id": "v3",
+          "score": 0,
+          "label": "2 级 · 大部分范围阻力明显，仍容易被动活动"
+        },
+        {
+          "id": "v4",
+          "score": 0,
+          "label": "3 级 · 张力明显增高，被动活动困难"
+        },
+        {
+          "id": "v5",
+          "score": 0,
+          "label": "4 级 · 患部固定于屈曲或伸展位，无法被动活动"
+        }
+      ],
+      "required": true,
+      "dimension": "改良 Ashworth 肌张力分级"
+    }
+  ],
+  "scoring_rules": "grade",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "痉挛",
+    "Ashworth",
+    "肌张力"
+  ]
+}

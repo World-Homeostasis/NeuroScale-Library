@@ -1,0 +1,121 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_megos_day7",
+  "version": 1,
+  "metadata": {
+    "name": "吉兰–巴雷综合征改良结局评分（入院第 7 天）",
+    "abbreviation": "mEGOS · 入院第 7 天",
+    "source": "成人吉兰–巴雷综合征神经预后指南，2023，表 6",
+    "direction": "分数越高提示风险越高",
+    "warning": "仅使用入院第 7 天肌力总分。不同时间点权重不同，请勿混算或按原始分差判断病情变化。"
+  },
+  "language": "zh-CN",
+  "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+  "author": "NeuroScale",
+  "references": [
+    "成人吉兰–巴雷综合征神经预后指南，2023，表 6",
+    "https://neurosciences.ucsd.edu/centers-programs/neurocritical-care/_files/national-guidelines/NCS%20Neuroprognostication_Guidelines_GBS%202023.pdf#page=15"
+  ],
+  "disease_category": "周围神经病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "o0",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "o1",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄（周岁）",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 150,
+      "unit": "岁",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        },
+        {
+          "min": 41,
+          "score": 1
+        },
+        {
+          "min": 61,
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "variable": "diarrhea",
+      "title": "起病前有前驱腹泻史",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "mrc",
+      "variable": "mrc",
+      "title": "入院第 7 天 MRC 肌力总分（双侧共 12 项）",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 60,
+      "unit": "分",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 9
+        },
+        {
+          "min": 31,
+          "score": 6
+        },
+        {
+          "min": 41,
+          "score": 3
+        },
+        {
+          "min": 51,
+          "score": 0
+        }
+      ]
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "GBS",
+    "吉兰-巴雷综合征",
+    "格林巴利综合征",
+    "mEGOS",
+    "步行能力"
+  ]
+}

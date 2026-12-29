@@ -1,0 +1,162 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_mrc_sum",
+  "version": 1,
+  "metadata": {
+    "name": "双侧六组肌力总分",
+    "abbreviation": "MRC-SS",
+    "source": "Bedside voluntary and evoked forces evaluation in intensive care unit patients，2021",
+    "direction": "总分越高表示肌力越好",
+    "warning": "仅录入已按 MRC 标准评定的整数等级。无法配合或某侧无法检查时不计算总分，不能按零级代填。"
+  },
+  "language": "zh-CN",
+  "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+  "author": "NeuroScale",
+  "references": [
+    "Bedside voluntary and evoked forces evaluation in intensive care unit patients，2021",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8063302/"
+  ],
+  "disease_category": "神经肌肉病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "o0",
+      "label": "0 级 · 无收缩",
+      "score": 0
+    },
+    {
+      "id": "o1",
+      "label": "1 级 · 有收缩但未带动关节",
+      "score": 1
+    },
+    {
+      "id": "o2",
+      "label": "2 级 · 消除重力后可运动",
+      "score": 2
+    },
+    {
+      "id": "o3",
+      "label": "3 级 · 可抗重力，不能抗额外阻力",
+      "score": 3
+    },
+    {
+      "id": "o4",
+      "label": "4 级 · 可抗部分阻力，弱于正常",
+      "score": 4
+    },
+    {
+      "id": "o5",
+      "label": "5 级 · 肌力正常",
+      "score": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "shoulder_l",
+      "variable": "shoulder_l",
+      "title": "肩外展",
+      "required": true,
+      "dimension": "合计",
+      "side": "左"
+    },
+    {
+      "id": "shoulder_r",
+      "variable": "shoulder_r",
+      "title": "肩外展",
+      "required": true,
+      "dimension": "合计",
+      "side": "右"
+    },
+    {
+      "id": "elbow_l",
+      "variable": "elbow_l",
+      "title": "屈肘",
+      "required": true,
+      "dimension": "合计",
+      "side": "左"
+    },
+    {
+      "id": "elbow_r",
+      "variable": "elbow_r",
+      "title": "屈肘",
+      "required": true,
+      "dimension": "合计",
+      "side": "右"
+    },
+    {
+      "id": "wrist_l",
+      "variable": "wrist_l",
+      "title": "伸腕",
+      "required": true,
+      "dimension": "合计",
+      "side": "左"
+    },
+    {
+      "id": "wrist_r",
+      "variable": "wrist_r",
+      "title": "伸腕",
+      "required": true,
+      "dimension": "合计",
+      "side": "右"
+    },
+    {
+      "id": "hip_l",
+      "variable": "hip_l",
+      "title": "屈髋",
+      "required": true,
+      "dimension": "合计",
+      "side": "左"
+    },
+    {
+      "id": "hip_r",
+      "variable": "hip_r",
+      "title": "屈髋",
+      "required": true,
+      "dimension": "合计",
+      "side": "右"
+    },
+    {
+      "id": "knee_l",
+      "variable": "knee_l",
+      "title": "伸膝",
+      "required": true,
+      "dimension": "合计",
+      "side": "左"
+    },
+    {
+      "id": "knee_r",
+      "variable": "knee_r",
+      "title": "伸膝",
+      "required": true,
+      "dimension": "合计",
+      "side": "右"
+    },
+    {
+      "id": "ankle_l",
+      "variable": "ankle_l",
+      "title": "踝背屈",
+      "required": true,
+      "dimension": "合计",
+      "side": "左"
+    },
+    {
+      "id": "ankle_r",
+      "variable": "ankle_r",
+      "title": "踝背屈",
+      "required": true,
+      "dimension": "合计",
+      "side": "右"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "肌力",
+    "MRC",
+    "MRCsum",
+    "GBS",
+    "吉兰-巴雷综合征"
+  ]
+}

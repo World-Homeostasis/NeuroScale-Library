@@ -1,0 +1,233 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_aspects",
+  "version": 3,
+  "metadata": {
+    "name": "大脑中动脉供血区早期缺血 CT 评分",
+    "abbreviation": "ASPECTS",
+    "source": "ASPECTS · 大脑中动脉供血区 CT 分区方法",
+    "direction": "分数越低表示受累区域越多",
+    "warning": "仅评估同一侧大脑中动脉供血区，备注左右侧。每个受累区扣 1 分。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "ASPECTS · 大脑中动脉供血区 CT 分区方法",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7974585/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "大脑中动脉区早期 CT 评分"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "r0",
+      "variable": "r0",
+      "title": "尾状核",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    },
+    {
+      "id": "r1",
+      "variable": "r1",
+      "title": "豆状核",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    },
+    {
+      "id": "r2",
+      "variable": "r2",
+      "title": "内囊",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    },
+    {
+      "id": "r3",
+      "variable": "r3",
+      "title": "岛叶皮质",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    },
+    {
+      "id": "r4",
+      "variable": "r4",
+      "title": "M1 · 基底节层面前部",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    },
+    {
+      "id": "r5",
+      "variable": "r5",
+      "title": "M2 · 基底节层面外侧，岛叶外方",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    },
+    {
+      "id": "r6",
+      "variable": "r6",
+      "title": "M3 · 基底节层面后部",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    },
+    {
+      "id": "r7",
+      "variable": "r7",
+      "title": "M4 · 上层前部，对应 M1 上方",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    },
+    {
+      "id": "r8",
+      "variable": "r8",
+      "title": "M5 · 上层外侧，对应 M2 上方",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    },
+    {
+      "id": "r9",
+      "variable": "r9",
+      "title": "M6 · 上层后部，对应 M3 上方",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "有早期缺血改变"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "无早期缺血改变"
+        }
+      ],
+      "required": true,
+      "dimension": "大脑中动脉区早期 CT 评分"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "缺血性卒中",
+    "影像"
+  ]
+}

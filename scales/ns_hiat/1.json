@@ -1,0 +1,107 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_hiat",
+  "version": 1,
+  "metadata": {
+    "name": "缺血性卒中动脉内治疗结局评分（原版）",
+    "abbreviation": "HIAT",
+    "source": "Flint 等，TREVO-2 研究，Houston Intra-Arterial Therapy 评分",
+    "direction": "分数越高提示风险越高",
+    "warning": "原版 HIAT，区别于 HIAT-2。血糖单位为 mg/dL，切勿直接填入 mmol/L。不能作为拒绝治疗的依据。"
+  },
+  "language": "zh-CN",
+  "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+  "author": "NeuroScale",
+  "references": [
+    "Flint 等，TREVO-2 研究，Houston Intra-Arterial Therapy 评分",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4157913/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "o0",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "o1",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄（周岁）",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 150,
+      "unit": "岁",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        },
+        {
+          "min": 75,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "nihss",
+      "variable": "nihss",
+      "title": "入院 NIHSS 总分",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 42,
+      "unit": "分",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        },
+        {
+          "min": 18,
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "glucose",
+      "variable": "glucose",
+      "title": "入院血糖（mg/dL）",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "低于 150 mg/dL",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "达到或超过 150 mg/dL",
+          "score": 1
+        }
+      ]
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "缺血性卒中",
+    "血管内治疗",
+    "预后"
+  ]
+}

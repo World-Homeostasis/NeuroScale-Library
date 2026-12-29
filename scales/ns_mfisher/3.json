@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_mfisher",
+  "version": 3,
+  "metadata": {
+    "name": "改良 Fisher 分级",
+    "abbreviation": "mFisher",
+    "source": "蛛网膜下腔出血临床及影像分级 · 综述",
+    "direction": "按所选等级记录，不求和",
+    "warning": "按所用影像标准区分薄层与厚层。不符合列出组合时请核对原表。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "蛛网膜下腔出血临床及影像分级 · 综述",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904840/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "改良 Fisher 出血分级"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "grade",
+      "variable": "grade",
+      "title": "头颅 CT · 蛛网膜下腔积血厚度及脑室积血",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "0 级 · 无蛛网膜下腔积血，也无脑室积血"
+        },
+        {
+          "id": "v1",
+          "score": 0,
+          "label": "1 级 · 薄层蛛网膜下腔积血，无脑室积血"
+        },
+        {
+          "id": "v2",
+          "score": 0,
+          "label": "2 级 · 薄层蛛网膜下腔积血，伴脑室积血"
+        },
+        {
+          "id": "v3",
+          "score": 0,
+          "label": "3 级 · 厚层蛛网膜下腔积血，无脑室积血"
+        },
+        {
+          "id": "v4",
+          "score": 0,
+          "label": "4 级 · 厚层蛛网膜下腔积血，伴脑室积血"
+        }
+      ],
+      "required": true,
+      "dimension": "改良 Fisher 出血分级"
+    }
+  ],
+  "scoring_rules": "grade",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "蛛网膜下腔出血",
+    "SAH",
+    "影像"
+  ]
+}

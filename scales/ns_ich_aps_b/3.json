@@ -1,0 +1,276 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_ich_aps_b",
+  "version": 3,
+  "metadata": {
+    "name": "脑出血相关性肺炎风险评分 B（含血肿体积）",
+    "abbreviation": "ICH-APS-B",
+    "source": "卒中相关性肺炎诊治中国专家共识（2019更新版）表1",
+    "direction": "分数越高提示卒中相关性肺炎风险越高",
+    "warning": "按 2019 中国共识表 1 分项计算，仅供虚拟验证，不作风险判定。"
+  },
+  "language": "zh-CN",
+  "license": "自制分项记录模板。未核验院内授权，不含授权版问卷原文。",
+  "author": "NeuroScale",
+  "references": [
+    "https://cmab.yiigle.com/uploads/guide_html/%E5%8D%92%E4%B8%AD%E7%9B%B8%E5%85%B3%E6%80%A7%E8%82%BA%E7%82%8E%E8%AF%8A%E6%B2%BB%E4%B8%AD%E5%9B%BD%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86%EF%BC%882019%E6%9B%B4%E6%96%B0%E7%89%88%EF%BC%89.html",
+    "ICH-APS · 自发性脑出血后院内肺炎风险预测（2014）\nPMID 25028448\nhttps://pubmed.ncbi.nlm.nih.gov/25028448/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "p0",
+      "label": "0",
+      "score": 0
+    },
+    {
+      "id": "p1",
+      "label": "1",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄（周岁）",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "≤59",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "60–69",
+          "score": 2
+        },
+        {
+          "id": "o2",
+          "label": "70–79",
+          "score": 3
+        },
+        {
+          "id": "o3",
+          "label": "≥80",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "smoking",
+      "variable": "smoking",
+      "title": "吸烟史",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "有",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "alcohol",
+      "variable": "alcohol",
+      "title": "大量饮酒史",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "有",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "copd",
+      "variable": "copd",
+      "title": "慢阻肺史",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "有",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "dependency",
+      "variable": "dependency",
+      "title": "卒中前依赖（mRS ≥3）",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "有",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "nihss",
+      "variable": "nihss",
+      "title": "入院 NIHSS",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "0–5",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "6–10",
+          "score": 2
+        },
+        {
+          "id": "o2",
+          "label": "11–15",
+          "score": 3
+        },
+        {
+          "id": "o3",
+          "label": "16–42",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "dysphagia",
+      "variable": "dysphagia",
+      "title": "吞咽障碍",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "有",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "site",
+      "variable": "site",
+      "title": "出血位置",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "幕上",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "幕下",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "vol_above",
+      "variable": "vol_above",
+      "title": "幕上血肿体积（mL）",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "<40",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "40–70",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": ">70",
+          "score": 2
+        }
+      ],
+      "when": {
+        "id": "site",
+        "in": [
+          "o0"
+        ]
+      }
+    },
+    {
+      "id": "vol_below",
+      "variable": "vol_below",
+      "title": "幕下血肿体积（mL）",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "<10",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "10–20",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": ">20",
+          "score": 2
+        }
+      ],
+      "when": {
+        "id": "site",
+        "in": [
+          "o1"
+        ]
+      }
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "allow_incomplete",
+  "aliases": [
+    "卒中相关性肺炎",
+    "SAP",
+    "脑出血"
+  ]
+}

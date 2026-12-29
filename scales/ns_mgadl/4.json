@@ -1,0 +1,284 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_mgadl",
+  "version": 4,
+  "metadata": {
+    "name": "重症肌无力日常生活活动量表",
+    "abbreviation": "MG-ADL",
+    "source": "MGFA · MG-ADL Profile（8 项）",
+    "direction": "分数越高表示受损越重",
+    "warning": "按实际日常表现选择，未评估不按正常处理。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "MGFA · MG-ADL Profile（8 项）",
+    "https://myasthenia.org/wp-content/uploads/Portals/0/Files/MG%20ADL%20Profile.pdf?ver=YQFk2umcz59cIOttpxZ-3w%3D%3D",
+    "MG-ADL · 日常活动量表介绍（1999）\nPMID 10227640\nhttps://pubmed.ncbi.nlm.nih.gov/10227640/"
+  ],
+  "disease_category": "神经肌肉病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "score": 0,
+      "label": "否"
+    },
+    {
+      "id": "yes",
+      "score": 1,
+      "label": "是"
+    }
+  ],
+  "items": [
+    {
+      "id": "speech",
+      "variable": "speech",
+      "title": "1. 言语",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "发音清楚，无异常鼻音",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "偶尔含糊或带鼻音",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "持续含糊或有鼻音，但仍听得懂",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "听者很难理解所说内容",
+          "score": 3
+        }
+      ],
+      "help": "留意口齿、鼻音及他人能否听懂。"
+    },
+    {
+      "id": "chew",
+      "variable": "chew",
+      "title": "2. 咀嚼",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "咀嚼不费力",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "吃固体食物时容易嚼累",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "吃软食也会嚼累",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "已依靠胃管进食",
+          "score": 3
+        }
+      ],
+      "help": "区分出现咀嚼疲劳时的食物质地。"
+    },
+    {
+      "id": "swallow",
+      "variable": "swallow",
+      "title": "3. 吞咽",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "吞咽顺利",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "偶有呛咳",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "常发生呛咳，必须改变饮食",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "需经胃管进食",
+          "score": 3
+        }
+      ],
+      "help": "区分偶发呛咳与因频繁呛咳而调整饮食。"
+    },
+    {
+      "id": "breath",
+      "variable": "breath",
+      "title": "4. 呼吸",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "呼吸如常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "活动用力时感到气短",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "安静休息时也气短",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "呼吸依赖通气设备",
+          "score": 3
+        }
+      ],
+      "help": "根据日常活动与休息时的呼吸表现判断。"
+    },
+    {
+      "id": "grooming",
+      "variable": "grooming",
+      "title": "5. 刷牙或梳头",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "能轻松完成",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "较费力，仍可连续做完",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中途必须暂停休息",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "至少一项已不能自行完成",
+          "score": 3
+        }
+      ],
+      "help": "回顾刷牙或梳头时是否必须停下休息。"
+    },
+    {
+      "id": "rise",
+      "variable": "rise",
+      "title": "6. 从坐位起身",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "不借助手臂即可起身",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "有时需要用手臂撑起",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "每次都得借助手臂支撑",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "需要他人协助才能起来",
+          "score": 3
+        }
+      ],
+      "help": "看起身时是否需要手臂支撑，或必须由别人协助。"
+    },
+    {
+      "id": "diplopia",
+      "variable": "diplopia",
+      "title": "7. 复视",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "未出现复视",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "偶有复视，并非每天出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "每日出现，但有缓解时段",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "持续存在，无缓解时段",
+          "score": 3
+        }
+      ],
+      "help": "分别判断出现频率及一天中是否有缓解。"
+    },
+    {
+      "id": "ptosis",
+      "variable": "ptosis",
+      "title": "8. 眼睑下垂",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "未出现眼睑下垂",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "偶有眼睑下垂，并非每天出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "每日出现，但有缓解时段",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "持续存在，无缓解时段",
+          "score": 3
+        }
+      ],
+      "help": "分别判断出现频率及一天中是否有缓解。"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "allow_incomplete",
+  "aliases": [
+    "重症肌无力",
+    "MG"
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_nihss",
+  "version": 4,
+  "metadata": {
+    "name": "美国国立卫生研究院卒中量表",
+    "abbreviation": "NIHSS",
+    "source": "NIH Stroke Scale · NINDS / American Stroke Association",
+    "direction": "分数越高表示受损越重",
+    "warning": "按规范检查记录评分。UN 请选「无法评估」并备注原因；缺项不计算完整总分。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "NIH Stroke Scale · NINDS / American Stroke Association",
+    "https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale",
+    "https://www.stroke.org/-/media/Data-Import/downloadables/5/2/3/NIH-Stroke-Scale-UCM_490144.pdf",
+    "NIHSS · 急性脑梗死神经功能检查量表（1989）\nPMID 2749846\nhttps://pubmed.ncbi.nlm.nih.gov/2749846/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "score": 0,
+      "label": "否"
+    },
+    {
+      "id": "yes",
+      "score": 1,
+      "label": "是"
+    }
+  ],
+  "items": [
+    {
+      "id": "loc",
+      "variable": "loc",
+      "title": "1a·意识水平",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "清醒，能及时作出适当反应",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微刺激后即可回应或执行动作",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "需反复刺激才能维持注意，或强刺激才有非刻板动作",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "仅有反射或自主神经反应，或完全无反应",
+          "score": 3
+        }
+      ],
+      "help": "依据唤醒所需刺激及反应的目的性判断。不能说话本身不等于昏迷。"
+    },
+    {
+      "id": "questions",
+      "variable": "questions",
+      "title": "1b·意识提问",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "两项均答对",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "仅答对一项，或因插管、语言不通等非失语原因不能口答",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "两项均未答对，或无法理解问题",
+          "score": 2
+        }
+      ],
+      "help": "询问当前月份和本人年龄，只计首次回答。因插管、语言不通等非失语原因无法口答记 1；因失语或意识障碍不能理解记 2。"
+    },
+    {
+      "id": "commands",
+      "variable": "commands",
+      "title": "1c·执行指令",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "两组均完成",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "完成一组",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "两组均未完成",
+          "score": 2
+        }
+      ],
+      "help": "两组指令为睁闭眼、非瘫痪手握拳再松开。无反应时可示范；因无力未完成但有明确尝试可认可。手部受限时按原表换等效指令。"
+    },
+    {
+      "id": "gaze",
+      "variable": "gaze",
+      "title": "2·凝视",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "水平眼动正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "一眼或双眼水平运动部分受限",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "强迫偏视或不能克服的完全凝视麻痹",
+          "score": 2
+        }
+      ],
+      "help": "只评水平眼动。可克服的共同偏斜或孤立眼动神经麻痹属于部分受限。"
+    },
+    {
+      "id": "visual",
+      "variable": "visual",
+      "title": "3·视野",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "未发现视野缺损",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "部分偏盲、象限缺损或消退",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "一侧完全偏盲",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "双侧偏盲或失明，包括皮质盲",
+          "score": 3
+        }
+      ],
+      "help": "按规范检查双侧视野；仅一眼能视时评该眼。象限缺损或视觉消退记 1，双目失明记 3。"
+    },
+    {
+      "id": "facial",
+      "variable": "facial",
+      "title": "4·面瘫",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "两侧面部运动对称",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微不对称，如鼻唇沟变浅",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "下半面明显无力，接近或完全瘫痪",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "单侧或双侧上下半面均无运动",
+          "score": 3
+        }
+      ],
+      "help": "结合抬眉、闭眼、露齿等动作观察上下半面。"
+    },
+    {
+      "id": "arm_l",
+      "variable": "arm_l",
+      "title": "5a · 上肢运动",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "维持 10 秒不下落",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "10 秒内下移，未碰到床面或其他支撑",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "尚能抗重力，但不能维持，落到支撑面",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "没有抗重力能力，肢体随即落下",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "完全无运动",
+          "score": 4
+        }
+      ],
+      "help": "坐位 90° 或卧位 45°，观察 10 秒。因截肢或关节融合确实无法测评时可记录 UN 并说明。",
+      "side": "左",
+      "allowed_omissions": [
+        {
+          "reason": "未答",
+          "label": "未答",
+          "effect": "missing"
+        },
+        {
+          "reason": "不适用",
+          "label": "不适用",
+          "effect": "missing"
+        },
+        {
+          "reason": "无法评估",
+          "label": "UN · 无法评估",
+          "effect": "missing"
+        },
+        {
+          "reason": "拒答",
+          "label": "拒答",
+          "effect": "missing"
+        },
+        {
+          "reason": "未进行",
+          "label": "未进行",
+          "effect": "missing"
+        }
+      ]
+    },
+    {
+      "id": "arm_r",
+      "variable": "arm_r",
+      "title": "5b · 上肢运动",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "维持 10 秒不下落",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "10 秒内下移，未碰到床面或其他支撑",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "尚能抗重力，但不能维持，落到支撑面",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "没有抗重力能力，肢体随即落下",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "完全无运动",
+          "score": 4
+        }
+      ],
+      "help": "坐位 90° 或卧位 45°，观察 10 秒。因截肢或关节融合确实无法测评时可记录 UN 并说明。",
+      "side": "右",
+      "allowed_omissions": [
+        {
+          "reason": "未答",
+          "label": "未答",
+          "effect": "missing"
+        },
+        {
+          "reason": "不适用",
+          "label": "不适用",
+          "effect": "missing"
+        },
+        {
+          "reason": "无法评估",
+          "label": "UN · 无法评估",
+          "effect": "missing"
+        },
+        {
+          "reason": "拒答",
+          "label": "拒答",
+          "effect": "missing"
+        },
+        {
+          "reason": "未进行",
+          "label": "未进行",
+          "effect": "missing"
+        }
+      ]
+    },
+    {
+      "id": "leg_l",
+      "variable": "leg_l",
+      "title": "6a · 下肢运动",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "维持 5 秒不下落",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "5 秒内下移，尚未触床",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "有抗重力动作，但 5 秒内落到床面",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "不能抗重力，腿随即落下",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "完全无运动",
+          "score": 4
+        }
+      ],
+      "help": "仰卧抬腿 30°，观察 5 秒。因截肢或关节融合确实无法测评时可记录 UN 并说明。",
+      "side": "左",
+      "allowed_omissions": [
+        {
+          "reason": "未答",
+          "label": "未答",
+          "effect": "missing"
+        },
+        {
+          "reason": "不适用",
+          "label": "不适用",
+          "effect": "missing"
+        },
+        {
+          "reason": "无法评估",
+          "label": "UN · 无法评估",
+          "effect": "missing"
+        },
+        {
+          "reason": "拒答",
+          "label": "拒答",
+          "effect": "missing"
+        },
+        {
+          "reason": "未进行",
+          "label": "未进行",
+          "effect": "missing"
+        }
+      ]
+    },
+    {
+      "id": "leg_r",
+      "variable": "leg_r",
+      "title": "6b · 下肢运动",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "维持 5 秒不下落",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "5 秒内下移，尚未触床",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "有抗重力动作，但 5 秒内落到床面",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "不能抗重力，腿随即落下",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "完全无运动",
+          "score": 4
+        }
+      ],
+      "help": "仰卧抬腿 30°，观察 5 秒。因截肢或关节融合确实无法测评时可记录 UN 并说明。",
+      "side": "右",
+      "allowed_omissions": [
+        {
+          "reason": "未答",
+          "label": "未答",
+          "effect": "missing"
+        },
+        {
+          "reason": "不适用",
+          "label": "不适用",
+          "effect": "missing"
+        },
+        {
+          "reason": "无法评估",
+          "label": "UN · 无法评估",
+          "effect": "missing"
+        },
+        {
+          "reason": "拒答",
+          "label": "拒答",
+          "effect": "missing"
+        },
+        {
+          "reason": "未进行",
+          "label": "未进行",
+          "effect": "missing"
+        }
+      ]
+    },
+    {
+      "id": "ataxia",
+      "variable": "ataxia",
+      "title": "7·肢体共济",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "未显示肢体共济失调",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "一肢有明确失调",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "两肢或以上有明确失调",
+          "score": 2
+        }
+      ],
+      "help": "综合两侧指鼻和跟膝胫表现，只计超出无力所能解释的失调。因瘫痪或不能理解而不能显示失调记 0；截肢或关节融合无法检查可记 UN。",
+      "allowed_omissions": [
+        {
+          "reason": "未答",
+          "label": "未答",
+          "effect": "missing"
+        },
+        {
+          "reason": "不适用",
+          "label": "不适用",
+          "effect": "missing"
+        },
+        {
+          "reason": "无法评估",
+          "label": "UN · 无法评估",
+          "effect": "missing"
+        },
+        {
+          "reason": "拒答",
+          "label": "拒答",
+          "effect": "missing"
+        },
+        {
+          "reason": "未进行",
+          "label": "未进行",
+          "effect": "missing"
+        }
+      ]
+    },
+    {
+      "id": "sensory",
+      "variable": "sensory",
+      "title": "8·感觉",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "感觉正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "刺激感变钝或减弱，仍知道被触及",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "严重或完全感觉丧失，不能感知触及",
+          "score": 2
+        }
+      ],
+      "help": "仅计本次卒中相关感觉障碍。1a 为 3 时本项记 2；脑干卒中双侧感觉丧失也记 2。"
+    },
+    {
+      "id": "language",
+      "variable": "language",
+      "title": "9·语言",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "语言理解和表达未见异常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻中度失语，沟通有困难但可传达主要信息",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "重度失语，仅有零碎信息，交流需大量推断",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "缄默或完全失语，无法有效表达或理解",
+          "score": 3
+        }
+      ],
+      "help": "结合标准图卡描述、命名、阅读及检查中对指令的理解。插管者可尝试书写；1a 为 3 时本项记 3。"
+    },
+    {
+      "id": "dysarthria",
+      "variable": "dysarthria",
+      "title": "10·构音",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "发音清楚",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "有些词含糊，仍可听懂",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "构音严重受损以致无法听懂，或无言、不能构音",
+          "score": 2
+        }
+      ],
+      "help": "评价发音清晰度，与语言理解分开。仅在插管或其他物理障碍妨碍测评时用 UN 并注明原因。",
+      "allowed_omissions": [
+        {
+          "reason": "未答",
+          "label": "未答",
+          "effect": "missing"
+        },
+        {
+          "reason": "不适用",
+          "label": "不适用",
+          "effect": "missing"
+        },
+        {
+          "reason": "无法评估",
+          "label": "UN · 无法评估",
+          "effect": "missing"
+        },
+        {
+          "reason": "拒答",
+          "label": "拒答",
+          "effect": "missing"
+        },
+        {
+          "reason": "未进行",
+          "label": "未进行",
+          "effect": "missing"
+        }
+      ]
+    },
+    {
+      "id": "neglect",
+      "variable": "neglect",
+      "title": "11·忽视",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "未发现忽视或消退",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "一种感觉模式出现偏侧忽视或双侧同时刺激时消退",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "明显偏侧忽视，或多个模式出现消退；可表现为只注意一侧或不认自己的肢体",
+          "score": 2
+        }
+      ],
+      "help": "综合视觉、触觉、听觉、空间和自身注意。仅在明确存在异常时计分；失语但关注双侧不单独计分。本项无 UN。"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "allow_incomplete",
+  "aliases": [
+    "脑卒中",
+    "神经功能缺损"
+  ]
+}

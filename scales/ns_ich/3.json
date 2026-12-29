@@ -1,0 +1,143 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_ich",
+  "version": 3,
+  "metadata": {
+    "name": "自发性脑出血评分",
+    "abbreviation": "ICH Score",
+    "source": "Hemphill 等，ICH Score · 脑出血评分表",
+    "direction": "分数越高提示风险越高",
+    "warning": "与 ICH-APS 肺炎评分用途不同。不可用于单独决定治疗限制。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "Hemphill 等，ICH Score · 脑出血评分表",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3271150/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "自发性脑出血评分"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "gcs",
+      "variable": "gcs",
+      "title": "入院时 GCS",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "13–15 分"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "5–12 分"
+        },
+        {
+          "id": "v2",
+          "score": 2,
+          "label": "3–4 分"
+        }
+      ],
+      "required": true,
+      "dimension": "自发性脑出血评分"
+    },
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄 ≥80 岁",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "自发性脑出血评分"
+    },
+    {
+      "id": "volume",
+      "variable": "volume",
+      "title": "脑实质内血肿体积 ≥30 mL",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "自发性脑出血评分"
+    },
+    {
+      "id": "ivh",
+      "variable": "ivh",
+      "title": "有脑室内出血",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "自发性脑出血评分"
+    },
+    {
+      "id": "location",
+      "variable": "location",
+      "title": "出血起源于幕下",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "自发性脑出血评分"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "ICH",
+    "脑出血"
+  ]
+}

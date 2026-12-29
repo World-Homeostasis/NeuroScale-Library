@@ -3,7 +3,7 @@
 *{box-sizing:border-box}body{margin:auto;padding:24px 5%;max-width:980px;background:#f4f7fa;color:#192637;font:16px/1.65 system-ui}header{display:flex;align-items:center;gap:18px;justify-content:space-between}strong,a{color:#08695f}h1{font-size:clamp(26px,5vw,42px);letter-spacing:-1px;margin:34px 0 4px}p{margin:6px 0 18px;color:#526277}button,select,input{font:inherit;border:1px solid #d5e1e7;background:white;padding:10px 14px;border-radius:12px;min-width:0}button{color:white;background:#08695f;cursor:pointer}nav{display:flex;gap:10px;flex-wrap:wrap}input{flex:1 1 240px}details{border-radius:18px;padding:20px;background:white;margin:16px 0;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:650}small{color:#526277}img{display:block;width:200px;margin:auto}main details{border-left:5px solid #289887}hr{border:0;border-top:1px solid #e0e8ed}a{display:inline-block;padding:6px}code{overflow-wrap:anywhere}
 </style>
 <header><strong>▥　NeuroScale Library</strong><button id="copy">复制订阅地址</button></header>
-<p style="overflow-wrap:anywhere">订阅链接<br><a href="index.json">https://world-homeostasis.github.io/NeuroScale-Library/index.json</a></p><h1>量表目录</h1><p>演示量表仅供体验。</p>
+<p style="overflow-wrap:anywhere">订阅链接<br><a href="index.json">https://world-homeostasis.github.io/NeuroScale-Library/index.json</a></p><h1>量表目录</h1><p>按专科查找量表，展开查看来源、使用许可与版本。自编录分说明未经临床验证。</p>
 <nav><input id="search" placeholder="搜索名称、缩写或作者" aria-label="搜索"><select id="cat" aria-label="分类"><option value="">全部分类</option></select><select id="tag" aria-label="标签"><option value="">全部标签</option></select></nav>
 <p id="count">正在读取目录…</p><main id="list"></main>
 <details><summary>订阅二维码与使用说明</summary><img src="assets/qr.png" alt="订阅二维码"><code id="address"></code><p>打开 NeuroScale → 量表中心 → 订阅源，扫码或粘贴地址。官方源已内置，可直接刷新。从在线量表预览后安装。也可下载 JSON 后从本地导入。</p></details>
@@ -14,12 +14,17 @@ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);$('copy
 function el(p,k,t){const e=document.createElement(k);e.textContent=t;p.append(e);return e}
 fetch('index.json',{cache:'no-cache'}).then(r=>r.json()).then(r=>{
 const groups=new Map;for(const d of r.scales.sort((a,b)=>b.version-a.version)){if(!groups.has(d.scale_id))groups.set(d.scale_id,[]);groups.get(d.scale_id).push(d)}
-const all=[...groups.values()];
+const all=[...groups.values()].filter(([d])=>!d.withdrawn).sort(([a],[b])=>(a.disease_category||'').localeCompare(b.disease_category||'','zh')||a.name.localeCompare(b.name,'zh'));
+const norm=s=>s.toLowerCase().replace(/[²₂]/g,'2').replace(/[\s–—_-]/g,'');
 for(const [id,values] of [['cat',all.map(([d])=>d.disease_category)],['tag',all.flatMap(([d])=>d.tags||[])]])for(const x of new Set(values.filter(Boolean)))el($(id),'option',x)
-function render(){let n=0;$('list').replaceChildren()
-for(const versions of all){const d=versions[0];if(($('cat').value&&d.disease_category!=$('cat').value)||($('tag').value&&!(d.tags||[]).includes($('tag').value))||!JSON.stringify(d).toLowerCase().includes($('search').value.trim().toLowerCase()))continue;
-n++;let box=el($('list'),'details','');el(box,'summary',d.name+(d.withdrawn?' · 已下架':''));el(box,'small',[d.disease_category,d.duration,d.item_count+' 题',...(d.tags||[])].filter(Boolean).join(' · '));el(box,'p',d.description||'');el(box,'p',[d.english_name,d.author,d.source,...(d.references||[]),d.license].filter(Boolean).join(' / '));
-for(const v of versions){el(box,'hr','');el(box,'strong','v'+v.version+'　'+v.updated_at.slice(0,10)+(v.scoring_changed?'　计分相关内容有变化':''));el(box,'p',v.changelog||'');if(!d.withdrawn&&!v.withdrawn&&v.url.startsWith('https://')){let a=el(box,'a','↓ 下载 JSON · '+v.size+' B');a.href=v.url;a.download=''}}}
+function render(){let n=0,section='';
+const query=norm($('search').value);
+const matchesCode=d=>norm((d.abbreviation||'').split('·')[0])===query;
+const exact=query&&all.some(([d])=>matchesCode(d));$('list').replaceChildren()
+for(const versions of all){const d=versions[0];if(($('cat').value&&d.disease_category!=$('cat').value)||($('tag').value&&!(d.tags||[]).includes($('tag').value))||(exact?!matchesCode(d):!norm([d.name,d.abbreviation,d.english_name,d.author,d.disease_category,d.description,...(d.tags||[])].join(' ')).includes(query)))continue;
+if(section!==d.disease_category){section=d.disease_category;el($('list'),'h2',section)}
+n++;let box=el($('list'),'details','');el(box,'summary',(d.abbreviation&&!d.name.includes(d.abbreviation)?d.abbreviation+' · ':'')+d.name);el(box,'small',[d.disease_category,d.duration,d.item_count+' 题',...(d.tags||[])].filter(Boolean).join(' · '));el(box,'p',d.description||'');el(box,'p',[d.english_name,d.author,d.source,...(d.references||[]),d.license].filter(Boolean).join(' / '));
+for(const v of versions){if(v.withdrawn)continue;el(box,'hr','');el(box,'strong','v'+v.version+'　'+v.updated_at.slice(0,10)+(v.scoring_changed?'　计分相关内容有变化':''));el(box,'p',v.changelog||'');if(!d.withdrawn&&!v.withdrawn&&v.url.startsWith('https://')){let a=el(box,'a','↓ 下载 JSON · '+v.size+' B');a.href=v.url;a.download=''}}}
 $('count').textContent=n+' 项 · 点击名称查看详情和下载'}
 document.querySelector('nav').oninput=render;render()}).catch(()=> $('count').textContent='读取失败，请检查网络后刷新')
 </script></html>

@@ -1,0 +1,121 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_engel",
+  "version": 3,
+  "metadata": {
+    "name": "癫痫术后发作结局分级",
+    "source": "Engel 术后发作结局分类（1987/1993，含亚级）",
+    "direction": "按所选亚级记录，不求和",
+    "warning": "按术后随访期选择最符合的亚级；主级别与亚级均写在选项文字中。请在备注注明观察时长。",
+    "abbreviation": "Engel",
+    "duration": "1 分钟"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "Engel J Jr. Outcome with respect to epileptic seizures. In: Surgical Treatment of the Epilepsies. 2nd ed. New York: Raven Press; 1993:609-621.",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4812270/",
+    "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD010541.pub3/full",
+    "https://www.seizure-journal.com/article/S1059-1311(12)00179-3/fulltext"
+  ],
+  "disease_category": "癫痫",
+  "dimensions": [
+    "Engel 分级"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "grade",
+      "variable": "grade",
+      "title": "术后发作结局 · 选择最符合的亚级",
+      "dimension": "Engel 分级",
+      "required": true,
+      "options": [
+        {
+          "id": "e0",
+          "label": "ⅠA · 术后完全无发作（包括无先兆）",
+          "score": 0
+        },
+        {
+          "id": "e1",
+          "label": "ⅠB · 术后仅有非致残性简单部分性发作或先兆",
+          "score": 0
+        },
+        {
+          "id": "e2",
+          "label": "ⅠC · 术后曾有致残性发作，但已至少 2 年无致残性发作",
+          "score": 0
+        },
+        {
+          "id": "e3",
+          "label": "ⅠD · 仅在抗癫痫药减停期间出现全身强直-阵挛发作",
+          "score": 0
+        },
+        {
+          "id": "e4",
+          "label": "ⅡA · 起初无致残性发作，目前偶有发作",
+          "score": 0
+        },
+        {
+          "id": "e5",
+          "label": "ⅡB · 术后仅有罕见致残性发作",
+          "score": 0
+        },
+        {
+          "id": "e6",
+          "label": "ⅡC · 术后曾有许多致残性发作，但近 2 年仅有罕见发作",
+          "score": 0
+        },
+        {
+          "id": "e7",
+          "label": "ⅡD · 仅有夜间发作",
+          "score": 0
+        },
+        {
+          "id": "e8",
+          "label": "ⅢA · 发作次数有值得肯定的减少",
+          "score": 0
+        },
+        {
+          "id": "e9",
+          "label": "ⅢB · 较长无发作间期累计超过随访期的一半，且累计至少 2 年",
+          "score": 0
+        },
+        {
+          "id": "e10",
+          "label": "ⅣA · 发作有所减少，但整体改善未达到有意义的程度",
+          "score": 0
+        },
+        {
+          "id": "e11",
+          "label": "ⅣB · 发作无显著变化",
+          "score": 0
+        },
+        {
+          "id": "e12",
+          "label": "ⅣC · 发作较前加重",
+          "score": 0
+        }
+      ],
+      "help": "Engel 分类：Ⅰ级无致残性发作；Ⅱ级罕见致残性发作；Ⅲ级有值得肯定的改善；Ⅳ级无值得肯定的改善。请按随访期选择具体亚级，不求和。"
+    }
+  ],
+  "scoring_rules": "grade",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "癫痫外科",
+    "术后随访"
+  ]
+}

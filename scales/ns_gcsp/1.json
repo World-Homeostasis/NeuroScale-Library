@@ -1,0 +1,135 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_gcsp",
+  "version": 1,
+  "metadata": {
+    "name": "格拉斯哥昏迷评分联合瞳孔反应",
+    "abbreviation": "GCS-P",
+    "source": "Brennan、Murray 与 Teasdale，2018，GCS-P",
+    "direction": "相同 GCS 下，无反应瞳孔越多，得分越低",
+    "warning": "用于颅脑损伤资料记录。GCS 不完整或瞳孔反应无法可靠判断时不计算。仍应分别记录 E、V、M 和双侧瞳孔。"
+  },
+  "language": "zh-CN",
+  "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+  "author": "NeuroScale",
+  "references": [
+    "Brennan、Murray 与 Teasdale，2018，GCS-P",
+    "https://www.glasgowcomascale.org/what-is-gcs-p/"
+  ],
+  "disease_category": "意识与重症",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "o0",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "o1",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "gcs",
+      "variable": "gcs",
+      "title": "完整 GCS 总分",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 3,
+      "maximum": 15,
+      "unit": "分",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 3,
+          "score": 3
+        },
+        {
+          "min": 4,
+          "score": 4
+        },
+        {
+          "min": 5,
+          "score": 5
+        },
+        {
+          "min": 6,
+          "score": 6
+        },
+        {
+          "min": 7,
+          "score": 7
+        },
+        {
+          "min": 8,
+          "score": 8
+        },
+        {
+          "min": 9,
+          "score": 9
+        },
+        {
+          "min": 10,
+          "score": 10
+        },
+        {
+          "min": 11,
+          "score": 11
+        },
+        {
+          "min": 12,
+          "score": 12
+        },
+        {
+          "min": 13,
+          "score": 13
+        },
+        {
+          "min": 14,
+          "score": 14
+        },
+        {
+          "min": 15,
+          "score": 15
+        }
+      ]
+    },
+    {
+      "id": "pupils",
+      "variable": "pupils",
+      "title": "瞳孔对光反应",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "双侧均有反应",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "仅一侧无反应",
+          "score": -1
+        },
+        {
+          "id": "o2",
+          "label": "双侧均无反应",
+          "score": -2
+        }
+      ]
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "颅脑损伤",
+    "昏迷",
+    "瞳孔",
+    "GCS-P"
+  ]
+}

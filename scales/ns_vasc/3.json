@@ -1,0 +1,183 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_vasc",
+  "version": 3,
+  "metadata": {
+    "name": "房颤血栓栓塞风险评分",
+    "abbreviation": "CHA₂DS₂-VASc",
+    "source": "Atrial fibrillation: Primary prevention, secondary prevention, and prevention of thromboembolic complications: Part 2",
+    "direction": "仅计算原始风险积分",
+    "warning": "经典含性别项版本，区别于 CHA₂DS₂-VA。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "Atrial fibrillation: Primary prevention, secondary prevention, and prevention of thromboembolic complications: Part 2",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036779/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "房颤血栓栓塞风险"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "hf",
+      "variable": "hf",
+      "title": "心力衰竭或左心室收缩功能不全",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤血栓栓塞风险"
+    },
+    {
+      "id": "htn",
+      "variable": "htn",
+      "title": "高血压病史或正接受降压治疗",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤血栓栓塞风险"
+    },
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄 · 仅选一项",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "不足 65 岁"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "65–74 岁"
+        },
+        {
+          "id": "v2",
+          "score": 2,
+          "label": "≥75 岁"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤血栓栓塞风险"
+    },
+    {
+      "id": "dm",
+      "variable": "dm",
+      "title": "糖尿病",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤血栓栓塞风险"
+    },
+    {
+      "id": "stroke",
+      "variable": "stroke",
+      "title": "既往卒中、TIA 或系统性栓塞",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 2,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤血栓栓塞风险"
+    },
+    {
+      "id": "vessel",
+      "variable": "vessel",
+      "title": "血管病史，如心肌梗死、外周动脉疾病或主动脉斑块",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤血栓栓塞风险"
+    },
+    {
+      "id": "sex",
+      "variable": "sex",
+      "title": "女性",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "房颤血栓栓塞风险"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "心房颤动",
+    "房颤",
+    "CHA2DS2-VASc",
+    "卒中预防"
+  ]
+}

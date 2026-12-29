@@ -1,0 +1,122 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_egris",
+  "version": 1,
+  "metadata": {
+    "name": "吉兰–巴雷综合征呼吸功能不全风险评分",
+    "abbreviation": "EGRIS",
+    "source": "Doets 等，Ann Neurol 2022，EGRIS 国际验证，表 1",
+    "direction": "分数越高提示风险越高",
+    "warning": "原版 EGRIS。使用无力起病时间和入院肌力，不能替代连续呼吸监测，也不作为插管指征。"
+  },
+  "language": "zh-CN",
+  "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+  "author": "NeuroScale",
+  "references": [
+    "Doets 等，Ann Neurol 2022，EGRIS 国际验证，表 1",
+    "https://doi.org/10.1002/ana.26312"
+  ],
+  "disease_category": "周围神经病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "o0",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "o1",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "delay",
+      "variable": "delay",
+      "title": "从无力起病到入院的时间",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "3 天以内（含）",
+          "score": 2
+        },
+        {
+          "id": "o1",
+          "label": "4–7 天",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "超过 7 天",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "bulbar",
+      "variable": "bulbar",
+      "title": "入院时有面肌无力或球部肌无力",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "mrc",
+      "variable": "mrc",
+      "title": "入院 MRC 肌力总分（双侧共 12 项）",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 60,
+      "unit": "分",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 4
+        },
+        {
+          "min": 21,
+          "score": 3
+        },
+        {
+          "min": 31,
+          "score": 2
+        },
+        {
+          "min": 41,
+          "score": 1
+        },
+        {
+          "min": 51,
+          "score": 0
+        }
+      ]
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "GBS",
+    "吉兰-巴雷综合征",
+    "格林巴利综合征",
+    "机械通气"
+  ]
+}

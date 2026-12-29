@@ -1,0 +1,516 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_als",
+  "version": 4,
+  "metadata": {
+    "name": "肌萎缩侧索硬化功能评定量表（修订版）",
+    "abbreviation": "ALSFRS-R",
+    "source": "ALSFRS-R · May 2015 计分表及 CAPTURE ALS SOP（2022）",
+    "direction": "分数越高表示功能保留越好",
+    "warning": "共 12 项，第 5 项只选一个分支。高分表示保留功能较多。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "ALSFRS-R · May 2015 计分表及 CAPTURE ALS SOP（2022）",
+    "https://endals.altervista.org/downloads/ALS_FunctionalRatingScale2015.pdf",
+    "https://captureals.ca/wp-content/uploads/2025/03/SOP02EN01-ALSFRS-R-22Feb2022-CAPTURE-ALS.pdf#page=5",
+    "ALSFRS-R · 纳入呼吸功能评估的修订版（1999）\nPMID 10540002\nhttps://pubmed.ncbi.nlm.nih.gov/10540002/"
+  ],
+  "disease_category": "神经肌肉病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "score": 0,
+      "label": "否"
+    },
+    {
+      "id": "yes",
+      "score": 1,
+      "label": "是"
+    }
+  ],
+  "items": [
+    {
+      "id": "speech",
+      "variable": "speech",
+      "title": "1. 言语",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "已不能通过说话有效交流",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "需要同时借助手势、书写等方式",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "经过重复，听者可以理解",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "能听出言语变化，仍能听懂",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "说话如常",
+          "score": 4
+        }
+      ],
+      "help": "按日常说话能否让他人理解判断。"
+    },
+    {
+      "id": "saliva",
+      "variable": "saliva",
+      "title": "2. 唾液",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "持续流涎，需随时用纸巾或手帕",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "唾液明显增多，并有外流",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "唾液中度增多，白天可有少量外流",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "略有增多，夜间可能流涎",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "唾液控制如常",
+          "score": 4
+        }
+      ],
+      "help": "留意口腔积涎、昼夜流涎以及擦拭频率。"
+    },
+    {
+      "id": "swallow",
+      "variable": "swallow",
+      "title": "3. 吞咽",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "不再经口进食，完全依靠肠内或静脉营养",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "仍有经口摄入，但需管饲补充",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "必须改变食物质地",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "开始出现进食困难，偶有呛咳",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "饮食习惯未受影响",
+          "score": 4
+        }
+      ],
+      "help": "按日常进食方式判断，区别补充管饲和完全停止经口摄入。"
+    },
+    {
+      "id": "write",
+      "variable": "write",
+      "title": "4. 书写",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "无法握笔",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "能握笔，不能写字",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "部分字已无法辨认",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "字迹变差或速度变慢，但都能看清",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "书写如常",
+          "score": 4
+        }
+      ],
+      "help": "按惯用手握笔和字迹可辨认程度判断。"
+    },
+    {
+      "id": "meals",
+      "variable": "meals",
+      "title": "5. 进食相关操作",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "a0",
+          "label": "5a · 需别人喂食",
+          "score": 0
+        },
+        {
+          "id": "a1",
+          "label": "5a · 需别人切好食物，仍能缓慢自行进食",
+          "score": 1
+        },
+        {
+          "id": "a2",
+          "label": "5a · 能切大部分食物，部分需帮助",
+          "score": 2
+        },
+        {
+          "id": "a3",
+          "label": "5a · 动作变慢或笨拙，仍能独立完成",
+          "score": 3
+        },
+        {
+          "id": "a4",
+          "label": "5a · 切食及用餐具如常",
+          "score": 4
+        },
+        {
+          "id": "b0",
+          "score": 0,
+          "label": "5b · 无法参与任何管饲操作"
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "label": "5b · 仅能给照护者少量协助"
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "label": "5b · 开闭接头或紧固装置时需帮助"
+        },
+        {
+          "id": "b3",
+          "score": 3,
+          "label": "5b · 虽不灵活，但能独立完成全部步骤"
+        },
+        {
+          "id": "b4",
+          "score": 4,
+          "label": "5b · 处理管饲装置如常"
+        }
+      ],
+      "help": "本版按营养来源分支。胃造瘘供给超过一半营养选 5b，其余选 5a。此项评估手部操作，不重复评吞咽。",
+      "option_groups": [
+        {
+          "id": "a",
+          "label": "5a · 餐具操作",
+          "options": [
+            "a0",
+            "a1",
+            "a2",
+            "a3",
+            "a4"
+          ]
+        },
+        {
+          "id": "b",
+          "label": "5b · 胃造瘘操作",
+          "options": [
+            "b0",
+            "b1",
+            "b2",
+            "b3",
+            "b4"
+          ]
+        }
+      ],
+      "on_group_change": "clear"
+    },
+    {
+      "id": "dress",
+      "variable": "dress",
+      "title": "6. 穿衣与清洁",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "全部依靠他人",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "日常自理需要专人协助",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "偶尔需要协助或改用替代方法",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "较费力或效率降低，仍能独立完成",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "穿衣及个人卫生如常",
+          "score": 4
+        }
+      ],
+      "help": "综合穿衣、清洗和日常个人照料的独立程度。"
+    },
+    {
+      "id": "bed",
+      "variable": "bed",
+      "title": "7. 床上活动",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "完全不能参与",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "能开始动作，无法独自完成",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "能独立完成，但非常困难",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "动作慢或不灵活，无需帮助",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "翻身和整理被褥如常",
+          "score": 4
+        }
+      ],
+      "help": "综合翻身及整理被褥的能力。"
+    },
+    {
+      "id": "walk",
+      "variable": "walk",
+      "title": "8. 行走",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "腿部已没有有目的的动作",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "不能走路，但双腿仍能参与功能性活动",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "需要辅助才能行走",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "开始出现行走困难",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "步行如常",
+          "score": 4
+        }
+      ],
+      "help": "区分借助支持行走与仅能进行其他有用的下肢活动。"
+    },
+    {
+      "id": "stairs",
+      "variable": "stairs",
+      "title": "9. 楼梯",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "无法上下楼",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "需要辅助才能上下楼",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "稍不稳或容易疲劳",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "能独立完成，但速度变慢",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "上下楼如常",
+          "score": 4
+        }
+      ],
+      "help": "按实际上下楼的速度、稳定性和辅助程度判断。"
+    },
+    {
+      "id": "dyspnea",
+      "variable": "dyspnea",
+      "title": "10. 气促",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "呼吸困难严重，已在考虑机械通气",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "静坐或平卧休息时也有呼吸困难",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "进食、洗澡或穿衣等日常活动时出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "步行时出现气促",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "没有气促",
+          "score": 4
+        }
+      ],
+      "help": "按出现呼吸困难时的活动强度判断。"
+    },
+    {
+      "id": "orthopnea",
+      "variable": "orthopnea",
+      "title": "11. 平卧呼吸",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "睡眠离不开机械通气",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "必须坐着才能睡",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "需要超过两个枕头才能睡",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "气短干扰睡眠，通常不超过两个枕头",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "平卧睡眠不受呼吸影响",
+          "score": 4
+        }
+      ],
+      "help": "只考虑因呼吸不适而改变睡姿或增加枕头的情况。"
+    },
+    {
+      "id": "ventilation",
+      "variable": "ventilation",
+      "title": "12. 通气支持",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "经气管插管或气切接受有创通气",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "昼夜均持续用双水平无创通气",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "夜间持续使用双水平无创通气",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "间断使用双水平无创通气",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "不使用机械通气",
+          "score": 4
+        }
+      ],
+      "help": "区分无创通气的使用时段和有创通气。"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "allow_incomplete",
+  "aliases": [
+    "ALS",
+    "运动神经元病",
+    "渐冻症"
+  ]
+}

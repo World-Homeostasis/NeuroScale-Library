@@ -1,0 +1,149 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_abcd2",
+  "version": 3,
+  "metadata": {
+    "name": "短暂性脑缺血发作后卒中风险评分",
+    "abbreviation": "ABCD²",
+    "source": "European Stroke Organisation guidelines on management of TIA, 2021",
+    "direction": "分数越高提示风险越高",
+    "warning": "TIA 评分，不能单独用于诊断或决定就诊时机。"
+  },
+  "language": "zh-CN",
+  "license": "自编中文计分说明，仅限虚构数据测试，非官方译本",
+  "author": "NeuroScale",
+  "references": [
+    "European Stroke Organisation guidelines on management of TIA, 2021",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8370080/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "短暂性脑缺血发作风险评分"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄 ≥60 岁",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "短暂性脑缺血发作风险评分"
+    },
+    {
+      "id": "bp",
+      "variable": "bp",
+      "title": "首次测量收缩压 ≥140 或舒张压 ≥90 mmHg",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "短暂性脑缺血发作风险评分"
+    },
+    {
+      "id": "sign",
+      "variable": "sign",
+      "title": "临床表现 · 同时出现时选单侧无力",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "其他表现"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "语言障碍且无单侧无力"
+        },
+        {
+          "id": "v2",
+          "score": 2,
+          "label": "单侧无力，可伴语言障碍"
+        }
+      ],
+      "required": true,
+      "dimension": "短暂性脑缺血发作风险评分"
+    },
+    {
+      "id": "duration",
+      "variable": "duration",
+      "title": "症状持续时间",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "不足 10 分钟"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "10 分钟至不足 60 分钟"
+        },
+        {
+          "id": "v2",
+          "score": 2,
+          "label": "至少 60 分钟"
+        }
+      ],
+      "required": true,
+      "dimension": "短暂性脑缺血发作风险评分"
+    },
+    {
+      "id": "diabetes",
+      "variable": "diabetes",
+      "title": "有糖尿病史",
+      "options": [
+        {
+          "id": "v0",
+          "score": 0,
+          "label": "否"
+        },
+        {
+          "id": "v1",
+          "score": 1,
+          "label": "是"
+        }
+      ],
+      "required": true,
+      "dimension": "短暂性脑缺血发作风险评分"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "TIA",
+    "ABCD2",
+    "缺血性卒中"
+  ]
+}

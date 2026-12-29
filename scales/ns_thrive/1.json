@@ -1,0 +1,153 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_thrive",
+  "version": 1,
+  "metadata": {
+    "name": "急性缺血性卒中结局风险评分",
+    "abbreviation": "THRIVE",
+    "source": "Flint 等，TREVO-2 研究，THRIVE 评分方法",
+    "direction": "分数越高提示风险越高",
+    "warning": "按治疗前基线资料录入。不能单凭总分排除再灌注治疗。"
+  },
+  "language": "zh-CN",
+  "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+  "author": "NeuroScale",
+  "references": [
+    "Flint 等，TREVO-2 研究，THRIVE 评分方法",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4157913/"
+  ],
+  "disease_category": "脑血管病",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "o0",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "o1",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄（周岁）",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 150,
+      "unit": "岁",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        },
+        {
+          "min": 60,
+          "score": 1
+        },
+        {
+          "min": 80,
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "nihss",
+      "variable": "nihss",
+      "title": "入院 NIHSS 总分",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 42,
+      "unit": "分",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        },
+        {
+          "min": 11,
+          "score": 2
+        },
+        {
+          "min": 21,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "htn",
+      "variable": "htn",
+      "title": "高血压病史",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "dm",
+      "variable": "dm",
+      "title": "糖尿病史",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "af",
+      "variable": "af",
+      "title": "房颤病史",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "是",
+          "score": 1
+        }
+      ]
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "缺血性卒中",
+    "血管内治疗",
+    "预后"
+  ]
+}

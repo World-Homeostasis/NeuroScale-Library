@@ -1,0 +1,1019 @@
+{
+  "schema_version": 2,
+  "scale_id": "updrs_p3",
+  "version": 3,
+  "metadata": {
+    "name": "UPDRS（1987 原版）第Ⅲ部分 · 运动检查",
+    "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅲ部分（18–31 项，27 个评分位置）",
+    "direction": "分数越高表示运动体征越重",
+    "warning": "第Ⅲ部分共 27 个评分位置，0–4 分；按部位/侧别分别录入，分项合计最高 108 分。本表为自编中文录分提示，非官方译本，仅限虚构数据练习。",
+    "abbreviation": "UPDRS Ⅲ",
+    "duration": "约 15–20 分钟"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+    "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+    "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+  ],
+  "disease_category": "运动障碍",
+  "dimensions": [
+    "运动检查"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "u3_18",
+      "variable": "u3_18",
+      "title": "18. 言语",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "表达、发音或音量轻度丧失",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "单调、含糊但可理解，中度受损",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "明显受损，难以理解",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "无法理解",
+          "score": 4
+        }
+      ],
+      "help": "倾听患者说话，评估音量、音调与清晰度。"
+    },
+    {
+      "id": "u3_19",
+      "variable": "u3_19",
+      "title": "19. 面部表情",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "极轻微面具脸，可能属正常“扑克脸”",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度但明确的面部表情减少",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度面具脸，口唇有时分开",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "面具脸或固定面容，表情严重或完全丧失，口唇分开约 1/4 英寸以上",
+          "score": 4
+        }
+      ],
+      "help": "静坐观察面部表情、瞬目及口唇状态。"
+    },
+    {
+      "id": "u3_20a",
+      "variable": "u3_20a",
+      "title": "20a. 静止性震颤 · 头/面部",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微且不常出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "幅度轻度但持续，或幅度中度但仅间歇出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "幅度中度且大部分时间存在",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "幅度明显且大部分时间存在",
+          "score": 4
+        }
+      ],
+      "help": "观察头面部静息时震颤。"
+    },
+    {
+      "id": "u3_20b",
+      "variable": "u3_20b",
+      "title": "20b. 静止性震颤 · 右上肢",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微且不常出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "幅度轻度但持续，或幅度中度但仅间歇出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "幅度中度且大部分时间存在",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "幅度明显且大部分时间存在",
+          "score": 4
+        }
+      ],
+      "help": "观察右上肢静息时震颤。",
+      "side": "右"
+    },
+    {
+      "id": "u3_20c",
+      "variable": "u3_20c",
+      "title": "20c. 静止性震颤 · 左上肢",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微且不常出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "幅度轻度但持续，或幅度中度但仅间歇出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "幅度中度且大部分时间存在",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "幅度明显且大部分时间存在",
+          "score": 4
+        }
+      ],
+      "help": "观察左上肢静息时震颤。",
+      "side": "左"
+    },
+    {
+      "id": "u3_20d",
+      "variable": "u3_20d",
+      "title": "20d. 静止性震颤 · 右下肢",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微且不常出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "幅度轻度但持续，或幅度中度但仅间歇出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "幅度中度且大部分时间存在",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "幅度明显且大部分时间存在",
+          "score": 4
+        }
+      ],
+      "help": "观察右下肢静息时震颤。",
+      "side": "右"
+    },
+    {
+      "id": "u3_20e",
+      "variable": "u3_20e",
+      "title": "20e. 静止性震颤 · 左下肢",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微且不常出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "幅度轻度但持续，或幅度中度但仅间歇出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "幅度中度且大部分时间存在",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "幅度明显且大部分时间存在",
+          "score": 4
+        }
+      ],
+      "help": "观察左下肢静息时震颤。",
+      "side": "左"
+    },
+    {
+      "id": "u3_21a",
+      "variable": "u3_21a",
+      "title": "21a. 手部动作性或姿势性震颤 · 右手",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微，动作时出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "幅度中度，动作时出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "幅度中度，保持姿势及动作时均出现",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "幅度明显，影响进食",
+          "score": 4
+        }
+      ],
+      "help": "评估右手动作及姿势性震颤。",
+      "side": "右"
+    },
+    {
+      "id": "u3_21b",
+      "variable": "u3_21b",
+      "title": "21b. 手部动作性或姿势性震颤 · 左手",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微，动作时出现",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "幅度中度，动作时出现",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "幅度中度，保持姿势及动作时均出现",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "幅度明显，影响进食",
+          "score": 4
+        }
+      ],
+      "help": "评估左手动作及姿势性震颤。",
+      "side": "左"
+    },
+    {
+      "id": "u3_22a",
+      "variable": "u3_22a",
+      "title": "22a. 僵直 · 颈部",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度，或仅加强试验时可引出",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻至中度",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "明显，但可轻松达到关节全范围",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "严重，达到关节全范围困难",
+          "score": 4
+        }
+      ],
+      "help": "患者坐位放松，被动活动大关节；检查时忽略齿轮样感觉，可做加强试验。"
+    },
+    {
+      "id": "u3_22b",
+      "variable": "u3_22b",
+      "title": "22b. 僵直 · 右上肢",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度，或仅加强试验时可引出",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻至中度",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "明显，但可轻松达到关节全范围",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "严重，达到关节全范围困难",
+          "score": 4
+        }
+      ],
+      "help": "患者放松，被动活动右上肢的大关节；可做加强试验。",
+      "side": "右"
+    },
+    {
+      "id": "u3_22c",
+      "variable": "u3_22c",
+      "title": "22c. 僵直 · 左上肢",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度，或仅加强试验时可引出",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻至中度",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "明显，但可轻松达到关节全范围",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "严重，达到关节全范围困难",
+          "score": 4
+        }
+      ],
+      "help": "患者放松，被动活动左上肢的大关节；可做加强试验。",
+      "side": "左"
+    },
+    {
+      "id": "u3_22d",
+      "variable": "u3_22d",
+      "title": "22d. 僵直 · 右下肢",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度，或仅加强试验时可引出",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻至中度",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "明显，但可轻松达到关节全范围",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "严重，达到关节全范围困难",
+          "score": 4
+        }
+      ],
+      "help": "患者放松，被动活动右下肢的大关节；可做加强试验。",
+      "side": "右"
+    },
+    {
+      "id": "u3_22e",
+      "variable": "u3_22e",
+      "title": "22e. 僵直 · 左下肢",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度，或仅加强试验时可引出",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻至中度",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "明显，但可轻松达到关节全范围",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "严重，达到关节全范围困难",
+          "score": 4
+        }
+      ],
+      "help": "患者放松，被动活动左下肢的大关节；可做加强试验。",
+      "side": "左"
+    },
+    {
+      "id": "u3_23a",
+      "variable": "u3_23a",
+      "title": "23a. 手指拍打 · 右手",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度减慢或幅度减小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度受损，明确且早期疲劳，可有偶尔停顿",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受损，启动动作频繁犹豫或进行中频繁停顿",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "几乎不能完成",
+          "score": 4
+        }
+      ],
+      "help": "以拇指和食指快速连续对拍。",
+      "side": "右"
+    },
+    {
+      "id": "u3_23b",
+      "variable": "u3_23b",
+      "title": "23b. 手指拍打 · 左手",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度减慢或幅度减小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度受损，明确且早期疲劳，可有偶尔停顿",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受损，启动动作频繁犹豫或进行中频繁停顿",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "几乎不能完成",
+          "score": 4
+        }
+      ],
+      "help": "以拇指和食指快速连续对拍。",
+      "side": "左"
+    },
+    {
+      "id": "u3_24a",
+      "variable": "u3_24a",
+      "title": "24a. 手部运动 · 右手",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度减慢或幅度减小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度受损，明确且早期疲劳，可有偶尔停顿",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受损，启动动作频繁犹豫或进行中频繁停顿",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "几乎不能完成",
+          "score": 4
+        }
+      ],
+      "help": "快速连续张手、握拳。",
+      "side": "右"
+    },
+    {
+      "id": "u3_24b",
+      "variable": "u3_24b",
+      "title": "24b. 手部运动 · 左手",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度减慢或幅度减小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度受损，明确且早期疲劳，可有偶尔停顿",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受损，启动动作频繁犹豫或进行中频繁停顿",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "几乎不能完成",
+          "score": 4
+        }
+      ],
+      "help": "快速连续张手、握拳。",
+      "side": "左"
+    },
+    {
+      "id": "u3_25a",
+      "variable": "u3_25a",
+      "title": "25a. 手部快速交替运动 · 右手",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度减慢或幅度减小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度受损，明确且早期疲劳，可有偶尔停顿",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受损，启动动作频繁犹豫或进行中频繁停顿",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "几乎不能完成",
+          "score": 4
+        }
+      ],
+      "help": "双手尽可能大幅度、快速做前臂旋前旋后动作。",
+      "side": "右"
+    },
+    {
+      "id": "u3_25b",
+      "variable": "u3_25b",
+      "title": "25b. 手部快速交替运动 · 左手",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度减慢或幅度减小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度受损，明确且早期疲劳，可有偶尔停顿",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受损，启动动作频繁犹豫或进行中频繁停顿",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "几乎不能完成",
+          "score": 4
+        }
+      ],
+      "help": "双手尽可能大幅度、快速做前臂旋前旋后动作。",
+      "side": "左"
+    },
+    {
+      "id": "u3_26a",
+      "variable": "u3_26a",
+      "title": "26a. 腿部灵活性 · 右腿",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度减慢或幅度减小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度受损，明确且早期疲劳，可有偶尔停顿",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受损，启动动作频繁犹豫或进行中频繁停顿",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "几乎不能完成",
+          "score": 4
+        }
+      ],
+      "help": "快速连续以足跟踏地，抬起整条腿，幅度至少约 3 英寸（7.5 cm）。",
+      "side": "右"
+    },
+    {
+      "id": "u3_26b",
+      "variable": "u3_26b",
+      "title": "26b. 腿部灵活性 · 左腿",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度减慢或幅度减小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度受损，明确且早期疲劳，可有偶尔停顿",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度受损，启动动作频繁犹豫或进行中频繁停顿",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "几乎不能完成",
+          "score": 4
+        }
+      ],
+      "help": "快速连续以足跟踏地，抬起整条腿，幅度至少约 3 英寸（7.5 cm）。",
+      "side": "左"
+    },
+    {
+      "id": "u3_27",
+      "variable": "u3_27",
+      "title": "27. 从椅子上站起",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "缓慢，或需尝试多次",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "需用双臂支撑扶手站起",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "易跌回，可能需多次尝试，但无需帮助可站起",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "无人帮助无法站起",
+          "score": 4
+        }
+      ],
+      "help": "患者坐直背椅，双臂交叉胸前，尝试站起。"
+    },
+    {
+      "id": "u3_28",
+      "variable": "u3_28",
+      "title": "28. 姿势",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常直立",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "不够直立，轻度驼背，对老年人可能正常",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度驼背，明确异常，可稍向一侧倾斜",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "严重驼背伴脊柱后凸，可中度向一侧倾斜",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "明显屈曲，姿势极度异常",
+          "score": 4
+        }
+      ],
+      "help": "观察站立时的姿势。"
+    },
+    {
+      "id": "u3_29",
+      "variable": "u3_29",
+      "title": "29. 步态",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "行走慢，可拖步或小步，但无慌张步态或前冲",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "行走困难，但需很少或无帮助，可有慌张步态、小步或前冲",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "步态严重障碍，需协助",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "即使协助也无法行走",
+          "score": 4
+        }
+      ],
+      "help": "观察行走速度、步幅、摆臂、转身及有无慌张步态或前冲。"
+    },
+    {
+      "id": "u3_30",
+      "variable": "u3_30",
+      "title": "30. 姿势稳定性",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "正常",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "后倾，但能自行恢复",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "无姿势反应，检查者不接住会跌倒",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "极不稳定，容易自发失去平衡",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "无人帮助无法站立",
+          "score": 4
+        }
+      ],
+      "help": "站立睁眼、双足稍分开，检查者突然向后拉肩；患者有准备。"
+    },
+    {
+      "id": "u3_31",
+      "variable": "u3_31",
+      "title": "31. 身体动作迟缓与动作减少",
+      "dimension": "运动检查",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微缓慢，动作显得审慎，对某些人可能正常，可有幅度减小",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度缓慢和动作减少，明确异常，或幅度有所减小",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度缓慢、动作减少或幅度变小",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "明显缓慢、动作减少或幅度变小",
+          "score": 4
+        }
+      ],
+      "help": "综合动作缓慢、迟疑、摆臂减少、幅度缩小及整体动作贫乏。"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "Parkinson",
+    "帕金森病",
+    "运动障碍"
+  ],
+  "rating_form": {
+    "item_count": 27,
+    "scores": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

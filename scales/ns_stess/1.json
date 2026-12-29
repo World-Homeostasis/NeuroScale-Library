@@ -1,0 +1,128 @@
+{
+  "schema_version": 2,
+  "scale_id": "ns_stess",
+  "version": 1,
+  "metadata": {
+    "name": "癫痫持续状态严重程度评分",
+    "abbreviation": "STESS",
+    "source": "成人癫痫持续状态神经预后指南，STESS 原版",
+    "direction": "分数越高表示风险因素累积越多",
+    "warning": "按治疗及镇静前资料记录。缺氧后状态不宜直接套用，不能单独据此判断预后或限制治疗。"
+  },
+  "language": "zh-CN",
+  "license": "NeuroScale 自编中文计算说明，仅供学习与复核。非官方译本，原量表权利归原权利人。",
+  "author": "NeuroScale",
+  "references": [
+    "成人癫痫持续状态神经预后指南，STESS 原版",
+    "https://doi.org/10.1007/s12028-025-02425-8"
+  ],
+  "disease_category": "癫痫",
+  "dimensions": [
+    "合计"
+  ],
+  "response_options": [
+    {
+      "id": "o0",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "o1",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "awareness",
+      "variable": "awareness",
+      "title": "初始意识水平",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "清醒或意识模糊",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "昏睡或昏迷",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "seizure",
+      "variable": "seizure",
+      "title": "本次最严重的发作类型",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "局灶性发作或失神发作",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "全面性惊厥发作",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "昏迷中的非惊厥性癫痫持续状态",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "age",
+      "variable": "age",
+      "title": "年龄（周岁）",
+      "required": true,
+      "dimension": "合计",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 150,
+      "unit": "岁",
+      "integer_only": true,
+      "bands": [
+        {
+          "min": 0,
+          "score": 0
+        },
+        {
+          "min": 65,
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "prior",
+      "variable": "prior",
+      "title": "既往癫痫发作史",
+      "required": true,
+      "dimension": "合计",
+      "options": [
+        {
+          "id": "o0",
+          "label": "有明确发作史",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "无或不详",
+          "score": 1
+        }
+      ]
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "癫痫持续状态",
+    "SE",
+    "神经重症"
+  ]
+}

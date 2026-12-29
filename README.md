@@ -1,6 +1,6 @@
 # NeuroScale Library
 
-[项目交接与验证](HANDOFF.md) · [Agent 工作约定](AGENTS.md)
+[按专科查看量表及校对说明](docs/CATALOG.md) · [项目交接与验证](HANDOFF.md) · [Agent 工作约定](AGENTS.md)
 
 NeuroScale 的公开量表目录。在应用的量表中心手动刷新，预览后选择安装。已安装量表可离线使用。
 

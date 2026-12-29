@@ -1,0 +1,506 @@
+{
+  "schema_version": 2,
+  "scale_id": "mds_updrs_p2",
+  "version": 3,
+  "metadata": {
+    "name": "MDS-UPDRS（2008 版）第Ⅱ部分 · 运动症状对日常生活的影响",
+    "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅱ部分（2.1–2.13）",
+    "direction": "分数越高表示运动症状对日常生活影响越重",
+    "warning": "第Ⅱ部分为患者自评，共 13 项；参考近一周一般状态。本表为自编中文录分提示，非官方译本，仅限虚构数据练习。",
+    "abbreviation": "MDS-UPDRS Ⅱ",
+    "duration": "约 5–10 分钟"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+    "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+    "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+    "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+  ],
+  "disease_category": "运动障碍",
+  "dimensions": [
+    "运动相关日常生活"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "q2_1",
+      "variable": "q2_1",
+      "title": "2.1 言语",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：声音小、含糊或不流利，但无需他人要求重复",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：他人偶尔需要我重复，但不是每天",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：每天有人要求重复，但大部分内容仍能理解",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：他人大部分时间或完全听不懂我讲话",
+          "score": 4
+        }
+      ],
+      "help": "评估过去一周说话清晰度、音量和被理解程度。"
+    },
+    {
+      "id": "q2_2",
+      "variable": "q2_2",
+      "title": "2.2 唾液与流涎",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：唾液增多，但不流涎",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：睡眠时流涎，清醒时不流",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：清醒时有时流涎，但通常不需纸巾或手帕",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：经常流涎，需频繁用纸巾或手帕擦拭",
+          "score": 4
+        }
+      ],
+      "help": "区分睡眠与清醒时流涎，以及是否需要擦拭。"
+    },
+    {
+      "id": "q2_3",
+      "variable": "q2_3",
+      "title": "2.3 咀嚼与吞咽",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：咀嚼慢或吞咽费力，但不呛咳，食物无需特殊准备",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：因咀嚼或吞咽问题需切碎药片或特殊准备食物，但近一周未呛咳",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：近一周至少呛咳 1 次",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：因咀嚼和吞咽问题需鼻饲或管饲饮食",
+          "score": 4
+        }
+      ],
+      "help": "询问进食、服药、食物准备及过去一周有无呛咳。"
+    },
+    {
+      "id": "q2_4",
+      "variable": "q2_4",
+      "title": "2.4 进食",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：进食慢，但无需帮助，食物不会洒出",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：进食慢，偶尔洒出；准备食物时偶尔需帮助，如切肉",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：经常需帮助，但部分可独立完成",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：大部分或全部需他人帮助",
+          "score": 4
+        }
+      ],
+      "help": "评估使用餐具、切食和进食的独立性。"
+    },
+    {
+      "id": "q2_5",
+      "variable": "q2_5",
+      "title": "2.5 穿衣",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：动作慢，但无需帮助",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：动作慢，少数情况需帮助，如扣纽扣或戴手镯",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：许多情况需帮助",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：大部分或全部需帮助",
+          "score": 4
+        }
+      ],
+      "help": "评估扣纽扣、拉拉链、穿脱衣服及饰品的困难。"
+    },
+    {
+      "id": "q2_6",
+      "variable": "q2_6",
+      "title": "2.6 卫生清洁",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：动作慢，但无需帮助",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：部分个人卫生需他人帮助",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：许多个人卫生需他人帮助",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：大部分或全部个人卫生需他人帮助",
+          "score": 4
+        }
+      ],
+      "help": "评估洗漱、沐浴、剃须、刷牙、梳头等个人卫生。"
+    },
+    {
+      "id": "q2_7",
+      "variable": "q2_7",
+      "title": "2.7 书写",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：写字慢、笨拙或不工整，但字迹均可辨认",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：部分字迹不清或难以辨认",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：许多字迹不清或难以辨认",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：大部分或全部字迹无法辨认",
+          "score": 4
+        }
+      ],
+      "help": "询问字迹清晰度和他人辨认情况。"
+    },
+    {
+      "id": "q2_8",
+      "variable": "q2_8",
+      "title": "2.8 嗜好和其他活动",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：动作稍慢，但仍能轻松进行",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：进行这些活动有一些困难",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：有很大困难，但仍经常进行",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：无法进行或很少进行",
+          "score": 4
+        }
+      ],
+      "help": "评估爱好、社交及其他喜爱的活动。"
+    },
+    {
+      "id": "q2_9",
+      "variable": "q2_9",
+      "title": "2.9 翻身",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：有些困难，但无需帮助",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：困难，偶尔需帮助",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：常需帮助",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：无帮助则无法翻身",
+          "score": 4
+        }
+      ],
+      "help": "询问床上翻身及整理被褥的困难。"
+    },
+    {
+      "id": "q2_10",
+      "variable": "q2_10",
+      "title": "2.10 震颤",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无抖动或震颤",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：有抖动或震颤，但不影响活动",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：仅影响很少一些活动",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：影响许多活动",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：影响大部分或全部活动",
+          "score": 4
+        }
+      ],
+      "help": "评估过去一周震颤对日常活动的影响。"
+    },
+    {
+      "id": "q2_11",
+      "variable": "q2_11",
+      "title": "2.11 起床、下车或从低椅站起",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：动作慢或笨拙，但通常一次完成",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：需尝试一次以上，或偶尔需帮助",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：有时需帮助，但多数情况可自己完成",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：大部分或全部情况需他人帮助",
+          "score": 4
+        }
+      ],
+      "help": "评估起身、上下车及从较低椅子站起的困难。"
+    },
+    {
+      "id": "q2_12",
+      "variable": "q2_12",
+      "title": "2.12 行走与平衡",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：稍慢或拖步，但不需助行器",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：偶尔需助行器，但不需他人帮助",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：通常需助行器（拐杖或助步车）防跌倒，但不常需他人帮助",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：通常需他人帮助才能行走以防跌倒",
+          "score": 4
+        }
+      ],
+      "help": "评估行走速度、平衡及助行器的使用。"
+    },
+    {
+      "id": "q2_13",
+      "variable": "q2_13",
+      "title": "2.13 僵住",
+      "dimension": "运动相关日常生活",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无问题",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微：短暂僵住，容易再走，无需帮助或助行器",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "轻度：行走时僵住且起步困难，但无需帮助或助行器",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "中度：僵住后起步困难，有时需助行器或他人帮助",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "重度：因僵住，大部分或全部时间需助行器或他人帮助",
+          "score": 4
+        }
+      ],
+      "help": "询问脚像粘在地上、起步、转身或过门时的停顿。"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "Parkinson",
+    "帕金森病",
+    "运动障碍"
+  ],
+  "rating_form": {
+    "item_count": 13
+  }
+}
