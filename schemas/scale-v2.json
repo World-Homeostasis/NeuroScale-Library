@@ -436,6 +436,31 @@
       },
       "minItems": 0,
       "maxItems": 100
+    },
+    "rating_form": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_count"
+      ],
+      "properties": {
+        "item_count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        },
+        "scores": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 100,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": -10000,
+            "maximum": 10000
+          }
+        }
+      }
     }
   },
   "required": [

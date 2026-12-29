@@ -49,3 +49,14 @@ for change in [{'type':'other'},{'items':['red','red']},{'items':['pattern','red
     except (ValueError,jsonschema.ValidationError): continue
     raise AssertionError(change)
 print('v2 accepted; 11 invalid cases rejected')
+
+form=load('scales/mds_updrs_p3/2.json')
+validate(form)
+for key,bad in [('item_count',1),('scores',[0,1]),('scores',[0,0]),('script','run')]:
+    x=deepcopy(form)
+    x['scale_id']='synthetic'
+    x['rating_form'][key]=bad
+    try: validate(x)
+    except (ValueError,jsonschema.ValidationError): continue
+    raise AssertionError(key)
+print('rating_form accepted; 4 invalid cases rejected')

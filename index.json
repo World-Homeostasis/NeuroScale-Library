@@ -5,7 +5,7 @@
   "maintainer": "World-Homeostasis",
   "description": "公开量表订阅目录",
   "homepage": "https://world-homeostasis.github.io/NeuroScale-Library/",
-  "updated_at": "2026-12-28T10:08:15.194Z",
+  "updated_at": "2026-12-29T12:55:11.276Z",
   "scales": [
     {
       "scale_id": "lantern",
@@ -108,6 +108,45 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "mds_updrs_p1",
+      "version": 2,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "帕金森病",
+      "references": [
+        "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+        "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+        "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+      ],
+      "name": "MDS-UPDRS（2008 版）第Ⅰ部分 · 非运动症状对日常生活的影响",
+      "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅰ部分（1.1–1.13）",
+      "abbreviation": "MDS-UPDRS Ⅰ",
+      "duration": "约 5–10 分钟",
+      "item_count": 13,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "english_name": "MDS-UPDRS Part I: Non-motor Experiences of Daily Living",
+      "description": "MDS-UPDRS 第Ⅰ部分 13 项：评分者评估的复杂行为（1.1–1.6）与患者自评的非运动症状（1.7–1.13）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "第Ⅰ部分",
+        "自编中文"
+      ],
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p1/2.json",
+      "size": 14297,
+      "sha256": "662578bc3dac8756cde49921a203ea9c89c86a4dd6da206ff195a368e6b800ed",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "mds_updrs_p2",
       "version": 1,
       "schema_version": 1,
@@ -143,6 +182,45 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p2/1.json",
       "size": 13457,
       "sha256": "f03e3257484822a4ca136df3c3f951f570d7de5690a61ffdc4b9d69b35b48a43",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "mds_updrs_p2",
+      "version": 2,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "帕金森病",
+      "references": [
+        "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+        "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+        "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+      ],
+      "name": "MDS-UPDRS（2008 版）第Ⅱ部分 · 运动症状对日常生活的影响",
+      "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅱ部分（2.1–2.13）",
+      "abbreviation": "MDS-UPDRS Ⅱ",
+      "duration": "约 5–10 分钟",
+      "item_count": 13,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "english_name": "MDS-UPDRS Part II: Motor Experiences of Daily Living",
+      "description": "MDS-UPDRS 第Ⅱ部分 13 项：运动相关日常生活能力自评（2.1–2.13）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "第Ⅱ部分",
+        "自编中文"
+      ],
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p2/2.json",
+      "size": 13627,
+      "sha256": "d5f1aa2844e3d2545ca4d3b737467eab782d4246ca439f2275b103e5290f473c",
       "scoring_changed": false
     },
     {
@@ -185,6 +263,46 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "mds_updrs_p3",
+      "version": 2,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "帕金森病",
+      "references": [
+        "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+        "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+        "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+      ],
+      "name": "MDS-UPDRS（2008 版）第Ⅲ部分 · 运动检查",
+      "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅲ部分（3.1–3.18，33 个评分位置）",
+      "abbreviation": "MDS-UPDRS Ⅲ",
+      "duration": "约 15–20 分钟",
+      "item_count": 33,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "english_name": "MDS-UPDRS Part III: Motor Examination",
+      "description": "MDS-UPDRS 第Ⅲ部分 33 个评分位置：运动检查（3.1–3.18），左右侧按独立评分项录入，逐项提供 0–4 分说明。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "第Ⅲ部分",
+        "运动检查",
+        "自编中文"
+      ],
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p3/2.json",
+      "size": 35977,
+      "sha256": "e8dfb447118e2a08caa36ad9b59063966ae8280d158dab271fb7658b8e2ed09a",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "mds_updrs_p4",
       "version": 1,
       "schema_version": 1,
@@ -220,6 +338,45 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p4/1.json",
       "size": 7275,
       "sha256": "657d5cc3cc3669068e744fad35f6698759b8f6d6af0a17786887852691f3a596",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "mds_updrs_p4",
+      "version": 2,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "帕金森病",
+      "references": [
+        "MDS-UPDRS（Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale）",
+        "Goetz CG, et al. Mov Disord. 2008;23(15):2129-2170. doi:10.1002/mds.22340",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/",
+        "MDS 官方量表资料（需核对授权与适用版本）：https://www.movementdisorders.org/MDS-Files1/PDFs/MDS-UPDRS-Rating-Scales/MDS-UPDRS_Simplified_Official_Translation_FINAL.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/19025984/"
+      ],
+      "name": "MDS-UPDRS（2008 版）第Ⅳ部分 · 运动并发症",
+      "source": "MDS-UPDRS · MDS 2008 修订版，第Ⅳ部分（4.1–4.6）",
+      "abbreviation": "MDS-UPDRS Ⅳ",
+      "duration": "约 5 分钟",
+      "item_count": 6,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "english_name": "MDS-UPDRS Part IV: Motor Complications",
+      "description": "MDS-UPDRS 第Ⅳ部分 6 项：异动症、运动波动与痛性关期肌张力障碍（4.1–4.6）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "第Ⅳ部分",
+        "自编中文"
+      ],
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/mds_updrs_p4/2.json",
+      "size": 7444,
+      "sha256": "2a1e5797878f486d29de0c0edb86b98d0c5b8c51df3ba58b3c4d9d6ac9e0c63a",
       "scoring_changed": false
     },
     {
@@ -278,8 +435,8 @@
       "item_count": 7,
       "maintainer": "World-Homeostasis",
       "min_app": "0.8.0",
-      "withdrawn": false,
-      "updated_at": "2026-12-28T08:22:29.408Z",
+      "withdrawn": true,
+      "updated_at": "2026-12-29T12:55:11.276Z",
       "english_name": "Migraine Disability Assessment (MIDAS), complete 7 items",
       "description": "MIDAS 完整 7 项：前 5 项失能天数计分，第 6 项头痛天数与第 7 项平均疼痛强度仅记录、不计入总分。自编中文录分提示，仅供虚构数据练习。",
       "tags": [
@@ -314,8 +471,8 @@
       "item_count": 7,
       "maintainer": "World-Homeostasis",
       "min_app": "0.8.0",
-      "withdrawn": false,
-      "updated_at": "2026-12-28T10:08:15.194Z",
+      "withdrawn": true,
+      "updated_at": "2026-12-29T12:55:11.276Z",
       "english_name": "Migraine Disability Assessment (MIDAS), complete 7 items",
       "description": "MIDAS 完整 7 项：前 5 项失能天数计分，第 6 项头痛天数与第 7 项平均疼痛强度仅记录、不计入总分。自编中文录分提示，仅供虚构数据练习。",
       "tags": [
@@ -330,6 +487,42 @@
       "size": 3915,
       "sha256": "ca3559e5c7fc5ca71bc674e5c5de9ef5e371967e0b27b16a1fd5cb4216697596",
       "scoring_changed": true
+    },
+    {
+      "scale_id": "ns_midas",
+      "version": 4,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "头痛",
+      "references": [
+        "Stewart 等 · MIDAS Questionnaire，2001，PMID 11294956",
+        "https://pubmed.ncbi.nlm.nih.gov/11294956/"
+      ],
+      "name": "偏头痛失能天数合计（MIDAS 完整版）",
+      "source": "Stewart 等 · MIDAS Questionnaire，2001，PMID 11294956（7 项，含附加题）",
+      "abbreviation": "MIDAS",
+      "duration": "约 3 分钟",
+      "item_count": 7,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.0",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "english_name": "Migraine Disability Assessment (MIDAS), complete 7 items",
+      "description": "MIDAS 完整 7 项：前 5 项失能天数计分，第 6 项头痛天数与第 7 项平均疼痛强度仅记录、不计入总分。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "头痛",
+        "偏头痛",
+        "MIDAS",
+        "完整版"
+      ],
+      "changelog": "显式声明两组跨题天数限制，附加题仅记录。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "scoring_changed": true,
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/ns_midas/4.json",
+      "size": 4233,
+      "sha256": "1d09098ff8710124ff4d0bdbde4c33235211d2165c7c347b64dc7540957bfd3a"
     },
     {
       "scale_id": "updrs_p1",
@@ -369,6 +562,44 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "updrs_p1",
+      "version": 2,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "帕金森病",
+      "references": [
+        "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+        "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+        "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+      ],
+      "name": "UPDRS（1987 原版）第Ⅰ部分 · 精神、行为与情绪",
+      "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅰ部分（1–4 项）",
+      "abbreviation": "UPDRS Ⅰ",
+      "duration": "约 3 分钟",
+      "item_count": 4,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "english_name": "UPDRS Part I: Mentation, Behavior and Mood",
+      "description": "UPDRS 原版第Ⅰ部分 4 项：智力、思维、抑郁、主动性与积极性（1–4）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "原版",
+        "第Ⅰ部分",
+        "自编中文"
+      ],
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p1/2.json",
+      "size": 5458,
+      "sha256": "39c02250cd89b425a9cfa6e49d1b5bfca873f73e68c26f5e4189dfa791db10f6",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "updrs_p2",
       "version": 1,
       "schema_version": 1,
@@ -403,6 +634,44 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p2/1.json",
       "size": 12215,
       "sha256": "17f818eed77af0373903da3ce3717f3544c323d7d1e72683f1ce85d5d1e329c8",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "updrs_p2",
+      "version": 2,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "帕金森病",
+      "references": [
+        "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+        "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+        "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+      ],
+      "name": "UPDRS（1987 原版）第Ⅱ部分 · 日常生活活动",
+      "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅱ部分（5–17 项）",
+      "abbreviation": "UPDRS Ⅱ",
+      "duration": "约 5 分钟",
+      "item_count": 13,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "english_name": "UPDRS Part II: Activities of Daily Living",
+      "description": "UPDRS 原版第Ⅱ部分 13 项：日常生活活动（5–17）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "原版",
+        "第Ⅱ部分",
+        "自编中文"
+      ],
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p2/2.json",
+      "size": 12400,
+      "sha256": "bfa7da1c2631b88c4c0f8d27999e9704e193dc1019b10732d931cee93d042889",
       "scoring_changed": false
     },
     {
@@ -444,6 +713,45 @@
       "scoring_changed": false
     },
     {
+      "scale_id": "updrs_p3",
+      "version": 2,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "帕金森病",
+      "references": [
+        "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+        "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+        "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+      ],
+      "name": "UPDRS（1987 原版）第Ⅲ部分 · 运动检查",
+      "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅲ部分（18–31 项，27 个评分位置）",
+      "abbreviation": "UPDRS Ⅲ",
+      "duration": "约 15–20 分钟",
+      "item_count": 27,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "english_name": "UPDRS Part III: Motor Examination",
+      "description": "UPDRS 原版第Ⅲ部分 27 个评分位置：运动检查（18–31），含左右侧与身体部位，分项合计最高 108 分。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "原版",
+        "第Ⅲ部分",
+        "运动检查",
+        "自编中文"
+      ],
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p3/2.json",
+      "size": 25483,
+      "sha256": "22528aa1f2661fa74984e62fdeb65033c15a21dbf4099fc5d48bf69d2f02bc50",
+      "scoring_changed": false
+    },
+    {
       "scale_id": "updrs_p4",
       "version": 1,
       "schema_version": 1,
@@ -478,6 +786,44 @@
       "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p4/1.json",
       "size": 7881,
       "sha256": "10acd0f301f94c8e7b7fab457f31b8da74b61c5f6dd74f7f324b48597f5269be",
+      "scoring_changed": false
+    },
+    {
+      "scale_id": "updrs_p4",
+      "version": 2,
+      "schema_version": 2,
+      "language": "zh-CN",
+      "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+      "author": "NeuroScale",
+      "disease_category": "帕金森病",
+      "references": [
+        "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+        "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+        "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+      ],
+      "name": "UPDRS（1987 原版）第Ⅳ部分 · 治疗并发症",
+      "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅳ部分（32–42 项）",
+      "abbreviation": "UPDRS Ⅳ",
+      "duration": "约 5 分钟",
+      "item_count": 11,
+      "maintainer": "World-Homeostasis",
+      "min_app": "1.0.2",
+      "withdrawn": false,
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "english_name": "UPDRS Part IV: Complications of Therapy",
+      "description": "UPDRS 原版第Ⅳ部分 11 项：治疗并发症（32–42），评估异动症、运动波动及其他并发症。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "原版",
+        "第Ⅳ部分",
+        "自编中文"
+      ],
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "url": "https://world-homeostasis.github.io/NeuroScale-Library/scales/updrs_p4/2.json",
+      "size": 8066,
+      "sha256": "8c3849943c173e6d1ee274c24d2a7b3b1c11686ab28e9fd62393912b7b2ba5cd",
       "scoring_changed": false
     }
   ]

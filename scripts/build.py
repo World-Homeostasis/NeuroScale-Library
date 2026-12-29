@@ -12,6 +12,20 @@ def unique(pairs):
 def load(p):
     return json.loads((R/p).read_bytes(),object_pairs_hook=unique)
 def capabilities(d):
+    if 'rating_form' in d:
+        import re
+        form=d['rating_form']
+        check(type(form['item_count']) is int and len(d['items'])==form['item_count'],'评分项数量不符')
+        check(d['scoring_rules']=='sum' and d['missing_value_policy']=='require_visible','需完整求和')
+        scores=form.get('scores')
+        check(all(type(n) is int for n in scores or []),'分档必须是整数')
+        for q in d['items']:
+            check(q.get('type','single')=='single' and not q.get('reverse') and 'when' not in q,'需独立单选')
+            options=q.get('options',d['response_options'])
+            labels={o['label'].strip() for o in options}
+            check(len(labels)==len(options) and all(re.search('[a-zA-Z一-鿿]',x) and not re.fullmatch(r'[0-9]+\s*分',x) for x in labels),'选项需不同文字说明')
+            if scores is not None:
+                check(sorted(scores)==sorted(o['score'] for o in options),'分档不符')
     numbers={q['id'] for q in d['items'] if q.get('type') in ('number','timer','count')}
     for rule in d.get('constraints',[]):
         ids=rule['items']
@@ -91,6 +105,8 @@ def build():
         row={x:d[x] for x in 'scale_id version schema_version language license author disease_category references'.split()}
         row.update({x:y for x,y in d['metadata'].items() if x in ('name','source','duration','abbreviation')})
         row.update(dict(item_count=len(d['items']),maintainer=r['maintainer'],min_app='1.0.0' if d['schema_version']==2 else '0.6.0',withdrawn=False,updated_at=m['published_at']),**m)
+        if 'rating_form' in d:
+            check(tuple(map(int,row['min_app'].split('.')))>=(1,0,2),'rating_form 最低客户端为 1.0.2')
         if d['schema_version']==2:
             check(tuple(map(int,row['min_app'].split('.')))>=(1,0,0),'格式 2 最低客户端为 1.0.0')
         row.update(url=r['homepage']+path,size=len(raw),sha256=hashlib.sha256(raw).hexdigest(),scoring_changed=bool(m.get('scoring_changed') or i in prev and prev[i]!=logic))

@@ -1,0 +1,329 @@
+{
+  "schema_version": 2,
+  "scale_id": "updrs_p4",
+  "version": 2,
+  "metadata": {
+    "name": "UPDRS（1987 原版）第Ⅳ部分 · 治疗并发症",
+    "source": "UPDRS 原版（Fahn & Elton，1987）第Ⅳ部分（32–42 项）",
+    "direction": "分数越高表示治疗并发症越重",
+    "warning": "第Ⅳ部分共 11 项，评估异动症与运动波动；第 35、36、37、38、40、41、42 项为有/无二分类。本表为自编中文录分提示，非官方译本，仅限虚构数据练习。",
+    "abbreviation": "UPDRS Ⅳ",
+    "duration": "约 5 分钟"
+  },
+  "language": "zh-CN",
+  "license": "自编中文录分提示，非官方译本。仅供虚构数据练习；正式使用需另行核实授权与适用版本。",
+  "author": "NeuroScale",
+  "references": [
+    "Fahn S, Elton R, Members of the UPDRS Development Committee. Unified Parkinson's Disease Rating Scale. In: Fahn S, Marsden CD, Calne DB, Goldstein M, eds. Recent Developments in Parkinson's Disease, Vol 2. Florham Park, NJ: Macmillan Health Care Information; 1987:153-163, 293-304.",
+    "UPDRS 原版量表全文（美国 VA PADRECC 公开页面）：https://www.parkinsons.va.gov/resources/UPDRS.asp",
+    "https://parkinsons.va.gov/PARKINSONS/resources/UPDRS.asp"
+  ],
+  "disease_category": "帕金森病",
+  "dimensions": [
+    "治疗并发症"
+  ],
+  "response_options": [
+    {
+      "id": "no",
+      "label": "否",
+      "score": 0
+    },
+    {
+      "id": "yes",
+      "label": "是",
+      "score": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "u4_32",
+      "variable": "u4_32",
+      "title": "32. 异动症持续时间",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "占清醒时间 1%–25%",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "占清醒时间 26%–50%",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "占清醒时间 51%–75%",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "占清醒时间 76%–100%",
+          "score": 4
+        }
+      ],
+      "help": "询问异动症占清醒时间的比例（病史）。"
+    },
+    {
+      "id": "u4_33",
+      "variable": "u4_33",
+      "title": "33. 异动症致残程度",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "不致残",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻度致残",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度致残",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度致残",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "完全致残",
+          "score": 4
+        }
+      ],
+      "help": "评估异动症对功能的影响，可结合诊室观察。"
+    },
+    {
+      "id": "u4_34",
+      "variable": "u4_34",
+      "title": "34. 痛性异动症",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无痛性异动症",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "轻微",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "中度",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "重度",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "明显",
+          "score": 4
+        }
+      ],
+      "help": "询问异动症是否疼痛及程度。"
+    },
+    {
+      "id": "u4_35",
+      "variable": "u4_35",
+      "title": "35. 有无清晨肌张力障碍",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "no",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "yes",
+          "label": "有",
+          "score": 1
+        }
+      ],
+      "help": "询问清晨起床时是否有足部或肢体痉挛、抽筋（病史）。"
+    },
+    {
+      "id": "u4_36",
+      "variable": "u4_36",
+      "title": "36. 关期是否可预测",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "no",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "yes",
+          "label": "是",
+          "score": 1
+        }
+      ],
+      "help": "询问药效减退或关期是否在可预料的时间出现。"
+    },
+    {
+      "id": "u4_37",
+      "variable": "u4_37",
+      "title": "37. 关期是否不可预测",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "no",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "yes",
+          "label": "是",
+          "score": 1
+        }
+      ],
+      "help": "询问关期是否难以预料地出现。"
+    },
+    {
+      "id": "u4_38",
+      "variable": "u4_38",
+      "title": "38. 关期是否在数秒内突然出现",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "no",
+          "label": "否",
+          "score": 0
+        },
+        {
+          "id": "yes",
+          "label": "是",
+          "score": 1
+        }
+      ],
+      "help": "询问药效是否突然消失（数秒内）。"
+    },
+    {
+      "id": "u4_39",
+      "variable": "u4_39",
+      "title": "39. 平均关期占清醒时间比例",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "o0",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "o1",
+          "label": "占清醒时间 1%–25%",
+          "score": 1
+        },
+        {
+          "id": "o2",
+          "label": "占清醒时间 26%–50%",
+          "score": 2
+        },
+        {
+          "id": "o3",
+          "label": "占清醒时间 51%–75%",
+          "score": 3
+        },
+        {
+          "id": "o4",
+          "label": "占清醒时间 76%–100%",
+          "score": 4
+        }
+      ],
+      "help": "询问每日清醒时间中处于关期的平均比例。"
+    },
+    {
+      "id": "u4_40",
+      "variable": "u4_40",
+      "title": "40. 有无食欲减退、恶心或呕吐",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "no",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "yes",
+          "label": "有",
+          "score": 1
+        }
+      ],
+      "help": "询问过去一周有无食欲减退、恶心或呕吐。"
+    },
+    {
+      "id": "u4_41",
+      "variable": "u4_41",
+      "title": "41. 有无睡眠障碍（失眠或嗜睡）",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "no",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "yes",
+          "label": "有",
+          "score": 1
+        }
+      ],
+      "help": "询问有无失眠、睡眠中断或白天过度嗜睡。"
+    },
+    {
+      "id": "u4_42",
+      "variable": "u4_42",
+      "title": "42. 有无症状性直立性低血压",
+      "dimension": "治疗并发症",
+      "required": true,
+      "options": [
+        {
+          "id": "no",
+          "label": "无",
+          "score": 0
+        },
+        {
+          "id": "yes",
+          "label": "有",
+          "score": 1
+        }
+      ],
+      "help": "询问站立时头晕或晕厥；最好同时记录卧位与立位血压。"
+    }
+  ],
+  "scoring_rules": "sum",
+  "missing_value_policy": "require_visible",
+  "aliases": [
+    "Parkinson",
+    "帕金森病",
+    "运动障碍"
+  ],
+  "rating_form": {
+    "item_count": 11
+  }
+}

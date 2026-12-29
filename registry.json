@@ -5,7 +5,7 @@
   "maintainer": "World-Homeostasis",
   "description": "公开量表订阅目录",
   "homepage": "https://world-homeostasis.github.io/NeuroScale-Library/",
-  "updated_at": "2026-12-28T10:08:15.194Z",
+  "updated_at": "2026-12-29T12:55:11.276Z",
   "entries": {
     "lantern@1": {
       "english_name": "Lantern Matching Practice",
@@ -157,7 +157,8 @@
       "min_app": "0.8.0",
       "changelog": "补全版：增加第 6 项头痛天数与第 7 项平均疼痛强度（仅记录、不计分），原 5 项计分不变。",
       "published_at": "2026-12-28T08:22:29.408Z",
-      "updated_at": "2026-12-28T08:22:29.408Z"
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "withdrawn": true
     },
     "ns_engel@2": {
       "english_name": "Engel Outcome Classification (with subclasses)",
@@ -185,7 +186,141 @@
       "min_app": "0.8.0",
       "changelog": "为第 6 项头痛天数与第 7 项平均疼痛强度补充 maximum 上限（92 天、10 分）；其余内容与 v2 相同。",
       "published_at": "2026-12-28T10:08:15.194Z",
-      "updated_at": "2026-12-28T10:08:15.194Z"
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "withdrawn": true
+    },
+    "mds_updrs_p1@2": {
+      "english_name": "MDS-UPDRS Part I: Non-motor Experiences of Daily Living",
+      "description": "MDS-UPDRS 第Ⅰ部分 13 项：评分者评估的复杂行为（1.1–1.6）与患者自评的非运动症状（1.7–1.13）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "第Ⅰ部分",
+        "自编中文"
+      ],
+      "min_app": "1.0.2",
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "updated_at": "2026-12-29T12:55:11.276Z"
+    },
+    "mds_updrs_p2@2": {
+      "english_name": "MDS-UPDRS Part II: Motor Experiences of Daily Living",
+      "description": "MDS-UPDRS 第Ⅱ部分 13 项：运动相关日常生活能力自评（2.1–2.13）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "第Ⅱ部分",
+        "自编中文"
+      ],
+      "min_app": "1.0.2",
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "updated_at": "2026-12-29T12:55:11.276Z"
+    },
+    "mds_updrs_p3@2": {
+      "english_name": "MDS-UPDRS Part III: Motor Examination",
+      "description": "MDS-UPDRS 第Ⅲ部分 33 个评分位置：运动检查（3.1–3.18），左右侧按独立评分项录入，逐项提供 0–4 分说明。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "第Ⅲ部分",
+        "运动检查",
+        "自编中文"
+      ],
+      "min_app": "1.0.2",
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "updated_at": "2026-12-29T12:55:11.276Z"
+    },
+    "mds_updrs_p4@2": {
+      "english_name": "MDS-UPDRS Part IV: Motor Complications",
+      "description": "MDS-UPDRS 第Ⅳ部分 6 项：异动症、运动波动与痛性关期肌张力障碍（4.1–4.6）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "MDS-UPDRS",
+        "第Ⅳ部分",
+        "自编中文"
+      ],
+      "min_app": "1.0.2",
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "updated_at": "2026-12-29T12:55:11.276Z"
+    },
+    "updrs_p1@2": {
+      "english_name": "UPDRS Part I: Mentation, Behavior and Mood",
+      "description": "UPDRS 原版第Ⅰ部分 4 项：智力、思维、抑郁、主动性与积极性（1–4）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "原版",
+        "第Ⅰ部分",
+        "自编中文"
+      ],
+      "min_app": "1.0.2",
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "updated_at": "2026-12-29T12:55:11.276Z"
+    },
+    "updrs_p2@2": {
+      "english_name": "UPDRS Part II: Activities of Daily Living",
+      "description": "UPDRS 原版第Ⅱ部分 13 项：日常生活活动（5–17）。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "原版",
+        "第Ⅱ部分",
+        "自编中文"
+      ],
+      "min_app": "1.0.2",
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "updated_at": "2026-12-29T12:55:11.276Z"
+    },
+    "updrs_p3@2": {
+      "english_name": "UPDRS Part III: Motor Examination",
+      "description": "UPDRS 原版第Ⅲ部分 27 个评分位置：运动检查（18–31），含左右侧与身体部位，分项合计最高 108 分。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "原版",
+        "第Ⅲ部分",
+        "运动检查",
+        "自编中文"
+      ],
+      "min_app": "1.0.2",
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "updated_at": "2026-12-29T12:55:11.276Z"
+    },
+    "updrs_p4@2": {
+      "english_name": "UPDRS Part IV: Complications of Therapy",
+      "description": "UPDRS 原版第Ⅳ部分 11 项：治疗并发症（32–42），评估异动症、运动波动及其他并发症。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "帕金森病",
+        "UPDRS",
+        "原版",
+        "第Ⅳ部分",
+        "自编中文"
+      ],
+      "min_app": "1.0.2",
+      "changelog": "在定义中提供检索别名、分部说明与参考链接。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "updated_at": "2026-12-29T12:55:11.276Z"
+    },
+    "ns_midas@4": {
+      "english_name": "Migraine Disability Assessment (MIDAS), complete 7 items",
+      "description": "MIDAS 完整 7 项：前 5 项失能天数计分，第 6 项头痛天数与第 7 项平均疼痛强度仅记录、不计入总分。自编中文录分提示，仅供虚构数据练习。",
+      "tags": [
+        "头痛",
+        "偏头痛",
+        "MIDAS",
+        "完整版"
+      ],
+      "min_app": "1.0.0",
+      "changelog": "显式声明两组跨题天数限制，附加题仅记录。",
+      "published_at": "2026-12-29T12:55:11.276Z",
+      "updated_at": "2026-12-29T12:55:11.276Z",
+      "scoring_changed": true
     }
   }
 }
